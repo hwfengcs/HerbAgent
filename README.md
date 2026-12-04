@@ -5,61 +5,57 @@
 <br/><br/>
 
 [![CI](https://github.com/hwfengcs/HerbAgent/actions/workflows/ci.yml/badge.svg)](https://github.com/hwfengcs/HerbAgent/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/License-Apache%202.0-0f766e.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v0.5.0-0f766e.svg)](https://github.com/hwfengcs/HerbAgent/releases/tag/v0.5.0)
+[![License](https://img.shields.io/badge/License-Apache%202.0-2563eb.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-SSE%20Streaming-009688.svg)](https://fastapi.tiangolo.com/)
-[![MCP](https://img.shields.io/badge/MCP-2024--11--05%20Ready-4338ca.svg)](docs/tools_and_mcp.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![MCP](https://img.shields.io/badge/MCP-20%20Tools%20Ready-4338ca.svg)](docs/tools_and_mcp.md)
+[![Tests](https://img.shields.io/badge/Offline%20Tests-36%20Passed-16a34a.svg)](tests/)
 
 **English** | [简体中文](README_ZH.md)
 
-*An open-source **Multi-Agent AI Co-Scientist** for multi-target polypharmacology & drug mechanism-of-action discovery.*
-<br/>
-*Given any multi-herb formulation, medicinal herb, or bioactive compound, **HerbAgent** runs a **Generate–Debate–Evolve** multi-agent engine with **Dempster–Shafer belief fusion**, **Bradley–Terry / RRF + Submodular MMR ranking**, **Personalized PageRank synergy scoring**, and **deterministic citation auditing** to synthesize verifiable 4-hop causal pathways (`Drug → Active Compound → Human Target → Disease`).*
+<h3>Multi-Agent AI Co-Scientist for Polypharmacology &amp; Drug Discovery</h3>
 
-[Quick Start](#-quick-start) · [Innovations](#-algorithmic--engineering-innovations) · [Live Studio](#-web-studio-showcase) · [Architecture](#-architecture) · [MCP Server](#-native-mcp-integration) · [Benchmarks](#-benchmarks) · [Roadmap](#-roadmap)
+<p>
+  Discover, debate, evolve, and verify 4-hop causal mechanisms (<code>Drug → Active Compound → Human Target → Disease</code>),<br/>
+  run <b>zero-API-key</b> reverse disease repurposing &amp; network combination synergy (<i>s<sub>AB</sub></i>),<br/>
+  and close the self-improvement loop with <b>PUCT MCTS+PRM</b>, <b>RLVR/GRPO</b>, and <b>LinUCB adaptive compute routing</b>.
+</p>
+
+<p>
+  <a href="#-quick-start">Quick Start</a> ·
+  <a href="#-web-studio-showcase">Web Studio</a> ·
+  <a href="#-algorithmic--systems-innovations">Algorithms &amp; RLVR</a> ·
+  <a href="#-architecture">Architecture</a> ·
+  <a href="#-native-mcp-server">MCP Server</a> ·
+  <a href="#-benchmarks--scaling">Benchmarks</a> ·
+  <a href="docs/agent_algorithms.md">Deep-Dive Docs</a>
+</p>
 
 </div>
 
 ---
 
-## ✨ Why HerbAgent?
-
-Complex multi-component therapeutics (botanical drugs, polyherbal formulas, natural product libraries) operate through **multi-compound → multi-target → multi-pathway** synergy that breaks single-target drug discovery pipelines — and causes standalone LLMs to hallucinate unverified molecular pathways (**only 4.1% KG verifiability for Pure LLM**).
-
-**HerbAgent** solves this with a specialized **7-Agent Generate–Debate–Evolve** architecture inspired by AI Co-Scientist workflows, backed by **17 domain tools** and an **in-memory 94,951-edge knowledge graph** (zero external DB setup required):
-
-| Capability | What HerbAgent Delivers |
-|---|---|
-| **7-Agent Generate–Debate–Evolve** | `Planner` · `Similarity` · `Generation` · `Ranking` · `Reflection` · `Evolution` · `Meta-Review` collaborating via a shared **Blackboard** & live SSE event bus (up to 2 refinement rounds). |
-| **17 Scientific Tools** | **9 KG tools** (multi-hop beam search, entity linking, verification), **6 Bioinformatics tools** (KEGG/GO enrichment in Python/R, STRING v12 PPI, UniProt, ADMET drug-likeness, PubChem SEA fingerprints, AlphaFold DB), **2 Literature tools** (Europe PMC co-occurrence, PubMed). |
-| **Zero-Shot Generalization** | Handles drugs **absent from the KG** via formula decomposition with Jun-Chen-Zuo-Shi weighting, constituent inference, and **PubChem CACTVS Tanimoto ≥ 0.85** structural similarity target transfer (SEA). |
-| **Native MCP Server** | Run `herbagent mcp` to expose all 17 pharmacology tools + end-to-end MoA reasoning directly inside **Claude Desktop, Cursor, OpenCode**, or any MCP-compatible agent host. |
-| **Provider-Agnostic LLM Layer** | Works out-of-the-box with **DeepSeek, OpenAI, Qwen, OpenRouter, vLLM, and Ollama**, featuring **Adaptive Reasoning-Effort Routing** (`fast` / `standard` / `slow`) for optimal cost/accuracy trade-offs. |
-| **Interactive Web Studio** | Minimalist real-time workspace with live collaboration trace, live hypothesis pool, Sankey pathway flows, animated architecture replay, comparative benchmarks, and interactive KG exploration. |
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>94,951</h3><sub>In-Memory KG Edges<br/>Zero DB Setup</sub></td>
+    <td align="center" width="25%"><h3>+22.17 pp</h3><sub>Ref-Precision@8 vs. ReAct<br/>(71.56% vs. 49.39%)</sub></td>
+    <td align="center" width="25%"><h3>97.6%</h3><sub>LinUCB Router vs. Oracle<br/>Adaptive Test-Time Compute</sub></td>
+    <td align="center" width="25%"><h3>20 Tools</h3><sub>Native MCP Server<br/>Claude · Cursor · OpenCode</sub></td>
+  </tr>
+</table>
 
 ---
 
-## 🧠 Algorithmic & Engineering Innovations
+## ✨ Why HerbAgent?
 
-Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, graph-theoretic, and systems-engineering foundations (`herbagent/algorithms/` & `herbagent/engine/`):
+Multi-component therapeutics (polyherbal formulations, botanical drugs, natural-product libraries) act via **multi-compound → multi-target → multi-pathway** synergy that breaks single-target screening — while standalone LLMs hallucinate unverified mechanisms (**4.1% KG verifiability** for Pure LLM).
 
-| Module | Algorithm / Architecture | What Problem It Solves |
-|---|---|---|
-| `algorithms/mcts_planner.py` | **Budgeted PUCT MCTS + Step-Level PRM** | Allocates configurable test-time simulation budgets ($N \in [16, 256]$) over the 4-hop MDP using AlphaZero PUCT exploration and a deterministic step-level Process Reward Model. |
-| `rl/reward.py` & `rl/trajectory.py` | **RLVR Reward Model, GRPO & DPO Exporter** | Multi-objective verifiable outcome/process reward ($r_{\text{kg}}, r_{\text{belief}}, r_{\text{ground}}, r_{\text{div}} - p_{\text{conflict}} - p_{\text{cost}}$), GRPO group-relative advantages, and TRL/verl-ready DPO preference pair mining from reflection/evolution logs. |
-| `rl/bandit_router.py` | **Contextual Bandit Compute Router (LinUCB)** | Online Disjoint LinUCB over query/graph features routing `fast / standard / slow` compute arms — achieves **97.6% of Oracle reward** in benchmark simulations. |
-| `evals/harness.py` | **Statistical Eval Harness & Failure Taxonomy** | Unbiased `Pass@k`, Expected Calibration Error (ECE), Brier Score, Bootstrap 95% CIs, Paired Permutation tests ($p$-values), and automated 6-class agent failure taxonomy. |
-| `engine/context.py` | **Token Context Budgeter & Parallel Tool Fan-Out** | Priority-tiered extractive prompt compression under strict token budgets + bounded concurrent tool executor with per-call timeouts and retry backoff. |
-| `algorithms/repurposing.py` | **Reverse Disease-Centric Drug Repurposing** | Screens all 504 botanical drugs & 14,315 compounds against any target disease via hypergeometric target enrichment (BH FDR) & multi-compound convergence — sub-second, **zero API key required**. |
-| `algorithms/combination_synergy.py` | **Network Separation Synergy ($s_{AB}$)** | Implements the Menche–Cheng network proximity metric $s_{AB} = \langle d_{AB} \rangle - (\langle d_{AA}\rangle + \langle d_{BB}\rangle)/2$ on the human PPI graph to classify complementary synergy vs. overlapping potentiation. |
-| `algorithms/belief_fusion.py` | **Dempster–Shafer Multi-Modal Belief Fusion** | Maps KG tiers, PubMed co-occurrence, KEGG enrichment, STRING PPI, and peer review into `(belief, disbelief, uncertainty)` mass triples combined via Dempster's rule with explicit inter-modality conflict coefficient $K$. |
-| `algorithms/tournament.py` | **Bradley–Terry MLE + RRF + Submodular MMR** | Solves latent tournament ratings via Minorization–Maximization, fuses heterogeneous scales via Reciprocal Rank Fusion, and selects Top-$K$ pathways maximizing $\lambda \cdot \text{Rel}(h) - (1-\lambda)\max_{s\in S}\text{Sim}(h,s)$ to prevent hub-compound collapse. |
-| `algorithms/network_synergy.py` | **Personalized PageRank (PPR) & Multi-Component Synergy Index (MCSI)** | Models tripartite `Compound → Target → Disease` subgraphs to quantify global topological centrality and Shannon-entropy-weighted multi-compound convergence. |
-| `algorithms/grounding.py` | **Deterministic Claim Auditor & Inline Citation Binder** | Programmatically verifies every generated pathway explanation against verified entities & PMIDs, flags hallucinated citations, and binds structured `[KG:...]` / `[PMID:...]` / `[KEGG:...]` provenance badges. |
-| `engine/dag.py` & `observability.py` | **Observable Stage Runner, Circuit Breaker & Prometheus `/metrics`** | Per-stage fault isolation and latency telemetry (`ExecutionReport`), sliding-failure circuit breaking, Pydantic v2 contracts, `X-Request-ID` tracing, synchronous `/api/analyze/sync` & SSE `/api/analyze`, and Prometheus metrics exposition. |
+**HerbAgent** replaces brittle prompt chains with a **bi-directional polypharmacology engine** backed by formal probabilistic fusion, tree search, verifiable RL, and production observability:
 
-> Full mathematical formulations and system design details are documented in **[docs/agent_algorithms.md](docs/agent_algorithms.md)**.
+- **Forward MoA Discovery (7-Agent Generate–Debate–Evolve)**: `Planner` · `Similarity` · `Generation` · `Ranking` · `Reflection` · `Evolution` · `Meta-Review` collaborate over a shared Blackboard & SSE event bus with **17 KG / Bioinformatics / Literature tools**.
+- **Zero-API-Key Discovery Lab (Sub-Second, Local KG)**: Run **Reverse Disease Repurposing** (hypergeometric target enrichment + BH FDR across 504 herbs & 14,315 compounds) and **Combination Synergy** (Menche–Cheng PPI separation $s_{AB}$) with zero external keys.
+- **Test-Time Scaling & Agentic RLVR**: Includes **Budgeted PUCT MCTS + Step-Level PRM**, **Verifiable Outcome/Process Reward Model**, **GRPO/DPO trajectory export** (TRL / verl ready), and an online **LinUCB Contextual Bandit** compute router.
+- **Provider-Agnostic & MCP-Native**: Plug into **DeepSeek, OpenAI, Qwen, OpenRouter, vLLM, or Ollama**, or expose all **20 tools** via `herbagent mcp` to Claude Desktop, Cursor, and OpenCode.
 
 ---
 
@@ -68,32 +64,32 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 <table>
   <tr>
     <td width="50%">
-      <img src="assets/ui_discovery.png" alt="Reverse Repurposing & Combination Synergy Lab"/>
-      <p align="center"><b>Zero-API-Key Discovery Lab</b> — Sub-second reverse disease repurposing (BH FDR) &amp; Menche–Cheng <i>s<sub>AB</sub></i> combination synergy</p>
+      <img src="assets/ui_home.png" alt="HerbAgent Analysis Workbench"/>
+      <p align="center"><b>Analysis Workbench</b><br/><sub>Natural-language MoA discovery with entity autocomplete &amp; 8 real-run replay demos</sub></p>
     </td>
     <td width="50%">
-      <img src="assets/ui_demo_huoxiang.png" alt="Live Multi-Agent Trace & Sankey"/>
-      <p align="center"><b>Zero-Shot Formula Discovery</b> — Real-time agent collaboration trace, formula decomposition &amp; Sankey flow</p>
+      <img src="assets/ui_discovery.png" alt="Zero-API-Key Discovery Lab"/>
+      <p align="center"><b>Discovery Lab (Zero-API-Key)</b><br/><sub>Sub-second reverse disease repurposing (BH FDR) &amp; Menche–Cheng <i>s<sub>AB</sub></i> synergy</sub></p>
     </td>
   </tr>
   <tr>
+    <td width="50%">
+      <img src="assets/ui_demo_huoxiang.png" alt="Zero-Shot Formula Discovery & Live Trace"/>
+      <p align="center"><b>Zero-Shot Formula Discovery</b><br/><sub>Live SSE collaboration trace, formula decomposition &amp; Sankey pathway flow</sub></p>
+    </td>
     <td width="50%">
       <img src="assets/ui_architecture.png" alt="Animated Multi-Agent Architecture"/>
-      <p align="center"><b>Live Architecture &amp; Replay</b> — Interactive 7-agent circular workflow with animated tool-call particle trails</p>
-    </td>
-    <td width="50%">
-      <img src="assets/ui_evaluation.png" alt="Comparative Benchmark Dashboard"/>
-      <p align="center"><b>Open Benchmark Dashboard</b> — Side-by-side MAS vs. ReAct vs. KG vs. LLM metrics, ablations &amp; LLM-Judge</p>
+      <p align="center"><b>Interactive Architecture Replay</b><br/><sub>7-agent circular Generate–Debate–Evolve workflow with live tool-call particles</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="assets/ui_graph.png" alt="Interactive Knowledge Graph Explorer"/>
-      <p align="center"><b>Interactive Knowledge Atlas</b> — 504 herbs, 14,315 compounds, 4,968 targets &amp; 1,416 diseases with multi-hop expansion</p>
+      <img src="assets/ui_evaluation.png" alt="Open Benchmark Dashboard"/>
+      <p align="center"><b>Open Benchmark Dashboard</b><br/><sub>Multi-system comparison, per-scenario breakdown, 61-drug ablations &amp; LLM-Judge</sub></p>
     </td>
     <td width="50%">
-      <img src="assets/ui_dataset.png" alt="Stratified 4-Hop Benchmark Dataset"/>
-      <p align="center"><b>500-Pathway Benchmark Browser</b> — Stratified across 20 pharmacological categories &amp; 13 disease systems (xlsx/jsonl)</p>
+      <img src="assets/ui_graph.png" alt="Interactive Knowledge Atlas"/>
+      <p align="center"><b>Interactive Knowledge Atlas</b><br/><sub>Explore 504 herbs, 14,315 compounds, 4,968 targets &amp; 1,416 diseases in-memory</sub></p>
     </td>
   </tr>
 </table>
@@ -103,22 +99,31 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 ## 🏗️ Architecture
 
 <p align="center">
-  <img src="assets/architecture.svg" alt="HerbAgent Architecture" width="100%"/>
+  <img src="assets/architecture.svg" alt="HerbAgent v0.5 Architecture" width="100%"/>
 </p>
 
-1. **Planner** parses natural-language queries, performs multi-lingual entity linking (CN/EN/Latin/Pinyin/Gene Symbols/Aliases), recalls domain exemplars, and routes reasoning effort (`fast` / `standard` / `slow`).
-2. **Similarity** activates for **unseen drugs**, inferring formula compositions or active constituents and transferring targets via **PubChem CACTVS fingerprint similarity (SEA, Tanimoto ≥ 0.85)**, plus deduplicating redundant hypotheses (`Tanimoto ≥ 0.90`).
-3. **Generation** runs deterministic **KG Beam Search with backtracking pruning**, scoring thousands of candidate 4-hop chains with a **13-feature logistic-regression ranker** calibrated on 322,856 training candidates + LLM pharmacological priors.
-4. **Reflection ↔ Evolution Loop** verifies Top-14 hypotheses against **KEGG/GO enrichment, STRING v12 PPI networks, and Europe PMC/PubMed co-occurrence**, critiques each path (`keep` / `revise` / `reject`), and performs targeted weak-hop mutation with elitist selection.
-5. **Ranking & Meta-Review** fuse multi-source evidence with single-call **listwise tournament reranking** and synthesize a faithful Top-8 report with PMID citations, confidence calibration, and explicit limitations.
+---
 
-See [docs/architecture.md](docs/architecture.md) for algorithmic details.
+## 🧠 Algorithmic & Systems Innovations
+
+Every claim in HerbAgent is backed by modular, unit-tested implementations (`docs/agent_algorithms.md` covers all equations and design trade-offs):
+
+| Layer | Module | Algorithm / Engineering Design |
+|---|---|---|
+| **Test-Time Scaling** | `algorithms/mcts_planner.py` | **Budgeted PUCT MCTS + Step-Level PRM** — scales exploration smoothly over $N \in [16, 256]$ rollouts on the 4-hop causal MDP. |
+| **Agentic RLVR** | `rl/reward.py` · `rl/trajectory.py` | **Verifiable Outcome/Process Reward Model**, **GRPO** group-relative advantages, and TRL/verl-ready **DPO preference pair** mining from reflection/evolution logs. |
+| **Compute Routing** | `rl/bandit_router.py` | **Disjoint LinUCB Contextual Bandit** — learns optimal `fast / standard / slow` compute allocation online (**97.6% of Oracle reward**). |
+| **Uncertainty Fusion** | `algorithms/belief_fusion.py` | **Dempster–Shafer Multi-Modal Belief Fusion** — outputs calibrated `[belief, plausibility]` bounds & inter-modality conflict $K$. |
+| **Rank Aggregation** | `algorithms/tournament.py` | **Bradley–Terry MLE + RRF + Submodular MMR** — aggregates heterogeneous signals while preventing hub-compound collapse. |
+| **Network Medicine** | `algorithms/network_synergy.py` · `repurposing.py` · `combination_synergy.py` | **Personalized PageRank (PPR) & MCSI**, **Reverse Disease Repurposing (Hypergeometric BH FDR)**, and **Menche–Cheng Separation ($s_{AB}$)**. |
+| **Grounding Audit** | `algorithms/grounding.py` | **Deterministic Claim Auditor** — verifies entity coverage & PMID provenance, catches hallucinations, and binds inline `[KG:...]` / `[PMID:...]` badges. |
+| **Eval & Runtime** | `evals/harness.py` · `engine/` | Unbiased **`Pass@k`**, **ECE / Brier**, **Paired Permutation Tests**, 6-class **Failure Taxonomy**, **`ContextBudgeter`**, **`ParallelToolExecutor`**, **`CircuitBreaker`**, and **Prometheus `/metrics`**. |
 
 ---
 
 ## 🚀 Quick Start
 
-### Option 1: Local Python Install (30 seconds)
+### 1. Local Install (30 seconds)
 
 ```bash
 git clone https://github.com/hwfengcs/HerbAgent.git
@@ -127,60 +132,61 @@ cd HerbAgent
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
-# Configure your LLM API key (DeepSeek / OpenAI / Qwen / OpenRouter / Ollama)
-cp .env.example .env
+# Instant Zero-API-Key Discovery (no LLM key needed!)
+herbagent repurpose "糖尿病" --top-k 5
+herbagent synergy "人参" "丹参"
+herbagent serve --offline          # Web Studio at http://127.0.0.1:8000
 
-# Launch Web Studio at http://127.0.0.1:8000
+# Enable live multi-agent LLM discovery (DeepSeek / OpenAI / Qwen / OpenRouter / Ollama)
+cp .env.example .env               # Fill in LLM_API_KEY
 herbagent serve
-
-# Or launch in Offline Mode (no API key needed to explore KG, benchmarks & 8 real-run demos!)
-herbagent serve --offline
 ```
 
-### Option 2: Docker Compose
+### 2. Docker Compose
 
 ```bash
 cp .env.example .env
-docker compose up --build
-# Open http://127.0.0.1:8000 (API docs at /docs)
+docker compose up --build          # Studio: :8000 | OpenAPI: /docs | Metrics: /metrics
 ```
 
-### Option 3: Python SDK & CLI
+<details>
+<summary><b>Python SDK, CLI &amp; Offline Verification Commands</b></summary>
 
 ```python
 from herbagent import MultiAgentSystem
+from herbagent.algorithms import analyze_pair_synergy, repurpose_for_disease
 
+# 1. Zero-API-Key reverse repurposing & combination synergy
+repurposed = repurpose_for_disease("糖尿病", top_k=5)
+synergy = analyze_pair_synergy("人参", "丹参")
+
+# 2. Full 7-agent MoA discovery
 mas = MultiAgentSystem()
-result = mas.run("What is the mechanism of action of Huoxiang Zhengqi Pills?")
-
+result = mas.run("藿香正气丸的作用机制是什么？")
 for p in result["answer"]["paths"]:
     print(f"[{p['rank']}] {p['drug']} → {p['ingredient']['name']} → {p['target']['symbol']} → {p['disease']['name']}")
     print("    ", p["explanation"])
 ```
 
 ```bash
-# Zero-API-Key instant discovery CLI commands (sub-second, local KG)
-herbagent repurpose "糖尿病" --top-k 10
-herbagent synergy "人参" "丹参"
-
-# Full multi-agent LLM mechanism analysis
+# CLI analysis & system telemetry
 herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？" --thinking auto
-
-# Inspect KG & model info
 herbagent info
 
-# Run Test-Time Scaling (MCTS) & LinUCB Bandit Routing verification
+# Reproduce MCTS test-time scaling & LinUCB routing curves
 python scripts/eval_scaling_and_calibration.py
 
-# Run full offline test suite (36 unit, RL/MCTS, algorithm, discovery, API & MCP tests)
+# Run all 36 offline tests (core, RL/MCTS, algorithms, discovery, FastAPI & MCP)
 pytest -v
 ```
 
+</details>
+
 ---
 
-## 🔌 Native MCP Integration
+## 🔌 Native MCP Server
 
-Plug **HerbAgent**'s 17 pharmacology tools & multi-agent MoA discovery engine directly into **Claude Desktop**, **Cursor**, or **OpenCode** via the **Model Context Protocol (MCP)**:
+Connect **HerbAgent**'s **20 pharmacology & discovery tools** directly to **Claude Desktop**, **Cursor**, or **OpenCode**:
 
 ```json
 {
@@ -198,13 +204,13 @@ Plug **HerbAgent**'s 17 pharmacology tools & multi-agent MoA discovery engine di
 }
 ```
 
-Exposes **20 MCP tools** (`search_entity`, `find_mechanism_paths`, `verify_path`, `enrichment_analysis`, `ppi_network`, `similar_compounds`, `protein_structure`, `literature_cooccurrence`, `pubmed_search`, `analyze_mechanism`, `repurpose_for_disease`, `analyze_pair_synergy`, etc.) and **2 MCP resources** (`herbagent://kg/stats`, `herbagent://architecture`). See [docs/tools_and_mcp.md](docs/tools_and_mcp.md).
+> Use `"args": ["mcp", "--offline"]` to run all KG, Bioinformatics, Reverse Repurposing, and $s_{AB}$ Synergy tools locally without an LLM key. See [docs/tools_and_mcp.md](docs/tools_and_mcp.md).
 
 ---
 
-## 📊 Benchmarks
+## 📊 Benchmarks & Scaling
 
-Evaluated on our standardized, drug-disjoint 4-hop polypharmacology benchmark (**500 sampled reference pathways across 220 drugs**: 179 seen herbs, 39 masked unseen herbs, 2 multi-herb formulas). All systems output Top-8 pathways per drug using the identical LLM backbone and 17-tool registry:
+### 1. End-to-End 4-Hop Mechanism Benchmark (220 Disjoint Drugs · 500 Pathways)
 
 | System | Ref-Precision@8 | Path-Hit@8 | MRR@8 | Compound Hit@8 | Target Hit@8 | Disease Hit@8 | KG Verifiability | Avg Latency | Cost / Drug |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -213,66 +219,104 @@ Evaluated on our standardized, drug-disjoint 4-hop polypharmacology benchmark (*
 | KG-Heuristic (No LLM) | 57.33% | 2.60% | 0.0057 | 32.20% | 18.40% | 20.00% | 82.27% | 0.1s | $0.0000 |
 | Pure LLM (No Tools) | 2.78% | 0.00% | 0.0000 | 18.00% | 11.00% | 6.80% | 4.09% | 25.4s | $0.0055 |
 
-### Key Ablation Findings (61-Drug Stratified Subset)
+### 2. Test-Time Compute Scaling & LinUCB Routing (`scripts/eval_scaling_and_calibration.py`)
 
-- **Full HerbAgent**: `71.40%` Ref-Precision@8
-- **w/o Reflection & Evolution**: `54.10%` (**−17.3 pp**) — multi-round critique & targeted mutation is the largest performance driver
-- **w/o Literature Verification**: `56.97%` (**−14.4 pp**) — Europe PMC/PubMed co-occurrence grounding dramatically reduces false positives
-- **All-Fast Mode**: `71.72%` in `16.6s` (**3.1× faster** with a modest dip in KG verifiability on unseen drugs)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>PUCT MCTS + PRM Scaling</b>
+      <table>
+        <tr><th>Simulations (<i>N</i>)</th><th align="right">Mean Top-8 Value</th><th align="right">Unique Paths</th></tr>
+        <tr><td>16</td><td align="right">0.1024</td><td align="right">1.1</td></tr>
+        <tr><td>32</td><td align="right">0.3055</td><td align="right">3.3</td></tr>
+        <tr><td>64</td><td align="right">0.7132</td><td align="right">10.0</td></tr>
+        <tr><td>128</td><td align="right">0.7398</td><td align="right">20.5</td></tr>
+        <tr><td><b>256</b></td><td align="right"><b>0.7498</b></td><td align="right"><b>39.3</b></td></tr>
+      </table>
+    </td>
+    <td width="50%" valign="top">
+      <b>LinUCB Adaptive Compute Router (300 steps)</b>
+      <table>
+        <tr><th>Routing Policy</th><th align="right">Mean Reward</th><th align="right">% Oracle</th></tr>
+        <tr><td>Always-Slow</td><td align="right">0.5323</td><td align="right">81.5%</td></tr>
+        <tr><td>Always-Fast</td><td align="right">0.6049</td><td align="right">92.6%</td></tr>
+        <tr><td><b>LinUCB Bandit (Ours)</b></td><td align="right"><b>0.6378</b></td><td align="right"><b>97.6%</b></td></tr>
+        <tr><td>Oracle Upper Bound</td><td align="right">0.6533</td><td align="right">100.0%</td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
-> **Scientific Transparency**: Reference pools are weakly supervised via KG topology and literature co-occurrence and are *not* clinical efficacy ground truth. In blind LLM-as-a-Judge evaluation (60 drugs), ReAct scored higher on narrative fluency (`4.30/5` vs `3.94/5`) while HerbAgent led Ref-Precision@8 by **+22.17 pp**. Full tables, scenario splits, and error analysis are documented in [docs/benchmarks.md](docs/benchmarks.md).
+<details>
+<summary><b>Ablation Highlights &amp; Scientific Transparency Notes</b></summary>
+
+- **61-Drug Stratified Ablation**: Removing Reflection & Evolution drops Ref-Precision@8 by **−17.3 pp** (`71.40% → 54.10%`); removing Literature Verification drops it by **−14.4 pp** (`→ 56.97%`).
+- **Transparency**: Reference pools are weakly supervised via KG topology and Europe PMC/PubMed co-occurrence (not clinical efficacy ground truth). In blind LLM-as-a-Judge scoring (60 drugs), ReAct scored higher on narrative fluency (`4.30/5` vs `3.94/5`) while HerbAgent led Ref-Precision@8 by **+22.17 pp** — directly motivating our v0.3–v0.5 deterministic citation auditor. Full tables in [docs/benchmarks.md](docs/benchmarks.md).
+
+</details>
 
 ---
 
 ## 📁 Project Structure
 
+<details>
+<summary><b>Click to expand repository layout</b></summary>
+
 ```text
 HerbAgent/
-├── herbagent/                 # Core Python package
-│   ├── algorithms/            # PUCT MCTS+PRM, DST belief fusion, Bradley-Terry/RRF/MMR, PPR, repurposing & s_AB
-│   ├── rl/                    # RLVR verifiable reward model, GRPO/DPO trajectory exporter & LinUCB compute router
-│   ├── evals/                 # Pass@k, ECE/Brier calibration, paired permutation tests & failure taxonomy
-│   ├── engine/                # ContextBudgeter, ParallelToolExecutor, DAG telemetry, circuit breaker & /metrics
-│   ├── agents/                # 7 specialized agents, Blackboard state, prompts & scoring
-│   ├── kg/                    # In-memory polypharmacology KG, masked views & entity linker
-│   ├── tools/                 # 17 KG, Bioinformatics & Literature tools + SQLite HTTP cache
-│   ├── baselines/             # ReAct single-agent, Pure LLM, and KG-Heuristic baselines
-│   ├── server/                # FastAPI SSE streaming server & KG Explorer API
-│   ├── mcp_server.py          # Native Model Context Protocol (MCP) JSON-RPC 2.0 server
-│   ├── orchestrator.py        # Generate–Debate–Evolve Supervisor workflow
-│   ├── llm.py                 # Multi-provider OpenAI-compatible client & reasoning router
-│   └── cli.py                 # Unified CLI (serve / analyze / mcp / info)
-├── frontend/                  # Zero-build minimalist Web Studio (HTML/CSS/ES Modules + ECharts)
-├── data/                      # Pre-built KG Parquet tables, 500-pathway benchmark & 8 demos
-├── experiments/results/       # Benchmark metrics, ablations & LLM-as-a-Judge summaries
-├── scripts/                   # Deterministic end-to-end KG build, ranker training & eval scripts
-├── tests/                     # Fully offline pytest suite (core, FastAPI & MCP)
-└── docs/                      # Architecture, tools/MCP, benchmarks & data pipeline guides
+├── herbagent/
+│   ├── algorithms/      # PUCT MCTS+PRM, DST belief fusion, Bradley-Terry/RRF/MMR, PPR, repurposing & s_AB
+│   ├── rl/              # RLVR verifiable reward model, GRPO/DPO trajectory exporter & LinUCB compute router
+│   ├── evals/           # Pass@k, ECE/Brier calibration, paired permutation tests & 6-class failure taxonomy
+│   ├── engine/          # ContextBudgeter, ParallelToolExecutor, DAG telemetry, CircuitBreaker & /metrics
+│   ├── agents/          # 7 specialized agents, Blackboard state, prompts & scoring
+│   ├── kg/              # In-memory polypharmacology KG (94,951 edges), masked views & entity linker
+│   ├── tools/           # 17 KG, Bioinformatics & Literature tools + rate-limited SQLite HTTP cache
+│   ├── baselines/       # ReAct single-agent, Pure LLM, and KG-Heuristic baselines
+│   ├── server/          # FastAPI SSE + Sync server, Prometheus /metrics & KG Explorer API
+│   ├── mcp_server.py    # Native Model Context Protocol (MCP) JSON-RPC 2.0 server (20 tools)
+│   └── cli.py           # Unified CLI (serve / analyze / repurpose / synergy / mcp / info)
+├── frontend/            # Zero-build Web Studio (Workbench · Discovery Lab · Architecture · Benchmarks · KG)
+├── data/                # Pre-built KG Parquet tables, 500-pathway benchmark & 8 recorded real-run demos
+├── experiments/results/ # Benchmark metrics, ablations & LLM-as-a-Judge summaries
+├── scripts/             # Reproducible KG build, ranker calibration, eval & scaling scripts
+├── tests/               # 36 fully offline pytest tests
+└── docs/                # Agent algorithms deep-dive, architecture, tools/MCP & benchmark reports
 ```
+
+</details>
 
 ---
 
 ## 🗺️ Roadmap
 
-- [x] **v0.2** — 7-agent Generate–Debate–Evolve engine, 17 KG/Bio/Lit tools, multi-provider LLM router, native MCP server, Docker & CI, interactive Web Studio
-- [x] **v0.3** — Dempster–Shafer multi-modal belief fusion, Bradley–Terry MLE + RRF + Submodular MMR selection, Personalized PageRank network synergy (`MCSI`), deterministic claim auditor & inline citation binding, DAG stage telemetry & Prometheus `/metrics`
-- [x] **v0.4** — Bi-directional **Discovery Lab** (zero-API-key reverse disease repurposing with BH FDR + Menche–Cheng $s_{AB}$ network combination synergy) across Web Studio, REST API, CLI & 20 MCP tools
-- [x] **v0.5** — **Agentic RL & Test-Time Scaling**: Budgeted PUCT MCTS + Step-Level PRM, RLVR/GRPO verifiable reward model & DPO trajectory exporter, LinUCB contextual bandit compute router, `ContextBudgeter` + `ParallelToolExecutor`, and statistical eval harness (`Pass@k`, ECE, permutation tests & failure taxonomy)
-- [ ] **v0.6** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & single-cell perturbation grounding (LINCS L1000 / CMap)
+- [x] **v0.2** — 7-agent Generate–Debate–Evolve engine, 17 tools, multi-provider LLM router, MCP server, Docker & CI
+- [x] **v0.3** — Dempster–Shafer belief fusion, Bradley–Terry/RRF + Submodular MMR, PPR synergy, citation auditor & `/metrics`
+- [x] **v0.4** — Bi-directional **Discovery Lab** (zero-API-key reverse repurposing + Menche–Cheng $s_{AB}$ synergy) & 20 MCP tools
+- [x] **v0.5** — **Agentic RLVR & Test-Time Scaling**: PUCT MCTS+PRM, GRPO/DPO exporter, LinUCB router, `ContextBudgeter` & Eval Harness
+- [ ] **v0.6** — 3D structure-based validation plugin (AutoDock Vina / DiffDock / Boltz-2) & LINCS L1000 perturbation grounding
 
 ---
 
-## 📜 Citation & License
+## ⭐ Star History & Citation
 
-Released under the [Apache 2.0 License](LICENSE). If HerbAgent accelerates your research, please consider giving us a ⭐ and citing:
+<div align="center">
+  <a href="https://star-history.com/#hwfengcs/HerbAgent&Date">
+    <img src="https://api.star-history.com/svg?repos=hwfengcs/HerbAgent&type=Date" alt="Star History Chart" width="680"/>
+  </a>
+</div>
+
+<br/>
+
+Released under the [Apache 2.0 License](LICENSE). Contributions are warmly welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```bibtex
 @software{herbagent2026,
-  title  = {HerbAgent: Multi-Agent AI Co-Scientist for Polypharmacology and Mechanism-of-Action Discovery},
+  title  = {HerbAgent: Multi-Agent AI Co-Scientist for Polypharmacology and Drug Discovery},
   author = {HerbAgent Contributors},
   year   = {2026},
   url    = {https://github.com/hwfengcs/HerbAgent}
 }
 ```
 
-> **Disclaimer**: HerbAgent is intended strictly for computational pharmacology research and hypothesis generation. Outputs do not constitute medical advice, clinical diagnosis, or prescribing guidance.
+> **Research Disclaimer**: HerbAgent is intended strictly for computational pharmacology research and hypothesis generation. Outputs do not constitute medical advice, clinical diagnosis, or prescribing guidance.
