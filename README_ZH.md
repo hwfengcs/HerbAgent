@@ -36,6 +36,11 @@
 - **未收录药物零样本泛化**：针对图谱未收录的方剂自动拆解组成并按君臣佐使加权；针对未收录药材/成分推断活性物质并通过 **PubChem 指纹 Tanimoto ≥ 0.85** 进行靶点迁移。
 - **原生 MCP（Model Context Protocol）支持**：执行 `herbagent mcp` 即可将 17 个药理科研工具与多智能体推理引擎无缝接入 **Claude Desktop、Cursor、OpenCode** 等主流 AI Agent 宿主。
 - **多模型兼容与自适应思考路由**：支持 **DeepSeek / OpenAI / Qwen / OpenRouter / vLLM / Ollama** 等所有 OpenAI 兼容接口，按任务难度自动路由 **快思考 / 标准 / 慢思考** 模式，兼顾推理深度与单次成本（平均仅 **$0.0137 / 药**）。
+- **Agent 算法与自进化 RLVR 体系（v0.5 · 详见 [算法设计文档](docs/agent_algorithms.md)）**：
+  - **测试时算力扩展（`algorithms/mcts_planner.py`）**：基于步级过程奖励模型（PRM）与 AlphaZero PUCT 策略的预算可控 MCTS 规划器，支持 $N \in [16, 256]$ 模拟预算下的测试时扩展；
+  - **可验证奖励模型与 DPO/GRPO 轨迹蒸馏（`rl/reward.py`、`rl/trajectory.py`）**：无裁判偏置的多目标可验证奖励函数（RLVR），自动计算 GRPO 组内相对优势，并将反思/演化轨迹一键导出为 TRL / verl 兼容的 DPO 偏好对数据集；
+  - **上下文多臂老虎机算力路由（`rl/bandit_router.py`）**：基于 Disjoint LinUCB 在线学习不同难度查询的最优思考模式（`fast / standard / slow`），在 300 步基准仿真中达到 Oracle 最优收益的 **97.6%**；
+  - **严格统计评测与上下文治理（`evals/harness.py`、`engine/context.py`）**：实现无偏 `Pass@k`、ECE/Brier 校准误差、配对置换显著性检验、6 类故障自动归因，以及优先级截断的 `ContextBudgeter` 与并发工具执行器 `ParallelToolExecutor`。
 - **双向计算发现引擎（v0.4 · 无需 API Key 毫秒级运行）**：
   - **反向疾病药物重定位（`algorithms/repurposing.py`）**：输入任意疾病（如糖尿病、哮喘、阿尔茨海默病），基于超几何靶点富集（BH FDR 校正）与多成分汇聚度在毫秒内筛选全库 504 味药材与 14,315 活性成分，输出机制桥接通路；
   - **配伍网络协同分析（`algorithms/combination_synergy.py`）**：实现 Menche–Cheng 经典网络分离度算法 $s_{AB} = \langle d_{AB} \rangle - (\langle d_{AA}\rangle + \langle d_{BB}\rangle)/2$，在人类 PPI 网络上量化任意药对的互补协同与靶点重叠机制；
@@ -143,7 +148,7 @@ herbagent repurpose "糖尿病" --top-k 10       # 免 Key 反向疾病药物重
 herbagent synergy "人参" "丹参"               # 免 Key 配伍 s_AB 网络协同分析
 herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？"
 herbagent info
-pytest -v   # 全离线运行 31 项核心、算法、发现、API 与 MCP 测试
+pytest -v   # 全离线运行 36 项核心、RL/MCTS、算法、发现、API 与 MCP 测试
 ```
 
 ---

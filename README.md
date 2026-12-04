@@ -46,6 +46,11 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 
 | Module | Algorithm / Architecture | What Problem It Solves |
 |---|---|---|
+| `algorithms/mcts_planner.py` | **Budgeted PUCT MCTS + Step-Level PRM** | Allocates configurable test-time simulation budgets ($N \in [16, 256]$) over the 4-hop MDP using AlphaZero PUCT exploration and a deterministic step-level Process Reward Model. |
+| `rl/reward.py` & `rl/trajectory.py` | **RLVR Reward Model, GRPO & DPO Exporter** | Multi-objective verifiable outcome/process reward ($r_{\text{kg}}, r_{\text{belief}}, r_{\text{ground}}, r_{\text{div}} - p_{\text{conflict}} - p_{\text{cost}}$), GRPO group-relative advantages, and TRL/verl-ready DPO preference pair mining from reflection/evolution logs. |
+| `rl/bandit_router.py` | **Contextual Bandit Compute Router (LinUCB)** | Online Disjoint LinUCB over query/graph features routing `fast / standard / slow` compute arms — achieves **97.6% of Oracle reward** in benchmark simulations. |
+| `evals/harness.py` | **Statistical Eval Harness & Failure Taxonomy** | Unbiased `Pass@k`, Expected Calibration Error (ECE), Brier Score, Bootstrap 95% CIs, Paired Permutation tests ($p$-values), and automated 6-class agent failure taxonomy. |
+| `engine/context.py` | **Token Context Budgeter & Parallel Tool Fan-Out** | Priority-tiered extractive prompt compression under strict token budgets + bounded concurrent tool executor with per-call timeouts and retry backoff. |
 | `algorithms/repurposing.py` | **Reverse Disease-Centric Drug Repurposing** | Screens all 504 botanical drugs & 14,315 compounds against any target disease via hypergeometric target enrichment (BH FDR) & multi-compound convergence — sub-second, **zero API key required**. |
 | `algorithms/combination_synergy.py` | **Network Separation Synergy ($s_{AB}$)** | Implements the Menche–Cheng network proximity metric $s_{AB} = \langle d_{AB} \rangle - (\langle d_{AA}\rangle + \langle d_{BB}\rangle)/2$ on the human PPI graph to classify complementary synergy vs. overlapping potentiation. |
 | `algorithms/belief_fusion.py` | **Dempster–Shafer Multi-Modal Belief Fusion** | Maps KG tiers, PubMed co-occurrence, KEGG enrichment, STRING PPI, and peer review into `(belief, disbelief, uncertainty)` mass triples combined via Dempster's rule with explicit inter-modality conflict coefficient $K$. |
@@ -53,6 +58,8 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 | `algorithms/network_synergy.py` | **Personalized PageRank (PPR) & Multi-Component Synergy Index (MCSI)** | Models tripartite `Compound → Target → Disease` subgraphs to quantify global topological centrality and Shannon-entropy-weighted multi-compound convergence. |
 | `algorithms/grounding.py` | **Deterministic Claim Auditor & Inline Citation Binder** | Programmatically verifies every generated pathway explanation against verified entities & PMIDs, flags hallucinated citations, and binds structured `[KG:...]` / `[PMID:...]` / `[KEGG:...]` provenance badges. |
 | `engine/dag.py` & `observability.py` | **Observable Stage Runner, Circuit Breaker & Prometheus `/metrics`** | Per-stage fault isolation and latency telemetry (`ExecutionReport`), sliding-failure circuit breaking, Pydantic v2 contracts, `X-Request-ID` tracing, synchronous `/api/analyze/sync` & SSE `/api/analyze`, and Prometheus metrics exposition. |
+
+> Full mathematical formulations and system design details are documented in **[docs/agent_algorithms.md](docs/agent_algorithms.md)**.
 
 ---
 
@@ -162,7 +169,10 @@ herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？"
 # Inspect KG & model info
 herbagent info
 
-# Run full offline test suite (31 unit, algorithm, discovery, API & MCP tests)
+# Run Test-Time Scaling (MCTS) & LinUCB Bandit Routing verification
+python scripts/eval_scaling_and_calibration.py
+
+# Run full offline test suite (36 unit, RL/MCTS, algorithm, discovery, API & MCP tests)
 pytest -v
 ```
 
@@ -219,8 +229,10 @@ Evaluated on our standardized, drug-disjoint 4-hop polypharmacology benchmark (*
 ```text
 HerbAgent/
 ├── herbagent/                 # Core Python package
-│   ├── algorithms/            # DST belief fusion, Bradley-Terry/RRF/MMR, PPR synergy & citation auditor
-│   ├── engine/                # Observable DAG telemetry, circuit breaker, Prometheus metrics & Pydantic v2
+│   ├── algorithms/            # PUCT MCTS+PRM, DST belief fusion, Bradley-Terry/RRF/MMR, PPR, repurposing & s_AB
+│   ├── rl/                    # RLVR verifiable reward model, GRPO/DPO trajectory exporter & LinUCB compute router
+│   ├── evals/                 # Pass@k, ECE/Brier calibration, paired permutation tests & failure taxonomy
+│   ├── engine/                # ContextBudgeter, ParallelToolExecutor, DAG telemetry, circuit breaker & /metrics
 │   ├── agents/                # 7 specialized agents, Blackboard state, prompts & scoring
 │   ├── kg/                    # In-memory polypharmacology KG, masked views & entity linker
 │   ├── tools/                 # 17 KG, Bioinformatics & Literature tools + SQLite HTTP cache
@@ -245,8 +257,8 @@ HerbAgent/
 - [x] **v0.2** — 7-agent Generate–Debate–Evolve engine, 17 KG/Bio/Lit tools, multi-provider LLM router, native MCP server, Docker & CI, interactive Web Studio
 - [x] **v0.3** — Dempster–Shafer multi-modal belief fusion, Bradley–Terry MLE + RRF + Submodular MMR selection, Personalized PageRank network synergy (`MCSI`), deterministic claim auditor & inline citation binding, DAG stage telemetry & Prometheus `/metrics`
 - [x] **v0.4** — Bi-directional **Discovery Lab** (zero-API-key reverse disease repurposing with BH FDR + Menche–Cheng $s_{AB}$ network combination synergy) across Web Studio, REST API, CLI & 20 MCP tools
-- [ ] **v0.5** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & directional modulation polarity (activation vs. inhibition)
-- [ ] **v0.6** — Single-cell & transcriptomic perturbation grounding (LINCS L1000 / CMap) + trajectory-level RL optimization
+- [x] **v0.5** — **Agentic RL & Test-Time Scaling**: Budgeted PUCT MCTS + Step-Level PRM, RLVR/GRPO verifiable reward model & DPO trajectory exporter, LinUCB contextual bandit compute router, `ContextBudgeter` + `ParallelToolExecutor`, and statistical eval harness (`Pass@k`, ECE, permutation tests & failure taxonomy)
+- [ ] **v0.6** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & single-cell perturbation grounding (LINCS L1000 / CMap)
 
 ---
 
