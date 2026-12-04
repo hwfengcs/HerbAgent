@@ -36,6 +36,12 @@
 - **未收录药物零样本泛化**：针对图谱未收录的方剂自动拆解组成并按君臣佐使加权；针对未收录药材/成分推断活性物质并通过 **PubChem 指纹 Tanimoto ≥ 0.85** 进行靶点迁移。
 - **原生 MCP（Model Context Protocol）支持**：执行 `herbagent mcp` 即可将 17 个药理科研工具与多智能体推理引擎无缝接入 **Claude Desktop、Cursor、OpenCode** 等主流 AI Agent 宿主。
 - **多模型兼容与自适应思考路由**：支持 **DeepSeek / OpenAI / Qwen / OpenRouter / vLLM / Ollama** 等所有 OpenAI 兼容接口，按任务难度自动路由 **快思考 / 标准 / 慢思考** 模式，兼顾推理深度与单次成本（平均仅 **$0.0137 / 药**）。
+- **算法与工程核心创新（v0.3）**：
+  - **Dempster–Shafer 多源信念融合（`algorithms/belief_fusion.py`）**：将知识图谱证据等级、文献共现、KEGG 富集、STRING PPI 中心性与审稿结论统一映射为 `(belief, disbelief, uncertainty)` 质量函数并按 Dempster 规则融合，显式量化模态冲突系数 $K$ 与认知不确定度。
+  - **Bradley–Terry MLE + RRF + 子模 MMR 排序（`algorithms/tournament.py`）**：通过 MM 迭代将锦标赛排序转化为潜在 Elo 强度，使用尺度不变的倒数排名融合（RRF）聚合多路排序，并以子模最大边际相关性（MMR）替代启发式截断，避免输出坍缩至少数高频成分。
+  - **多成分网络协同拓扑评分（`algorithms/network_synergy.py`）**：在药物专属三部异构子图（成分→靶点→疾病）上计算 **Personalized PageRank（PPR）** 与香农熵加权的 **多成分协同指数（MCSI）**。
+  - **确定性证据审计与内联引用绑定（`algorithms/grounding.py`）**：自动核验每条生成解释的实体覆盖率与 PMID 真实性，拦截幻觉文献编号并自动绑定 `[KG:...]` / `[PMID:...]` / `[KEGG:...]` 可追溯标签。
+  - **生产级可观测架构（`engine/`）**：DAG 阶段级容错遥测（`ExecutionReport`）、滑动故障熔断器（`CircuitBreaker`）、Pydantic v2 强契约、`X-Request-ID` 链路追踪、同步 `/api/analyze/sync` 与流式 SSE 双接口，以及原生 Prometheus `/metrics` 指标暴露。
 - **交互式 Web Studio**：极简科研工作台，支持 SSE 实时协作轨迹、实时假设池、桑基图、可回放的动画架构图、四系统评测看板及交互式知识图谱浏览器。
 
 ---
@@ -131,7 +137,7 @@ for p in result["answer"]["paths"]:
 ```bash
 herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？"
 herbagent info
-pytest -v   # 全离线运行 22 项核心、API 与 MCP 测试
+pytest -v   # 全离线运行 28 项核心、算法、API 与 MCP 测试
 ```
 
 ---
@@ -179,8 +185,8 @@ pytest -v   # 全离线运行 22 项核心、API 与 MCP 测试
 ## 🗺️ 路线图
 
 - [x] **v0.2** — 7 智能体生成-辩论-演化架构、17 科研工具、多模型适配、原生 MCP Server、Docker & CI、Web Studio
-- [ ] **v0.3** — 逐句内联文献/富集证据绑定、调控方向极性识别（激活/抑制）与负向证据检索
-- [ ] **v0.4** — 3D 分子对接与结合亲和力插件（AutoDock Vina / DiffDock / Boltz-2）
+- [x] **v0.3** — Dempster–Shafer 多源信念融合、Bradley–Terry + RRF + 子模 MMR 选优、PPR 网络协同指数（MCSI）、确定性证据审计与内联引用绑定、DAG 遥测与 Prometheus `/metrics`
+- [ ] **v0.4** — 3D 分子对接与结合亲和力插件（AutoDock Vina / DiffDock / Boltz-2）及调控方向极性识别（激活/抑制）
 - [ ] **v0.5** — 单细胞/转录组扰动图谱（LINCS L1000 / CMap）融合与轨迹级强化学习优化
 
 ---

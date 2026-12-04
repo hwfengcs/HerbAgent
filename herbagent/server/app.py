@@ -4,8 +4,10 @@ Endpoints
 ---------
 GET  /                       Web Studio frontend
 GET  /health                 Health & readiness probe
+GET  /metrics                Prometheus-compatible runtime metrics
 GET  /api/meta               KG statistics, active model, agents & tool registry
 POST /api/analyze            Run Multi-Agent or ReAct analysis via Server-Sent Events (SSE)
+POST /api/analyze/sync       Synchronous JSON analysis endpoint for programmatic pipelines
 GET  /api/demos              Recorded interactive demo list
 GET  /api/demos/{id}         Full demo trace & result for offline replay
 GET  /api/eval               Comparative benchmark metrics, ranker calibration & LLM-as-a-Judge
@@ -20,25 +22,31 @@ from __future__ import annotations
 import json
 import queue
 import threading
+import uuid
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.responses import FileResponse, PlainTextResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel
 
 from .. import __version__
 from ..config import DATASET_DIR, EXPERIMENTS_DIR, FRONTEND_DIR, LLM_MODEL, ROOT
+from ..engine.observability import METRICS
+from ..engine.schemas import AnalyzeRequest, HealthResponse
 from ..kg.graph import KGView, get_kg
 from ..kg.linker import EntityLinker
 from ..orchestrator import MultiAgentSystem
+from ..tools import TOOLS
 from .graph import router as graph_router
 
 DEMO_DIR = ROOT / "data" / "demos"
 app = FastAPI(
-    title="HerbAgent · Multi-Agent Polypharmacology Engine",
+    title="HerbAgent · Multi-Agent Polypharmacology & MoA Discovery Engine",
     version=__version__,
-    description="Multi-Agent AI Co-Scientist for Natural Product Mechanism-of-Action Discovery.",
+    description=(
+        "Multi-Agent AI Co-Scientist with Dempster-Shafer Belief Fusion, Bradley-Terry/RRF "
+        "Tournament Ranking, Submodular MMR Selection, 17 Bio/KG/Lit Tools & Native MCP Server."
+    ),
 )
 app.add_middleware(
     CORSMiddleware,
@@ -47,6 +55,16 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(graph_router)
+
+
+@app.middleware("http")
+async def request_tracing_middleware(request: Request, call_next):
+    req_id = request.headers.get("X-Request-ID") or uuid.uuid4().hex[:12]
+    response = await call_next(request)
+    response.headers["X-Request-ID"] = req_id
+    METRICS.inc_http(request.method, request.url.path, response.status_code)
+    return response
+
 
 _system: MultiAgentSystem | None = None
 _lock = threading.Lock()
@@ -60,21 +78,25 @@ def system() -> MultiAgentSystem:
     return _system
 
 
-class AnalyzeRequest(BaseModel):
-    query: str
-    thinking: str = "auto"  # auto | fast | standard | slow
-    engine: str = "mas"  # mas | react
-    options: dict = {}
-
-
-# ---------------------------------------------------------------- Health & Frontend
-@app.get("/health")
+# ---------------------------------------------------------------- Health, Metrics & Frontend
+@app.get("/health", response_model=HealthResponse, tags=["system"])
 def health():
     kg = get_kg()
-    return {"status": "ok", "version": __version__, "model": LLM_MODEL, "herbs": kg.stats()["herbs"]}
+    return HealthResponse(
+        status="ok",
+        version=__version__,
+        model=LLM_MODEL,
+        herbs=kg.stats()["herbs"],
+        tools=len(TOOLS),
+    )
 
 
-@app.get("/")
+@app.get("/metrics", response_class=PlainTextResponse, tags=["system"])
+def metrics():
+    return METRICS.render_prometheus(kg_stats=get_kg().stats())
+
+
+@app.get("/", include_in_schema=False)
 def index():
     return FileResponse(FRONTEND_DIR / "index.html")
 
@@ -83,7 +105,7 @@ app.mount("/assets", StaticFiles(directory=FRONTEND_DIR / "assets"), name="asset
 
 
 # ---------------------------------------------------------------- Metadata & Search
-@app.get("/api/meta")
+@app.get("/api/meta", tags=["metadata"])
 def meta():
     kg = get_kg()
     return {
@@ -94,14 +116,14 @@ def meta():
     }
 
 
-@app.get("/api/search")
+@app.get("/api/search", tags=["knowledge-graph"])
 def search(q: str, k: int = 8):
     linker = EntityLinker(KGView(get_kg()))
     return {"results": linker.search(q, k=k) if q.strip() else []}
 
 
-# ---------------------------------------------------------------- Streaming Analysis (SSE)
-@app.post("/api/analyze")
+# ---------------------------------------------------------------- Streaming & Sync Analysis
+@app.post("/api/analyze", tags=["analysis"])
 def analyze(req: AnalyzeRequest):
     q: queue.Queue = queue.Queue()
     DONE = object()
@@ -148,8 +170,19 @@ def analyze(req: AnalyzeRequest):
     )
 
 
+@app.post("/api/analyze/sync", tags=["analysis"])
+def analyze_sync(req: AnalyzeRequest):
+    if req.engine == "react":
+        from ..baselines.react_agent import ReActAgent
+
+        result = ReActAgent().run(req.query)
+    else:
+        result = system().run(req.query, options={**req.options, "thinking": req.thinking}, save=True)
+    return {k: v for k, v in result.items() if k != "trace"}
+
+
 # ---------------------------------------------------------------- Recorded Demos
-@app.get("/api/demos")
+@app.get("/api/demos", tags=["demos"])
 def demos():
     out = []
     for p in sorted(DEMO_DIR.glob("*.json")):
@@ -170,7 +203,7 @@ def demos():
     return {"demos": sorted(out, key=lambda x: order.get(x["id"].split("_")[0], 9))}
 
 
-@app.get("/api/demos/{demo_id}")
+@app.get("/api/demos/{demo_id}", tags=["demos"])
 def demo(demo_id: str):
     p = DEMO_DIR / f"{demo_id}.json"
     if not p.exists():
@@ -179,7 +212,7 @@ def demo(demo_id: str):
 
 
 # ---------------------------------------------------------------- Benchmarks & Dataset
-@app.get("/api/eval")
+@app.get("/api/eval", tags=["benchmarks"])
 def evaluation():
     res = EXPERIMENTS_DIR / "results"
     load = lambda n: json.loads((res / n).read_text(encoding="utf-8")) if (res / n).exists() else {}  # noqa: E731
@@ -196,7 +229,7 @@ def _test_records() -> list[dict]:
     return [json.loads(x) for x in p.read_text(encoding="utf-8").splitlines()] if p.exists() else []
 
 
-@app.get("/api/dataset")
+@app.get("/api/dataset", tags=["benchmarks"])
 def dataset(setting: str = "", q: str = "", category: str = "", page: int = 1, size: int = 20):
     rows = _test_records()
     if setting:
@@ -211,13 +244,13 @@ def dataset(setting: str = "", q: str = "", category: str = "", page: int = 1, s
     return {"total": total, "page": page, "size": size, "rows": rows}
 
 
-@app.get("/api/dataset/stats")
+@app.get("/api/dataset/stats", tags=["benchmarks"])
 def dataset_stats():
     p = DATASET_DIR / "dataset_stats.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
-@app.get("/download/{name}")
+@app.get("/download/{name}", tags=["benchmarks"])
 def download(name: str):
     allowed = {"test.xlsx", "test.jsonl", "train.jsonl", "dev.jsonl"}
     if name not in allowed or not (DATASET_DIR / name).exists():

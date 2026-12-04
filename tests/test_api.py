@@ -15,6 +15,12 @@ def test_health_and_meta(client):
     h = client.get("/health")
     assert h.status_code == 200
     assert h.json()["status"] == "ok"
+    assert h.headers.get("X-Request-ID")
+
+    prom = client.get("/metrics")
+    assert prom.status_code == 200
+    assert "herbagent_uptime_seconds" in prom.text
+    assert 'herbagent_kg_entities{type="herbs"} 504' in prom.text
 
     m = client.get("/api/meta")
     assert m.status_code == 200

@@ -27,6 +27,8 @@ from .agents.reflection import ReflectionAgent
 from .agents.scoring import evidence_chain, template_explanation
 from .agents.similarity import SimilarityAgent
 from .agents.state import Blackboard, to_jsonable
+from .engine.dag import ExecutionReport, StageTelemetry
+from .engine.observability import METRICS
 from .kg.graph import KGView, get_kg
 from .llm import LLMClient
 from .tools.base import TOOLS, RunContext
@@ -90,41 +92,53 @@ class MultiAgentSystem:
         options = dict(options or {})
         ctx = RunContext(view=view or KGView(get_kg()), on_event=on_event, options=options)
         bb = Blackboard(query=query)
+        report = ExecutionReport()
         t0 = time.time()
+        METRICS.start_run()
         ctx.emit("run_start", None, query=query, options=options)
 
         def stage(agent_id: str, method: str, title: str, **kw) -> None:
             agent = self.agents[agent_id]
             ctx.emit("agent_start", agent.name, label=agent.label, title=title, method=method)
             ts = time.time()
+            status, err_msg = "ok", None
             try:
                 getattr(agent, method)(bb, ctx, **kw)
-            except Exception as e:  # 单个智能体失败时记录错误并继续，保证有输出
-                ctx.emit("error", agent.name, message=f"{type(e).__name__}: {e}")
-            ctx.emit("agent_end", agent.name, label=agent.label, title=title, latency=round(time.time() - ts, 2))
+            except Exception as e:
+                status, err_msg = "failed", f"{type(e).__name__}: {e}"
+                ctx.emit("error", agent.name, message=err_msg)
+            dur = time.time() - ts
+            report.record(StageTelemetry(agent=agent.name, method=method, title=title, latency_s=dur, status=status, error=err_msg))
+            ctx.emit("agent_end", agent.name, label=agent.label, title=title, latency=round(dur, 2))
 
-        stage("planner", "run", "问题解析与规划")
-        if not bb.drug.get("seen"):
-            stage("similarity", "generalize", "泛化推断")
-        stage("generation", "run", "候选通路生成")
-        if bb.hypotheses:
-            stage("similarity", "cluster", "相似性聚类")
-            stage("ranking", "initial", "初排")
-            if options.get("use_reflection", True):
-                rounds = int(options.get("rounds", 2))
-                for r in range(1, rounds + 1):  # 生成—辩论—演化 闭环
-                    stage("reflection", "run", f"多源核验与审稿（第{r}轮）", round_no=r)
-                    stage("evolution", "run", f"定向演化（第{r}轮）", last_round=(r == rounds))
-                    if not EvolutionAgent.has_pending(bb):
-                        break
-            stage("ranking", "final", "证据融合与锦标赛重排")
-            stage("meta_review", "run", "机制解析报告")
-        result = build_result(bb, ctx, time.time() - t0)
-        ctx.emit("final", None, result={k: v for k, v in result.items() if k != "trace"})
-        result["trace"] = ctx.trace
-        if save:
-            save_run({k: v for k, v in result.items() if k != "trace"})
-        return result
+        try:
+            stage("planner", "run", "问题解析与规划")
+            if not bb.drug.get("seen"):
+                stage("similarity", "generalize", "泛化推断")
+            stage("generation", "run", "候选通路生成")
+            if bb.hypotheses:
+                stage("similarity", "cluster", "相似性聚类")
+                stage("ranking", "initial", "初排")
+                if options.get("use_reflection", True):
+                    rounds = int(options.get("rounds", 2))
+                    for r in range(1, rounds + 1):
+                        stage("reflection", "run", f"多源核验与审稿（第{r}轮）", round_no=r)
+                        stage("evolution", "run", f"定向演化（第{r}轮）", last_round=(r == rounds))
+                        if not EvolutionAgent.has_pending(bb):
+                            break
+                stage("ranking", "final", "证据融合与锦标赛重排")
+                stage("meta_review", "run", "机制解析报告")
+            elapsed = time.time() - t0
+            result = build_result(bb, ctx, elapsed, report=report)
+            METRICS.finish_run("mas", elapsed, error=report.failed_stages > 0)
+            ctx.emit("final", None, result={k: v for k, v in result.items() if k != "trace"})
+            result["trace"] = ctx.trace
+            if save:
+                save_run({k: v for k, v in result.items() if k != "trace"})
+            return result
+        except Exception:
+            METRICS.finish_run("mas", time.time() - t0, error=True)
+            raise
 
 
 def path_view(h, rank: int) -> dict:
@@ -136,7 +150,7 @@ def path_view(h, rank: int) -> dict:
             "explanation": h.explanation or template_explanation(h)}
 
 
-def build_result(bb: Blackboard, ctx: RunContext, elapsed: float) -> dict:
+def build_result(bb: Blackboard, ctx: RunContext, elapsed: float, report: ExecutionReport | None = None) -> dict:
     hids = bb.final.get("hids") or []
     final = [bb.get(h) for h in hids if bb.get(h)]
     if not final:  # 未经元评审（如消融或异常）时直接取当前排序
@@ -158,9 +172,11 @@ def build_result(bb: Blackboard, ctx: RunContext, elapsed: float) -> dict:
         "query": bb.query, "drug": bb.drug, "thinking_mode": bb.thinking_mode, "plan": bb.plan,
         "answer": {"summary": bb.final.get("summary", ""), "confidence": bb.final.get("confidence", ""),
                    "confidence_reason": bb.final.get("confidence_reason", ""),
-                   "limitations": bb.final.get("limitations", ""), "paths": paths},
-        "prior": bb.prior, "generalization": bb.generalization, "clusters": bb.clusters,
+                   "limitations": bb.final.get("limitations", ""),
+                   "grounding": bb.final.get("grounding", {}), "paths": paths},
+        "prior": bb.prior, "generalization": bb.generalization, "clusters": bb.clusters, "synergy": bb.synergy,
         "bio": {k: v for k, v in bb.bio.items() if k not in ("gene2terms", "degree")}, "reviews": bb.reviews, "evolution_log": bb.evolution_log, "memory_hits": bb.memory_hits,
         "ranked_all": ranked[:100], "n_candidates": 0 if bb.candidates is None else int(len(bb.candidates)),
-        "usage": ctx.usage.to_dict(), "tool_stats": ctx.tool_stats, "latency_s": round(elapsed, 2),
+        "usage": ctx.usage.to_dict(), "tool_stats": ctx.tool_stats,
+        "execution": report.to_dict() if report is not None else {}, "latency_s": round(elapsed, 2),
     })

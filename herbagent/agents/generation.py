@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import pandas as pd
 
+from ..algorithms.network_synergy import compute_drug_synergy
 from ..tools.base import RunContext
 from ..tools.kg_tools import path_record, ranked_candidates, select_diverse
 from . import prompts
@@ -82,9 +83,24 @@ class GenerationAgent(BaseAgent):
                             f"疾病方向 {'、'.join(systems)}")
 
         cands = cands.copy()
+        # Personalized PageRank & Multi-Component Synergy Index over the drug's active subgraph
+        if ctx.opt("use_synergy", True):
+            sym_map = {int(tid): kg.targets[int(tid)].get("symbol", str(tid)) for tid in cands.target_id.unique()}
+            synergy = compute_drug_synergy(cands.head(1500), target_symbols=sym_map)
+            bb.synergy = synergy.to_dict()
+            cands["f_target_ppr"] = cands.target_id.astype(int).map(lambda t: synergy.target_ppr.get(t, 0.0))
+            cands["f_disease_ppr"] = cands.disease_id.astype(int).map(lambda d: synergy.disease_ppr.get(d, 0.0))
+        else:
+            cands["f_target_ppr"] = 0.0
+            cands["f_disease_ppr"] = 0.0
         cands["f_prior_ing"] = cands.mol_id.isin(key).astype(float)
         cands["f_prior_dis"] = cands.system.isin(systems).astype(float)
-        cands["gen_score"] = cands.kg_score + W["prior_ing"] * cands.f_prior_ing + W["prior_dis"] * cands.f_prior_dis
+        cands["gen_score"] = (
+            cands.kg_score
+            + W["prior_ing"] * cands.f_prior_ing
+            + W["prior_dis"] * cands.f_prior_dis
+            + 0.15 * cands.f_target_ppr
+        )
         cands = cands.sort_values(["gen_score", "mol_id", "target_id", "disease_id"], ascending=[False, True, True, True])
         bb.candidates = cands
 

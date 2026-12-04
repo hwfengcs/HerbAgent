@@ -1,6 +1,7 @@
 """元评审智能体：汇总多智能体结论，撰写最终的机制解析报告（可解释性话语）。"""
 from __future__ import annotations
 
+from ..algorithms.grounding import audit_pathway_explanation, bind_inline_citations
 from ..tools.base import RunContext
 from . import prompts
 from .base import BaseAgent
@@ -46,13 +47,23 @@ class MetaReviewAgent(BaseAgent):
         mode = "fast"  # 选择/排序/写作类任务用快思考；深度推理留给反思与泛化
         data = self.ask_json(ctx, prompts.META_REVIEW, context, mode=mode, purpose="撰写机制解析报告")
         exp = {str(p.get("hid")): p.get("explanation", "") for p in data.get("paths", []) or []}
+        audits = []
         for h in final:
-            h.explanation = exp.get(h.hid) or template_explanation(h)
+            raw_exp = exp.get(h.hid) or template_explanation(h)
+            audit = audit_pathway_explanation(h, raw_exp)
+            h.support["grounding"] = audit.to_dict()
+            h.explanation = bind_inline_citations(raw_exp, audit) if ctx.opt("bind_citations", True) else raw_exp
+            audits.append(audit)
+        mean_grounding = round(sum(a.grounding_score for a in audits) / len(audits), 4) if audits else 0.0
         bb.final = {
             "summary": data.get("summary") or "；".join(h.explanation for h in final[:2]),
             "confidence": data.get("confidence", "medium"),
             "confidence_reason": data.get("confidence_reason", ""),
             "limitations": data.get("limitations", "成分-靶点关系主要来自 TCMSP 计算预测，结论需实验验证。"),
             "hids": [h.hid for h in final],
+            "grounding": {
+                "mean_score": mean_grounding,
+                "unverified_pmids": sum(len(a.unverified_pmids) for a in audits),
+            },
         }
-        self.think(ctx, f"报告完成：输出 {len(final)} 条机制通路，置信度 {bb.final['confidence']}")
+        self.think(ctx, f"报告完成：输出 {len(final)} 条机制通路，置信度 {bb.final['confidence']}，证据忠实度审计 {mean_grounding:.0%}")

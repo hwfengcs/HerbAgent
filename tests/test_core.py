@@ -153,6 +153,9 @@ def test_orchestrator_offline(query):
     paths = r["answer"]["paths"]
     assert 1 <= len(paths) <= 8
     assert all(p["explanation"] for p in paths)
+    assert all("belief" in p["support"] and "grounding" in p["support"] for p in paths)
+    assert r["execution"]["n_stages"] >= 5 and r["execution"]["failed_stages"] == 0
+    assert "mcsi" in r["synergy"]
 
 
 def test_evaluator_exact_match(kg):

@@ -18,11 +18,11 @@ All seven specialized agents coordinate via a shared **`Blackboard`** (`herbagen
 |---|---|---|---|
 | 1 | **Planner** | Fast | Query parsing, entity linking (exact → alias → de-processing → fuzzy ≥0.85), adaptive reasoning routing, exemplar memory recall |
 | 2 | **Similarity** | Slow (unseen) | Zero-shot unseen formula/herb/compound generalization, PubChem CACTVS Tanimoto ≥0.85 SEA target transfer, and candidate deduplication (Tanimoto ≥0.90) |
-| 3 | **Generation** | Fast | Exhaustive KG beam search with backtracking pruning, 13-feature calibrated logistic-regression ranker, and LLM pharmacological priors |
-| 4 | **Ranking** | Fast | Multi-evidence score fusion (KG + log-compressed literature + KEGG + PPI + critique verdicts) and single-call listwise tournament reranking (35% Borda / 65% evidence) with diversity caps |
+| 3 | **Generation** | Fast | Exhaustive KG beam search with backtracking pruning, 13-feature calibrated ranker, **Personalized PageRank (PPR) & Multi-Component Synergy Index (`MCSI`)**, and LLM priors |
+| 4 | **Ranking** | Fast | **Dempster–Shafer multi-modal belief fusion**, **Bradley–Terry MLE** tournament ratings, **Reciprocal Rank Fusion (RRF)**, and **Submodular MMR** diversity selection |
 | 5 | **Reflection** | Standard / Fast | KEGG/GO enrichment (hypergeometric + BH FDR), STRING v12 PPI topology, Europe PMC/PubMed co-occurrence checks, and LLM peer review (`keep` / `revise` / `reject`) |
 | 6 | **Evolution** | Algorithmic | Targeted weak-hop mutation on `revise` hypotheses, elitist selection (replace only if evidence score strictly improves), and diversity-aware backfill for `reject` slots (up to 2 rounds) |
-| 7 | **Meta-Review** | Fast | Evidence-faithful synthesis of Top-8 pathways, multi-target synergy overview, explicit confidence calibration, and limitation reporting |
+| 7 | **Meta-Review** | Fast | Evidence-faithful synthesis of Top-8 pathways, **deterministic claim & PMID grounding audit**, inline provenance badge binding (`[KG:...]` / `[PMID:...]`), and explicit limitation reporting |
 
 ## 3. Adaptive Reasoning-Effort Routing
 

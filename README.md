@@ -13,11 +13,11 @@
 
 **English** | [简体中文](README_ZH.md)
 
-*An open-source **Multi-Agent AI Co-Scientist** for polypharmacology & natural-product mechanism-of-action discovery.*
+*An open-source **Multi-Agent AI Co-Scientist** for multi-target polypharmacology & drug mechanism-of-action discovery.*
 <br/>
-*Given any formula, medicinal herb, or bioactive compound, **HerbAgent** discovers, debates, evolves, and verifies 4-hop causal hypotheses — **`Drug → Active Compound → Human Target → Disease`** — grounded in knowledge graphs, bioinformatics, and PubMed literature.*
+*Given any multi-herb formulation, medicinal herb, or bioactive compound, **HerbAgent** runs a **Generate–Debate–Evolve** multi-agent engine with **Dempster–Shafer belief fusion**, **Bradley–Terry / RRF + Submodular MMR ranking**, **Personalized PageRank synergy scoring**, and **deterministic citation auditing** to synthesize verifiable 4-hop causal pathways (`Drug → Active Compound → Human Target → Disease`).*
 
-[Quick Start](#-quick-start) · [Live Studio](#-web-studio-showcase) · [Architecture](#-architecture) · [MCP Server](#-native-mcp-integration) · [Benchmarks](#-benchmarks) · [Roadmap](#-roadmap)
+[Quick Start](#-quick-start) · [Innovations](#-algorithmic--engineering-innovations) · [Live Studio](#-web-studio-showcase) · [Architecture](#-architecture) · [MCP Server](#-native-mcp-integration) · [Benchmarks](#-benchmarks) · [Roadmap](#-roadmap)
 
 </div>
 
@@ -37,6 +37,20 @@ Complex multi-component therapeutics (botanical drugs, polyherbal formulas, natu
 | **Native MCP Server** | Run `herbagent mcp` to expose all 17 pharmacology tools + end-to-end MoA reasoning directly inside **Claude Desktop, Cursor, OpenCode**, or any MCP-compatible agent host. |
 | **Provider-Agnostic LLM Layer** | Works out-of-the-box with **DeepSeek, OpenAI, Qwen, OpenRouter, vLLM, and Ollama**, featuring **Adaptive Reasoning-Effort Routing** (`fast` / `standard` / `slow`) for optimal cost/accuracy trade-offs. |
 | **Interactive Web Studio** | Minimalist real-time workspace with live collaboration trace, live hypothesis pool, Sankey pathway flows, animated architecture replay, comparative benchmarks, and interactive KG exploration. |
+
+---
+
+## 🧠 Algorithmic & Engineering Innovations
+
+Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, graph-theoretic, and systems-engineering foundations (`herbagent/algorithms/` & `herbagent/engine/`):
+
+| Module | Algorithm / Architecture | What Problem It Solves |
+|---|---|---|
+| `algorithms/belief_fusion.py` | **Dempster–Shafer Multi-Modal Belief Fusion** | Maps KG tiers, PubMed co-occurrence, KEGG enrichment, STRING PPI, and peer review into `(belief, disbelief, uncertainty)` mass triples combined via Dempster's rule with explicit inter-modality conflict coefficient $K$. |
+| `algorithms/tournament.py` | **Bradley–Terry MLE + RRF + Submodular MMR** | Solves latent tournament ratings via Minorization–Maximization, fuses heterogeneous scales via Reciprocal Rank Fusion, and selects Top-$K$ pathways maximizing $\lambda \cdot \text{Rel}(h) - (1-\lambda)\max_{s\in S}\text{Sim}(h,s)$ to prevent hub-compound collapse. |
+| `algorithms/network_synergy.py` | **Personalized PageRank (PPR) & Multi-Component Synergy Index (MCSI)** | Models tripartite `Compound → Target → Disease` subgraphs to quantify global topological centrality and Shannon-entropy-weighted multi-compound convergence. |
+| `algorithms/grounding.py` | **Deterministic Claim Auditor & Inline Citation Binder** | Programmatically verifies every generated pathway explanation against verified entities & PMIDs, flags hallucinated citations, and binds structured `[KG:...]` / `[PMID:...]` / `[KEGG:...]` provenance badges. |
+| `engine/dag.py` & `observability.py` | **Observable Stage Runner, Circuit Breaker & Prometheus `/metrics`** | Per-stage fault isolation and latency telemetry (`ExecutionReport`), sliding-failure circuit breaking, Pydantic v2 contracts, `X-Request-ID` tracing, synchronous `/api/analyze/sync` & SSE `/api/analyze`, and Prometheus metrics exposition. |
 
 ---
 
@@ -142,7 +156,7 @@ herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？"
 # Inspect KG & model info
 herbagent info
 
-# Run full offline test suite (22 unit, API & MCP tests — no API key required)
+# Run full offline test suite (28 unit, algorithm, API & MCP tests — no API key required)
 pytest -v
 ```
 
@@ -199,6 +213,8 @@ Evaluated on our standardized, drug-disjoint 4-hop polypharmacology benchmark (*
 ```text
 HerbAgent/
 ├── herbagent/                 # Core Python package
+│   ├── algorithms/            # DST belief fusion, Bradley-Terry/RRF/MMR, PPR synergy & citation auditor
+│   ├── engine/                # Observable DAG telemetry, circuit breaker, Prometheus metrics & Pydantic v2
 │   ├── agents/                # 7 specialized agents, Blackboard state, prompts & scoring
 │   ├── kg/                    # In-memory polypharmacology KG, masked views & entity linker
 │   ├── tools/                 # 17 KG, Bioinformatics & Literature tools + SQLite HTTP cache
@@ -221,8 +237,8 @@ HerbAgent/
 ## 🗺️ Roadmap
 
 - [x] **v0.2** — 7-agent Generate–Debate–Evolve engine, 17 KG/Bio/Lit tools, multi-provider LLM router, native MCP server, Docker & CI, interactive Web Studio
-- [ ] **v0.3** — Sentence-level inline PMID/KEGG citation binding, directional modulation polarity (activation vs. inhibition), and negative-evidence mining
-- [ ] **v0.4** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets)
+- [x] **v0.3** — Dempster–Shafer multi-modal belief fusion, Bradley–Terry MLE + RRF + Submodular MMR selection, Personalized PageRank network synergy (`MCSI`), deterministic claim auditor & inline citation binding, DAG stage telemetry & Prometheus `/metrics`
+- [ ] **v0.4** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & directional modulation polarity (activation vs. inhibition)
 - [ ] **v0.5** — Single-cell & transcriptomic perturbation grounding (LINCS L1000 / CMap) + trajectory-level RL optimization
 
 ---

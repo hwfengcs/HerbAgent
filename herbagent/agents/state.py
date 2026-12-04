@@ -55,6 +55,7 @@ class Blackboard:
     hypotheses: list[Hypothesis] = field(default_factory=list)
     clusters: list = field(default_factory=list)
     bio: dict = field(default_factory=dict)            # 富集 / PPI 结果
+    synergy: dict = field(default_factory=dict)        # 多成分网络协同拓扑画像（PPR & MCSI）
     reviews: list = field(default_factory=list)        # 反思记录
     evolution_log: list = field(default_factory=list)
     memory_hits: list = field(default_factory=list)
