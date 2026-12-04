@@ -30,9 +30,11 @@ from fastapi.responses import FileResponse, PlainTextResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 from .. import __version__
+from ..algorithms.combination_synergy import analyze_pair_synergy
+from ..algorithms.repurposing import repurpose_for_disease
 from ..config import DATASET_DIR, EXPERIMENTS_DIR, FRONTEND_DIR, LLM_MODEL, ROOT
 from ..engine.observability import METRICS
-from ..engine.schemas import AnalyzeRequest, HealthResponse
+from ..engine.schemas import AnalyzeRequest, HealthResponse, RepurposeRequest, SynergyRequest
 from ..kg.graph import KGView, get_kg
 from ..kg.linker import EntityLinker
 from ..orchestrator import MultiAgentSystem
@@ -179,6 +181,27 @@ def analyze_sync(req: AnalyzeRequest):
     else:
         result = system().run(req.query, options={**req.options, "thinking": req.thinking}, save=True)
     return {k: v for k, v in result.items() if k != "trace"}
+
+
+# ---------------------------------------------------------------- Reverse Repurposing & Synergy
+@app.get("/api/repurpose", tags=["discovery"])
+def repurpose_get(disease: str, top_k: int = 10):
+    return repurpose_for_disease(disease, top_k=top_k)
+
+
+@app.post("/api/repurpose", tags=["discovery"])
+def repurpose_post(req: RepurposeRequest):
+    return repurpose_for_disease(req.disease, top_k=req.top_k)
+
+
+@app.get("/api/synergy", tags=["discovery"])
+def synergy_get(drug_a: str, drug_b: str):
+    return analyze_pair_synergy(drug_a, drug_b)
+
+
+@app.post("/api/synergy", tags=["discovery"])
+def synergy_post(req: SynergyRequest):
+    return analyze_pair_synergy(req.drug_a, req.drug_b)
 
 
 # ---------------------------------------------------------------- Recorded Demos

@@ -21,3 +21,13 @@ class HealthResponse(BaseModel):
     model: str
     herbs: int
     tools: int
+
+
+class RepurposeRequest(BaseModel):
+    disease: str = Field(..., min_length=1, max_length=200, description="Target disease name (CN or EN)")
+    top_k: int = Field(default=10, ge=1, le=50)
+
+
+class SynergyRequest(BaseModel):
+    drug_a: str = Field(..., min_length=1, max_length=200, description="First herb, formula, or compound")
+    drug_b: str = Field(..., min_length=1, max_length=200, description="Second herb, formula, or compound")

@@ -46,6 +46,8 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 
 | Module | Algorithm / Architecture | What Problem It Solves |
 |---|---|---|
+| `algorithms/repurposing.py` | **Reverse Disease-Centric Drug Repurposing** | Screens all 504 botanical drugs & 14,315 compounds against any target disease via hypergeometric target enrichment (BH FDR) & multi-compound convergence — sub-second, **zero API key required**. |
+| `algorithms/combination_synergy.py` | **Network Separation Synergy ($s_{AB}$)** | Implements the Menche–Cheng network proximity metric $s_{AB} = \langle d_{AB} \rangle - (\langle d_{AA}\rangle + \langle d_{BB}\rangle)/2$ on the human PPI graph to classify complementary synergy vs. overlapping potentiation. |
 | `algorithms/belief_fusion.py` | **Dempster–Shafer Multi-Modal Belief Fusion** | Maps KG tiers, PubMed co-occurrence, KEGG enrichment, STRING PPI, and peer review into `(belief, disbelief, uncertainty)` mass triples combined via Dempster's rule with explicit inter-modality conflict coefficient $K$. |
 | `algorithms/tournament.py` | **Bradley–Terry MLE + RRF + Submodular MMR** | Solves latent tournament ratings via Minorization–Maximization, fuses heterogeneous scales via Reciprocal Rank Fusion, and selects Top-$K$ pathways maximizing $\lambda \cdot \text{Rel}(h) - (1-\lambda)\max_{s\in S}\text{Sim}(h,s)$ to prevent hub-compound collapse. |
 | `algorithms/network_synergy.py` | **Personalized PageRank (PPR) & Multi-Component Synergy Index (MCSI)** | Models tripartite `Compound → Target → Disease` subgraphs to quantify global topological centrality and Shannon-entropy-weighted multi-compound convergence. |
@@ -59,8 +61,8 @@ Unlike prompt-chaining wrappers, **HerbAgent** implements formal probabilistic, 
 <table>
   <tr>
     <td width="50%">
-      <img src="assets/ui_home.png" alt="HerbAgent Workbench"/>
-      <p align="center"><b>Analysis Workbench</b> — Query formulas, herbs, or compounds with entity autocomplete &amp; 8 built-in real-run demos</p>
+      <img src="assets/ui_discovery.png" alt="Reverse Repurposing & Combination Synergy Lab"/>
+      <p align="center"><b>Zero-API-Key Discovery Lab</b> — Sub-second reverse disease repurposing (BH FDR) &amp; Menche–Cheng <i>s<sub>AB</sub></i> combination synergy</p>
     </td>
     <td width="50%">
       <img src="assets/ui_demo_huoxiang.png" alt="Live Multi-Agent Trace & Sankey"/>
@@ -150,13 +152,17 @@ for p in result["answer"]["paths"]:
 ```
 
 ```bash
-# CLI analysis
+# Zero-API-Key instant discovery CLI commands (sub-second, local KG)
+herbagent repurpose "糖尿病" --top-k 10
+herbagent synergy "人参" "丹参"
+
+# Full multi-agent LLM mechanism analysis
 herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？" --thinking auto
 
 # Inspect KG & model info
 herbagent info
 
-# Run full offline test suite (28 unit, algorithm, API & MCP tests — no API key required)
+# Run full offline test suite (31 unit, algorithm, discovery, API & MCP tests)
 pytest -v
 ```
 
@@ -182,7 +188,7 @@ Plug **HerbAgent**'s 17 pharmacology tools & multi-agent MoA discovery engine di
 }
 ```
 
-Exposes **18 MCP tools** (`search_entity`, `find_mechanism_paths`, `verify_path`, `enrichment_analysis`, `ppi_network`, `similar_compounds`, `protein_structure`, `literature_cooccurrence`, `pubmed_search`, `analyze_mechanism`, etc.) and **2 MCP resources** (`herbagent://kg/stats`, `herbagent://architecture`). See [docs/tools_and_mcp.md](docs/tools_and_mcp.md).
+Exposes **20 MCP tools** (`search_entity`, `find_mechanism_paths`, `verify_path`, `enrichment_analysis`, `ppi_network`, `similar_compounds`, `protein_structure`, `literature_cooccurrence`, `pubmed_search`, `analyze_mechanism`, `repurpose_for_disease`, `analyze_pair_synergy`, etc.) and **2 MCP resources** (`herbagent://kg/stats`, `herbagent://architecture`). See [docs/tools_and_mcp.md](docs/tools_and_mcp.md).
 
 ---
 
@@ -238,8 +244,9 @@ HerbAgent/
 
 - [x] **v0.2** — 7-agent Generate–Debate–Evolve engine, 17 KG/Bio/Lit tools, multi-provider LLM router, native MCP server, Docker & CI, interactive Web Studio
 - [x] **v0.3** — Dempster–Shafer multi-modal belief fusion, Bradley–Terry MLE + RRF + Submodular MMR selection, Personalized PageRank network synergy (`MCSI`), deterministic claim auditor & inline citation binding, DAG stage telemetry & Prometheus `/metrics`
-- [ ] **v0.4** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & directional modulation polarity (activation vs. inhibition)
-- [ ] **v0.5** — Single-cell & transcriptomic perturbation grounding (LINCS L1000 / CMap) + trajectory-level RL optimization
+- [x] **v0.4** — Bi-directional **Discovery Lab** (zero-API-key reverse disease repurposing with BH FDR + Menche–Cheng $s_{AB}$ network combination synergy) across Web Studio, REST API, CLI & 20 MCP tools
+- [ ] **v0.5** — Structure-based 3D validation plugin (AutoDock Vina / DiffDock / Boltz-2 binding affinity scoring directly on AlphaFold pockets) & directional modulation polarity (activation vs. inhibition)
+- [ ] **v0.6** — Single-cell & transcriptomic perturbation grounding (LINCS L1000 / CMap) + trajectory-level RL optimization
 
 ---
 

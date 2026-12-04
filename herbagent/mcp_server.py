@@ -16,6 +16,8 @@ import sys
 from typing import Any
 
 from . import __version__
+from .algorithms.combination_synergy import analyze_pair_synergy
+from .algorithms.repurposing import repurpose_for_disease
 from .kg.graph import KGView, get_kg
 from .orchestrator import MultiAgentSystem
 from .tools import TOOLS, RunContext, http_cache
@@ -73,6 +75,40 @@ class HerbAgentMCPServer:
                 },
             }
         )
+        tools.append(
+            {
+                "name": "repurpose_for_disease",
+                "description": (
+                    "[discovery] Reverse disease-centric drug repurposing: screen all 504 herbs and "
+                    "14,315 compounds by hypergeometric target enrichment (BH FDR) & multi-component convergence."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "disease": {"type": "string", "description": "Disease name (CN or EN), e.g., 糖尿病 or Diabetes"},
+                        "top_k": {"type": "integer", "default": 10, "minimum": 1, "maximum": 50},
+                    },
+                    "required": ["disease"],
+                },
+            }
+        )
+        tools.append(
+            {
+                "name": "analyze_pair_synergy",
+                "description": (
+                    "[discovery] Network-based drug combination synergy & separation analysis (s_AB proximity score, "
+                    "target Jaccard, shared disease modules & complementary synergy regime)."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "drug_a": {"type": "string", "description": "First herb, formula, or compound"},
+                        "drug_b": {"type": "string", "description": "Second herb, formula, or compound"},
+                    },
+                    "required": ["drug_a", "drug_b"],
+                },
+            }
+        )
         return tools
 
     def list_resources(self) -> list[dict[str, Any]]:
@@ -110,7 +146,17 @@ class HerbAgentMCPServer:
 
     def call_tool(self, name: str, arguments: dict[str, Any] | None = None) -> dict[str, Any]:
         args = dict(arguments or {})
-        if name == "analyze_mechanism":
+        if name == "repurpose_for_disease":
+            disease = str(args.get("disease", "")).strip()
+            if not disease:
+                raise ValueError("'disease' is required for repurpose_for_disease")
+            output = repurpose_for_disease(disease, top_k=int(args.get("top_k", 10)))
+        elif name == "analyze_pair_synergy":
+            da, db = str(args.get("drug_a", "")).strip(), str(args.get("drug_b", "")).strip()
+            if not da or not db:
+                raise ValueError("'drug_a' and 'drug_b' are required for analyze_pair_synergy")
+            output = analyze_pair_synergy(da, db)
+        elif name == "analyze_mechanism":
             query = str(args.get("query", "")).strip()
             if not query:
                 raise ValueError("'query' is required for analyze_mechanism")

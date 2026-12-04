@@ -3,12 +3,14 @@ import { getJSON, esc, fmtInt, settings } from './core.js';
 import { hydrateIcons, icon } from './icons.js';
 import { initWorkbench, runDemo } from './workbench.js';
 import { initArchitecture } from './architecture.js';
+import { renderDiscovery } from './discovery.js';
 import { renderEvaluation } from './evaluation.js';
 import { renderDataset } from './dataset.js';
 import { renderGraph } from './graph.js';
 
 const PAGES = {
   workbench: ['分析工作台', '药物 → 活性成分 → 靶点 → 疾病'],
+  discovery: ['重定位与协同', '反向疾病筛选 · Menche-Cheng s_AB 网络协同'],
   architecture: ['智能体架构', '7 个智能体 · 17 个工具 · 3 类数据源'],
   evaluation: ['基准评测', '多系统对比 · 消融实验 · LLM 评审'],
   dataset: ['测试数据集', '分层抽样 · 文献佐证'],
@@ -26,6 +28,7 @@ function route() {
   document.querySelector('.top-actions').style.visibility = p === 'workbench' ? 'visible' : 'hidden';
   if (!loaded.has(p)) {
     loaded.add(p);
+    if (p === 'discovery') renderDiscovery();
     if (p === 'evaluation') renderEvaluation();
     if (p === 'dataset') renderDataset();
     if (p === 'graph') renderGraph();

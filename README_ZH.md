@@ -36,6 +36,10 @@
 - **未收录药物零样本泛化**：针对图谱未收录的方剂自动拆解组成并按君臣佐使加权；针对未收录药材/成分推断活性物质并通过 **PubChem 指纹 Tanimoto ≥ 0.85** 进行靶点迁移。
 - **原生 MCP（Model Context Protocol）支持**：执行 `herbagent mcp` 即可将 17 个药理科研工具与多智能体推理引擎无缝接入 **Claude Desktop、Cursor、OpenCode** 等主流 AI Agent 宿主。
 - **多模型兼容与自适应思考路由**：支持 **DeepSeek / OpenAI / Qwen / OpenRouter / vLLM / Ollama** 等所有 OpenAI 兼容接口，按任务难度自动路由 **快思考 / 标准 / 慢思考** 模式，兼顾推理深度与单次成本（平均仅 **$0.0137 / 药**）。
+- **双向计算发现引擎（v0.4 · 无需 API Key 毫秒级运行）**：
+  - **反向疾病药物重定位（`algorithms/repurposing.py`）**：输入任意疾病（如糖尿病、哮喘、阿尔茨海默病），基于超几何靶点富集（BH FDR 校正）与多成分汇聚度在毫秒内筛选全库 504 味药材与 14,315 活性成分，输出机制桥接通路；
+  - **配伍网络协同分析（`algorithms/combination_synergy.py`）**：实现 Menche–Cheng 经典网络分离度算法 $s_{AB} = \langle d_{AB} \rangle - (\langle d_{AA}\rangle + \langle d_{BB}\rangle)/2$，在人类 PPI 网络上量化任意药对的互补协同与靶点重叠机制；
+  - 已全面接入 Web Studio 独立「重定位与协同」实验室、REST API、CLI（`herbagent repurpose` / `herbagent synergy`）与 **20 个原生 MCP 工具**。
 - **算法与工程核心创新（v0.3）**：
   - **Dempster–Shafer 多源信念融合（`algorithms/belief_fusion.py`）**：将知识图谱证据等级、文献共现、KEGG 富集、STRING PPI 中心性与审稿结论统一映射为 `(belief, disbelief, uncertainty)` 质量函数并按 Dempster 规则融合，显式量化模态冲突系数 $K$ 与认知不确定度。
   - **Bradley–Terry MLE + RRF + 子模 MMR 排序（`algorithms/tournament.py`）**：通过 MM 迭代将锦标赛排序转化为潜在 Elo 强度，使用尺度不变的倒数排名融合（RRF）聚合多路排序，并以子模最大边际相关性（MMR）替代启发式截断，避免输出坍缩至少数高频成分。
@@ -51,8 +55,8 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="assets/ui_home.png" alt="HerbAgent 分析工作台"/>
-      <p align="center"><b>分析工作台</b> — 支持方剂/药材/成分实体联想与 8 个真实运行录制案例</p>
+      <img src="assets/ui_discovery.png" alt="反向药物重定位与组合协同实验室"/>
+      <p align="center"><b>重定位与协同实验室（免 Key）</b> — 毫秒级反向疾病筛选（BH FDR）与 Menche–Cheng <i>s<sub>AB</sub></i> 协同分析</p>
     </td>
     <td width="50%">
       <img src="assets/ui_demo_huoxiang.png" alt="零样本复方推理与实时轨迹"/>
@@ -135,9 +139,11 @@ for p in result["answer"]["paths"]:
 ```
 
 ```bash
+herbagent repurpose "糖尿病" --top-k 10       # 免 Key 反向疾病药物重定位
+herbagent synergy "人参" "丹参"               # 免 Key 配伍 s_AB 网络协同分析
 herbagent analyze "丹参发挥药效的物质基础和作用靶点是什么？"
 herbagent info
-pytest -v   # 全离线运行 28 项核心、算法、API 与 MCP 测试
+pytest -v   # 全离线运行 31 项核心、算法、发现、API 与 MCP 测试
 ```
 
 ---

@@ -12,8 +12,15 @@ def test_mcp_initialize_and_catalog():
 
     tools = srv.handle({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})["result"]["tools"]
     names = {t["name"] for t in tools}
-    assert len(tools) == 18  # 17 registered tools + analyze_mechanism
-    assert {"search_entity", "find_mechanism_paths", "enrichment_analysis", "analyze_mechanism"} <= names
+    assert len(tools) == 20  # 17 registered tools + analyze_mechanism + repurpose + synergy
+    assert {
+        "search_entity",
+        "find_mechanism_paths",
+        "enrichment_analysis",
+        "analyze_mechanism",
+        "repurpose_for_disease",
+        "analyze_pair_synergy",
+    } <= names
 
     resources = srv.handle({"jsonrpc": "2.0", "id": 3, "method": "resources/list"})["result"]["resources"]
     uris = {r["uri"] for r in resources}

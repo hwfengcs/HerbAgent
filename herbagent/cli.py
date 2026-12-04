@@ -78,6 +78,45 @@ def _cmd_mcp(args: argparse.Namespace) -> None:
     run_mcp(offline=args.offline)
 
 
+def _cmd_repurpose(args: argparse.Namespace) -> None:
+    from .algorithms.repurposing import repurpose_for_disease
+
+    res = repurpose_for_disease(args.disease, top_k=args.top_k)
+    if args.json or not res.get("found"):
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return
+    d = res["disease"]
+    print(f"\nDisease: {d['name']} ({d['en']}) · {res['n_disease_targets']} human targets")
+    print(f"Screened {res['n_screened_herbs']} herbs ({res['n_matched_herbs']} matched):\n")
+    for i, c in enumerate(res["candidates"], 1):
+        bridges = ", ".join(f"{b['ingredient']}→{b['target']}" for b in c["bridges"][:3])
+        print(
+            f"  {i:2d}. {c['herb_name']} ({c['category']}) | score={c['repurposing_score']:.3f} "
+            f"| overlap={c['overlap_targets']}/{c['disease_targets']} | FDR={c['padj']:.2e}"
+        )
+        print(f"      Top bridges: {bridges}")
+    print()
+
+
+def _cmd_synergy(args: argparse.Namespace) -> None:
+    from .algorithms.combination_synergy import analyze_pair_synergy
+
+    res = analyze_pair_synergy(args.drug_a, args.drug_b)
+    if args.json or not res.get("found"):
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return
+    m = res["metrics"]
+    print(f"\nPair Synergy: {res['drug_a']['name']} + {res['drug_b']['name']}")
+    print(f"  Regime: {res['regime']} — {res['regime_label']}")
+    print(
+        f"  s_AB={m['separation_s_ab']} | Target Jaccard={m['target_jaccard']} "
+        f"| Shared Targets={m['shared_targets']} | Shared Diseases={m['shared_diseases']}"
+    )
+    if res["top_synergistic_diseases"]:
+        top_d = ", ".join(f"{x['disease']}({x['complementary_targets']}t)" for x in res["top_synergistic_diseases"][:5])
+        print(f"  Top Convergent Diseases: {top_d}\n")
+
+
 def _cmd_info(_: argparse.Namespace) -> None:
     from .config import LLM_BASE_URL, LLM_MODEL
     from .kg.graph import get_kg
@@ -126,6 +165,18 @@ def main(argv: list[str] | None = None) -> None:
     p_mcp = sub.add_parser("mcp", help="Run the HerbAgent MCP stdio server")
     p_mcp.add_argument("--offline", action="store_true")
     p_mcp.set_defaults(func=_cmd_mcp)
+
+    p_rep = sub.add_parser("repurpose", help="Reverse screen herbs/compounds for a target disease (zero-API-key)")
+    p_rep.add_argument("disease", help="Disease name (CN or EN)")
+    p_rep.add_argument("--top-k", type=int, default=10)
+    p_rep.add_argument("--json", action="store_true")
+    p_rep.set_defaults(func=_cmd_repurpose)
+
+    p_syn = sub.add_parser("synergy", help="Analyze network separation (s_AB) & synergy for a drug pair")
+    p_syn.add_argument("drug_a", help="First herb, formula, or compound")
+    p_syn.add_argument("drug_b", help="Second herb, formula, or compound")
+    p_syn.add_argument("--json", action="store_true")
+    p_syn.set_defaults(func=_cmd_synergy)
 
     p_info = sub.add_parser("info", help="Print KG scale, tool count, and active model config")
     p_info.set_defaults(func=_cmd_info)
