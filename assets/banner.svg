@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131a"/>
+      <stop offset="52%" stop-color="#0c2630"/>
+      <stop offset="100%" stop-color="#171e42"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+
+  <!-- Subtle molecular graph background on right -->
+  <g stroke="rgba(148,163,184,0.22)" stroke-width="1.5" fill="none">
+    <path d="M840 95 L930 70 L1020 120 L1095 85"/>
+    <path d="M930 70 L965 170 L1055 210 L1125 160"/>
+    <path d="M840 95 L875 205 L965 170 L1020 120"/>
+    <path d="M875 205 L945 255 L1055 210"/>
+    <path d="M1020 120 L1125 160"/>
+  </g>
+  <g>
+    <circle cx="840" cy="95" r="7" fill="#14b8a6"/>
+    <circle cx="930" cy="70" r="6" fill="#38bdf8"/>
+    <circle cx="1020" cy="120" r="9" fill="#818cf8"/>
+    <circle cx="1095" cy="85" r="5" fill="#f59e0b"/>
+    <circle cx="965" cy="170" r="10" fill="#2dd4bf"/>
+    <circle cx="875" cy="205" r="6" fill="#6366f1"/>
+    <circle cx="1055" cy="210" r="7" fill="#f43f5e"/>
+    <circle cx="1125" cy="160" r="5" fill="#38bdf8"/>
+    <circle cx="945" cy="255" r="5" fill="#14b8a6"/>
+  </g>
+
+  <!-- Brand Mark -->
+  <g transform="translate(72, 66)">
+    <rect width="68" height="68" rx="18" fill="url(#logoGrad)"/>
+    <path d="M18 47C18 30 31 20 50 20C48 38 36 48 20 48" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M20 47L36 31" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="37" cy="30" r="4.3" fill="#ffffff"/>
+    <circle cx="27" cy="25" r="2.8" fill="rgba(255,255,255,0.8)"/>
+    <circle cx="44" cy="40" r="2.8" fill="rgba(255,255,255,0.8)"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="160" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-0.02em">HerbAgent</text>
+  <rect x="422" y="76" width="128" height="28" rx="14" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.45)"/>
+  <text x="486" y="94" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#5eead4">v0.2 · MCP READY</text>
+
+  <text x="162" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="url(#accentText)">Multi-Agent AI Co-Scientist for Polypharmacology &amp; Mechanism-of-Action Discovery</text>
+
+  <text x="72" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" fill="#cbd5e1">7 Specialized Agents  ·  Generate–Debate–Evolve Loop  ·  17 KG / Bio / Literature Tools</text>
+  <text x="72" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94a3b8">End-to-end verifiable 4-hop pathway reasoning:  Drug  →  Active Compound  →  Target  →  Disease</text>
+
+  <!-- Pills -->
+  <g transform="translate(72, 248)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="166" height="32" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="83" y="20" text-anchor="middle" fill="#e2e8f0">94,951 KG Edges</text>
+
+    <rect x="180" y="0" width="184" height="32" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="272" y="20" text-anchor="middle" fill="#5eead4">71.6% Ref-Prec@8</text>
+
+    <rect x="378" y="0" width="194" height="32" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="475" y="20" text-anchor="middle" fill="#a5b4fc">Native MCP Server</text>
+
+    <rect x="586" y="0" width="176" height="32" rx="10" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="674" y="20" text-anchor="middle" fill="#fcd34d">Multi-Provider LLM</text>
+  </g>
+</svg>

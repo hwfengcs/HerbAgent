@@ -1,0 +1,40 @@
+{
+ "stage1": {
+  "n_samples": 322856,
+  "n_pos": 83168,
+  "learned_weights": {
+   "bias": -11.9501,
+   "f_tgt_conv": 6.7072,
+   "f_dis_conv": 3.6823,
+   "f_ing_deg": 0.3522,
+   "f_ing_idf": -3.6341,
+   "f_druglike": 6.0903,
+   "f_td_ev": 0.2797,
+   "f_td_opentargets": 0.338,
+   "f_td_uniprot": -0.5988,
+   "f_tgt_pop": 0.0996,
+   "f_dis_pop": 1.6764,
+   "f_herb_w": -0.0111,
+   "f_ing_conf": -0.0111,
+   "f_it_spec": -0.5438
+  },
+  "dev_hit@8_default": 0.0357,
+  "dev_hit@8_learned": 0.0595,
+  "selected": "learned"
+ },
+ "stage2": {
+  "n_samples": 9040,
+  "n_pos": 7430,
+  "coef": {
+   "kg_score": 0.493024908081113,
+   "lit_it": 10.85659555735596,
+   "lit_ty": 1.4434032597352608
+  },
+  "agent_weights": {
+   "lit_it": 22.02,
+   "lit_ty": 2.928
+  }
+ },
+ "train_drugs": 226,
+ "dev_drugs": 23
+}

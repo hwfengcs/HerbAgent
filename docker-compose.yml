@@ -1,0 +1,16 @@
+services:
+  herbagent:
+    build: .
+    container_name: herbagent-studio
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - herbagent_cache:/app/data/cache
+      - herbagent_memory:/app/data/memory
+    restart: unless-stopped
+
+volumes:
+  herbagent_cache:
+  herbagent_memory:

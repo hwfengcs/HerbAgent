@@ -1,0 +1,33 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Runtime caches & local runs
+data/cache/
+data/memory/runs.jsonl
+experiments/runs/
+logs/
+*.log
+*.tmp
+*.sqlite
+*.sqlite-*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

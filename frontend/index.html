@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HerbAgent · Multi-Agent Polypharmacology Engine</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f766e'/%3E%3Cstop offset='100%25' stop-color='%234338ca'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M9 21c0-7 6-12 14-12-1 8-6 13-13 13m0 0l5-5m-2-3a2 2 0 1 0 4 0 2 2 0 1 0-4 0' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="/assets/css/app.css" />
+  <script src="/assets/vendor/echarts.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <!-- ============================== Sidebar ============================== -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.5 22.5C8.5 14.5 14.5 9.5 23.5 9.5C22.5 18 17 23 9.5 23" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M9.5 22.5L17 15" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="17.5" cy="14.5" r="2.1" fill="white"/>
+          <circle cx="13" cy="12" r="1.4" fill="rgba(255,255,255,0.75)"/>
+          <circle cx="21" cy="19" r="1.4" fill="rgba(255,255,255,0.75)"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">HerbAgent</div>
+        <div class="brand-sub">AI Co-Scientist · MoA</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#/workbench" data-page="workbench" class="nav-item"><i data-icon="sparkle"></i><span>分析工作台</span></a>
+      <a href="#/architecture" data-page="architecture" class="nav-item"><i data-icon="network"></i><span>智能体架构</span></a>
+      <a href="#/evaluation" data-page="evaluation" class="nav-item"><i data-icon="chart"></i><span>基准评测</span></a>
+      <a href="#/dataset" data-page="dataset" class="nav-item"><i data-icon="table"></i><span>测试数据集</span></a>
+      <a href="#/graph" data-page="graph" class="nav-item"><i data-icon="graph"></i><span>知识图谱</span></a>
+    </nav>
+
+    <div class="side-section">
+      <div class="side-title">演示案例 <span class="side-hint">真实运行录制</span></div>
+      <div id="demo-list" class="demo-list"></div>
+    </div>
+
+    <div class="sidebar-footer">
+      <div class="model-pill"><span class="dot live"></span><span id="model-name">deepseek-chat</span></div>
+      <div id="kg-mini" class="kg-mini"></div>
+    </div>
+  </aside>
+
+  <!-- ============================== Main ============================== -->
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb"><span id="page-title">分析工作台</span><span id="page-sub" class="crumb-sub"></span></div>
+      <div class="top-actions">
+        <div class="segmented" id="thinking-seg" title="思考模式路由">
+          <button data-v="auto" class="on">自动路由</button>
+          <button data-v="fast">快思考</button>
+          <button data-v="standard">标准</button>
+          <button data-v="slow">慢思考</button>
+        </div>
+        <div class="segmented small" id="engine-seg" title="推理架构">
+          <button data-v="mas" class="on">多智能体</button>
+          <button data-v="react">ReAct</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ---------------- Workbench ---------------- -->
+    <section class="page" id="page-workbench">
+      <div class="hero" id="hero">
+        <div class="hero-eyebrow"><span class="brand-dot"></span>Drug → Compound → Target → Disease</div>
+        <h1 class="hero-title">探索天然产物的<em>分子作用机制</em></h1>
+        <p class="hero-sub">七个专职智能体围绕共享黑板协同检索图谱、核验文献与生物学证据，<br/>从复方、单味药材或活性成分出发，生成可验证、可追溯的四跳作用通路。</p>
+        <form class="ask" id="ask-form" autocomplete="off">
+          <i data-icon="search" class="ask-icon"></i>
+          <input id="ask-input" placeholder="输入方剂、药材或活性成分，例如：藿香正气丸的作用机制是什么？" />
+          <div class="ask-suggest" id="ask-suggest"></div>
+          <button type="submit" class="ask-btn" aria-label="开始分析"><i data-icon="arrow-up"></i></button>
+        </form>
+        <div class="chips" id="example-chips">
+          <button data-q="藿香正气丸的作用机制是什么？">藿香正气丸 <small>未收录·泛化</small></button>
+          <button data-q="芪参益气滴丸治疗疾病的分子机制是怎样的？">芪参益气滴丸</button>
+          <button data-q="人参的作用机制是什么？">人参</button>
+          <button data-q="请解析当归可能通过哪些活性成分作用于哪些靶点，进而影响哪些疾病。">当归</button>
+          <button data-q="丹参发挥药效的物质基础和作用靶点是什么？">丹参</button>
+          <button data-q="槲皮素可能通过哪些靶点影响哪些疾病？">槲皮素 <small>成分</small></button>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+        <div class="hero-pillars">
+          <div class="pillar"><i data-icon="graph"></i><div><b>知识图谱束搜索</b><span>内存级多跳推理，结合网络拓扑特征与校准排序权重</span></div></div>
+          <div class="pillar"><i data-icon="book"></i><div><b>多源生信与文献核验</b><span>PubMed / Europe PMC 共现、KEGG 富集与 STRING PPI</span></div></div>
+          <div class="pillar"><i data-icon="branch"></i><div><b>零样本泛化迁移</b><span>复方拆解、成分推断与 PubChem 指纹结构相似性迁移</span></div></div>
+        </div>
+      </div>
+
+      <div class="session hidden" id="session">
+        <div class="session-head">
+          <div class="q-bubble"><i data-icon="user"></i><span id="q-text"></span></div>
+          <div class="session-tools">
+            <span class="replay-badge hidden" id="replay-badge"><i data-icon="play"></i>回放演示</span>
+            <button class="ghost-btn" id="new-btn"><i data-icon="plus"></i>新的分析</button>
+          </div>
+        </div>
+        <div class="session-grid">
+          <div class="trace-panel">
+            <div class="panel-title">协作轨迹 <span class="muted" id="trace-meta"></span></div>
+            <div class="trace" id="trace"></div>
+          </div>
+          <div class="canvas-panel">
+            <div class="rail" id="rail"></div>
+            <div class="drug-card hidden" id="drug-card"></div>
+            <div class="tabs" id="result-tabs">
+              <button data-tab="live" class="on">实时假设池</button>
+              <button data-tab="paths">机制通路</button>
+              <button data-tab="report">解析报告</button>
+              <button data-tab="bio">生物学证据</button>
+              <button data-tab="process">推理过程</button>
+            </div>
+            <div class="tab-body">
+              <div class="tab-pane on" data-pane="live"><div id="live-board" class="live-board"></div></div>
+              <div class="tab-pane" data-pane="paths">
+                <div class="summary-box" id="summary-box"></div>
+                <div class="chart-card"><div class="chart-head"><b>作用通路桑基图</b><span class="legend" id="sankey-legend"></span></div><div id="sankey" class="chart sankey"></div></div>
+              </div>
+              <div class="tab-pane" data-pane="report"><div id="path-cards" class="path-cards"></div></div>
+              <div class="tab-pane" data-pane="bio">
+                <div class="two-col">
+                  <div class="chart-card"><div class="chart-head"><b>KEGG 通路富集</b><span class="muted">超几何检验 · BH 校正</span></div><div id="kegg-chart" class="chart"></div></div>
+                  <div class="chart-card"><div class="chart-head"><b>靶点 PPI 网络</b><span class="muted">STRING v12 · 置信度≥0.4</span></div><div id="ppi-chart" class="chart"></div></div>
+                </div>
+              </div>
+              <div class="tab-pane" data-pane="process"><div id="process" class="process"></div></div>
+            </div>
+            <div class="run-stats" id="run-stats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- Architecture ---------------- -->
+    <section class="page" id="page-architecture">
+      <div class="arch-head">
+        <div>
+          <h2 class="page-h">生成 · 辩论 · 演化</h2>
+          <p class="page-p">规划智能体统筹，六个推理智能体围绕共享黑板协作；三类工具箱连接知识图谱、生物学数据库与文献库。运行或回放时，节点实时点亮，光点表示一次工具调用。</p>
+        </div>
+        <div class="arch-actions">
+          <select id="arch-demo-select" class="select"></select>
+          <button class="primary-btn" id="arch-play"><i data-icon="play"></i>回放协作过程</button>
+        </div>
+      </div>
+      <div class="arch-stage">
+        <div class="arch-canvas-wrap"><svg id="arch-svg" class="arch-svg" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <aside class="arch-side" id="arch-side"></aside>
+      </div>
+      <div class="compare">
+        <h3 class="sec-h">与 ReAct 架构的对比</h3>
+        <div class="compare-grid" id="compare-grid"></div>
+      </div>
+    </section>
+
+    <!-- ---------------- Benchmarks ---------------- -->
+    <section class="page" id="page-evaluation"><div id="eval-root"></div></section>
+
+    <!-- ---------------- Dataset ---------------- -->
+    <section class="page" id="page-dataset"><div id="ds-root"></div></section>
+
+    <!-- ---------------- Knowledge Graph ---------------- -->
+    <section class="page" id="page-graph"><div id="graph-root"></div></section>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

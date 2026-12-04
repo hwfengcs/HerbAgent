@@ -1,0 +1,16 @@
+{
+ "bias": -11.9501,
+ "f_tgt_conv": 6.7072,
+ "f_dis_conv": 3.6823,
+ "f_ing_deg": 0.3522,
+ "f_ing_idf": -3.6341,
+ "f_druglike": 6.0903,
+ "f_td_ev": 0.2797,
+ "f_td_opentargets": 0.338,
+ "f_td_uniprot": -0.5988,
+ "f_tgt_pop": 0.0996,
+ "f_dis_pop": 1.6764,
+ "f_herb_w": -0.0111,
+ "f_ing_conf": -0.0111,
+ "f_it_spec": -0.5438
+}

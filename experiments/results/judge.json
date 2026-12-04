@@ -1,0 +1,2469 @@
+{
+ "judge_model": "deepseek-v4-pro",
+ "n_drugs": 60,
+ "scores": {
+  "mas": {
+   "faithfulness": 3.333,
+   "plausibility": 3.717,
+   "completeness": 4.133,
+   "clarity": 4.567,
+   "overall": 3.938
+  },
+  "react": {
+   "faithfulness": 3.783,
+   "plausibility": 4.5,
+   "completeness": 4.25,
+   "clarity": 4.667,
+   "overall": 4.3
+  },
+  "llm_only": {
+   "faithfulness": 1.417,
+   "plausibility": 3.367,
+   "completeness": 3.45,
+   "clarity": 4.3,
+   "overall": 3.134
+  },
+  "kg": {
+   "faithfulness": 4.033,
+   "plausibility": 3.55,
+   "completeness": 2.75,
+   "clarity": 3.817,
+   "overall": 3.538
+  }
+ },
+ "scoring_coverage": {
+  "mas": {
+   "requested": 60,
+   "scored": 60
+  },
+  "react": {
+   "requested": 60,
+   "scored": 60
+  },
+  "llm_only": {
+   "requested": 60,
+   "scored": 60
+  },
+  "kg": {
+   "requested": 60,
+   "scored": 60
+  }
+ },
+ "pairwise": {
+  "mas_win": 1,
+  "react_win": 58,
+  "tie": 1,
+  "n": 60,
+  "failed": 0
+ },
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 82758,
+  "cached_tokens": 8192,
+  "completion_tokens": 3687,
+  "reasoning_tokens": 0,
+  "llm_latency_s": 88.14
+ },
+ "details": [
+  {
+   "drug_id": "F002",
+   "drug": "芪参益气滴丸",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "大部分通路证据可核验但部分疾病关联与药物传统适应症不符，机制整体合理但解释略显牵强，覆盖多成分多靶点多通路且结构清晰，因此各维度均扣1分。"
+  },
+  {
+   "drug_id": "F002",
+   "drug": "芪参益气滴丸",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均经图谱逐跳验证，机制阐述与已知药理和传统功效高度一致，覆盖多成分多靶点多通路并给出清晰解释。"
+  },
+  {
+   "drug_id": "F002",
+   "drug": "芪参益气滴丸",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "整体结构清晰，但多数通路的成分-靶点和靶点-疾病跳在TCMSP图谱中无法核验，存在大量编造或未验证的断言，仅第8条木犀草素-IL6部分可验证。"
+  },
+  {
+   "drug_id": "F002",
+   "drug": "芪参益气滴丸",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 3.0,
+   "reason": "所有通路核验均通过，但整体机制与芪参益气滴丸临床适应症（心血管疾病）关联不强，且缺乏整体概述，结构较机械。"
+  },
+  {
+   "drug_id": "H336",
+   "drug": "人参",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有逐跳核验均为✓，证据忠实且机制合理，覆盖多成分-多靶点-多通路，表达清晰，但整体概述未完全展开通路间联系，故完整性略扣分。"
+  },
+  {
+   "drug_id": "H336",
+   "drug": "人参",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有列出的通路均通过逐跳核验（✓✓✓），机制解释符合已知药理与传统功效，但整体上缺乏对其他多成分多靶点通路的全面覆盖。"
+  },
+  {
+   "drug_id": "H336",
+   "drug": "人参",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "虽然阐述清晰且覆盖多通路，但几乎所有成分-靶点-疾病关联均无法在TCMSP知识图谱中核验，存在大量编造断言，证据忠实度极低。"
+  },
+  {
+   "drug_id": "H336",
+   "drug": "人参",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验均通过，但缺乏整体概述和多重证据整合"
+  },
+  {
+   "drug_id": "H095",
+   "drug": "当归",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答在通路层面基本忠实于图谱核验（每条通路均✓），但对具体共现文献数量等细节未提供图谱核验，且引入了大量图谱外证据（如PPI度值、KEGG富集），存在无法核验的断言。"
+  },
+  {
+   "drug_id": "H095",
+   "drug": "当归",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "大部分通路逐跳核验为✓，但通路7靶点-疾病为✗，且概述中提及的某些成分如藁本内酯无靶点关联，整体证据忠实度有瑕疵，但机制合理、结构清晰。"
+  },
+  {
+   "drug_id": "H095",
+   "drug": "当归",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答包含多条未在图谱中核验的成分-靶点/靶点-疾病关联（如TNF、NFE2L2、ESR1、CACNA1C等），证据不足，但部分机制（如PTGS2、PTGS1）有实验支持且整体结构清晰。"
+  },
+  {
+   "drug_id": "H095",
+   "drug": "当归",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 2.0,
+   "clarity": 5.0,
+   "reason": "所有链条均通过图谱核验且生物学上符合当归功效，但仅提供8条独立成分-靶点-疾病链条，无整体机制整合与多通路覆盖。"
+  },
+  {
+   "drug_id": "H091",
+   "drug": "大皂荚",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有药-成分-靶点-疾病路径均经图谱核验通过，机制解释合理且与药理功效相符，但未覆盖全部富集通路或靶点，且部分条目详略不一。"
+  },
+  {
+   "drug_id": "H091",
+   "drug": "大皂荚",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有逐跳通路均被核验为存在，生物学机制合理且贴合传统功效，但整体概述中统计和通路细节缺乏出处，且未列出成分-靶点-疾病的具体证据编号。"
+  },
+  {
+   "drug_id": "H091",
+   "drug": "大皂荚",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "回答仅第3条（槲皮素-EGFR-肺癌）全部核验通过，其余大多在药-成分或成分-靶点环节无图谱证据，存在大量推测性断言，但机制链条与已知药理大体相符。"
+  },
+  {
+   "drug_id": "H091",
+   "drug": "大皂荚",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有路径在图谱中逐跳核验均成立，但整体概述缺失、成分-靶点证据为预测级别，且疾病关联仅基于单一数据库。"
+  },
+  {
+   "drug_id": "H218",
+   "drug": "菊苣",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "虽然通路逐跳核验全部存在，但多条通路的成分-靶点关系文献共现为0，证据薄弱仍被描述为可能机制，忠实度有限；但机制与菊苣清热解毒功效及抗炎抗肿瘤药理相符，覆盖多成分多靶点多通路，且解释清晰。"
+  },
+  {
+   "drug_id": "H218",
+   "drug": "菊苣",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均获图谱核验支持，机制符合药理与传统功效，覆盖多成分多靶点多疾病并解释清晰，但部分靶点-疾病关联依赖TCMSP证据等级略低。"
+  },
+  {
+   "drug_id": "H218",
+   "drug": "菊苣",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答的机制描述整体合理且结构清晰，但逐跳核验显示大量药-成分和成分-靶点关系在图谱中不存在，存在严重编造嫌疑，故证据忠实度极低。"
+  },
+  {
+   "drug_id": "H218",
+   "drug": "菊苣",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱核验且逐跳有据，机制上各成分-靶点-疾病链在生物学上合理但部分如ANP32A与神经退行性疾病的关联较弱且菊苣传统功效未充分体现，整体覆盖多成分多疾病但缺乏整体概述和通路间的综合分析，结构清晰但部分术语如ANP32A标注有误影响理解。"
+  },
+  {
+   "drug_id": "H329",
+   "drug": "青蒿",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有路径的逐跳核验均为✓，但部分关联（如CHRM1-精神分裂症）证据薄弱，且部分跳的证据强度表述存在夸张，但整体机制链条合理、覆盖多成分多靶点多通路，结构清晰。"
+  },
+  {
+   "drug_id": "H329",
+   "drug": "青蒿",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答结构清晰且机制较合理，但多条通路未经TCMSP图谱核验即被标记为✓，存在明显编造证据的问题。"
+  },
+  {
+   "drug_id": "H329",
+   "drug": "青蒿",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基于多条文献支撑的机制假说，但图谱核验中大量成分-靶点、靶点-疾病关系缺失，尤其将疟原虫靶点用人类同源基因标示易造成证据不忠实；整体机制合理且覆盖多成分多通路，但需强调靶点并非直接结合，且部分通路缺乏图谱证据。"
+  },
+  {
+   "drug_id": "H329",
+   "drug": "青蒿",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 3.0,
+   "reason": "所有链条均通过TCMSP图谱核验，忠实于数据库证据；机制合理但靶点与疾病关联较简略，未提供整体概述和细节解读，表达虽清晰但结构不够完整。"
+  },
+  {
+   "drug_id": "H344",
+   "drug": "三分三",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答基于逐跳核验证据，但机制解释多为预测性且缺乏直接实验室证据，部分成分-靶点关联与传统功效不符，结构清晰但完整性略不足。"
+  },
+  {
+   "drug_id": "H344",
+   "drug": "三分三",
+   "system": "react",
+   "faithfulness": 3.0,
+   "plausibility": 3.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "All 8 pathways are reported as fully verified by the knowledge graph, but the provided evidence only includes TCMSP triple existence without validation of the biological effect direction (e.g., antagonist/agonist) or binding affinity, and some disease associations may be over-inferred from target-disease links alone."
+  },
+  {
+   "drug_id": "H344",
+   "drug": "三分三",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "尽管机制叙述在药理学上大体合理且表达清楚，但逐跳核验显示绝大多数药-成分、成分-靶点、靶点-疾病关系在图谱中不存在，存在大量编造，故忠实度极低。"
+  },
+  {
+   "drug_id": "H344",
+   "drug": "三分三",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱核验且解释清晰，符合抗胆碱能药理，但缺少整体概述且未覆盖所有已报道的活性成分和疾病。"
+  },
+  {
+   "drug_id": "H306",
+   "drug": "女贞子",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "整体证据链完整且结构清晰，但少量靶点（如ADRB2、JUNB）成分-靶点关联证据薄弱，略影响置信度。"
+  },
+  {
+   "drug_id": "H306",
+   "drug": "女贞子",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答整体忠实可核验（8条通路逐跳均通过），机制合理且符合女贞子功效，但仅覆盖8条代表性通路及少量靶点，未深入解释AGE-RAGE等富集通路，完整性略有不足，表达清晰。"
+  },
+  {
+   "drug_id": "H306",
+   "drug": "女贞子",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "整体结构清晰且机制解释合理，但逐跳核验显示绝大多数成分-靶点跳和靶点-疾病跳缺乏图谱证据，存在较多无法核验的断言，故证据忠实度低。"
+  },
+  {
+   "drug_id": "H306",
+   "drug": "女贞子",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有路径均通过图谱核验，无编造；机制基本合理但缺乏深入生物学阐述；未提供整体概述且通路数量有限，完整性不足；结构清晰但解释模式单一，表达较好。"
+  },
+  {
+   "drug_id": "H099",
+   "drug": "灯心草",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 5.0,
+   "clarity": 4.0,
+   "reason": "该回答基于TCMSP图谱核验全部路径均存在，但部分成分-靶点-疾病关联缺乏文献支持且与传统功效不符，整体机制合理性有限。"
+  },
+  {
+   "drug_id": "H099",
+   "drug": "灯心草",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有列出的通路均通过图谱逐跳核验，机制解释合理且覆盖多成分、多靶点、多通路，结构清晰。"
+  },
+  {
+   "drug_id": "H099",
+   "drug": "灯心草",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条通路的药-成分或成分-靶点在图谱中不存在，依据薄弱，但机制解释符合文献常识，整体结构清晰但关键证据缺失。"
+  },
+  {
+   "drug_id": "H099",
+   "drug": "灯心草",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 2.0,
+   "clarity": 3.0,
+   "reason": "所有链条均得到图谱逐跳核验支持（✓✓✓），无可核验的编造，但通路之间缺乏整合与整体机制阐述，且每条解释高度模板化。"
+  },
+  {
+   "drug_id": "H374",
+   "drug": "石韦",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "整体回答基于核验均为✓的路径，但部分成分-靶点或靶点-疾病关联的证据强度低（如共现0篇），且一些疾病关联与传统功效不符，因此忠实度和合理性有所折扣；完整性较好但缺乏对多成分协同的具体阐述；结构清晰、术语准确，表达清晰度良好。"
+  },
+  {
+   "drug_id": "H374",
+   "drug": "石韦",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验显示每条通路药-成分、成分-靶点、靶点-疾病均存在，但KEGG富集通路与疾病关联多为推断且缺乏具体证据，存在过度声称证据等级，故忠实度较低。"
+  },
+  {
+   "drug_id": "H374",
+   "drug": "石韦",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "多条成分-靶点-疾病联系在图谱中无法核验（尤其药-成分和靶点-疾病跳多为✗），证据忠实度极低，但机制解释本身较合理且结构清晰。"
+  },
+  {
+   "drug_id": "H374",
+   "drug": "石韦",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均有图谱核验支持，但缺少整体概述和机制整合，部分靶点功能描述不准确（如TOPBP1不是拓扑异构酶II）。"
+  },
+  {
+   "drug_id": "H341",
+   "drug": "乳香",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "通路逐跳核验均通过，但部分通路明确承认缺乏证据（如成分-靶点共现文献为零），导致证据忠实度不足；机制解释合理但整体证据强度不均。"
+  },
+  {
+   "drug_id": "H341",
+   "drug": "乳香",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱逐跳核验（✓✓✓），机制与乳香的传统功效和现代药理相符，覆盖多成分多靶点，结构清晰，术语准确。"
+  },
+  {
+   "drug_id": "H341",
+   "drug": "乳香",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "大部分通路在图谱中无法核验（多为✗），存在大量编造或缺乏证据的断言；机制描述虽符合已知抗炎和抗肿瘤药理，但缺乏图谱支持。"
+  },
+  {
+   "drug_id": "H341",
+   "drug": "乳香",
+   "system": "kg",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有路径的三跳均得到图谱核验支持，但疾病名称（如“癌症”“心血管疾病”）过于宽泛，且缺乏对靶点-疾病关联的详细证据等级说明，导致整体证据强度一般。"
+  },
+  {
+   "drug_id": "H173",
+   "drug": "胡椒",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基于图谱核验的三跳关联展开，但多处成分-靶点关系缺乏文献支持或与胡椒传统功效脱节，存在推测性断言，因此忠实度偏低，其余维度尚可。"
+  },
+  {
+   "drug_id": "H173",
+   "drug": "胡椒",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "该回答的8条通路均逐跳通过了TCMSP知识图谱的严格核验，证据忠实度极高，机制解释紧扣传统功效与现代药理，结构清晰且术语规范，但未涵盖所有潜在通路且缺乏网络层面的整体指标分析。"
+  },
+  {
+   "drug_id": "H173",
+   "drug": "胡椒",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多数机制有文献支持但因图谱核验不完整而缺乏可核验的逐跳证据，结构清晰但部分靶点-疾病关联无法证实。"
+  },
+  {
+   "drug_id": "H173",
+   "drug": "胡椒",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "所有成分-靶点-疾病链接均通过TCMSP知识图谱核验，证据忠实度高，但内容仅基于预测关联，缺乏实验验证，完整性因无整体概述和有限通路覆盖而稍打折扣。"
+  },
+  {
+   "drug_id": "H126",
+   "drug": "凤仙透骨草",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答整体条理清晰，但多个成分-靶点或靶点-疾病关联缺乏文献支持，存在较多仅基于计算预测的薄弱断言。"
+  },
+  {
+   "drug_id": "H126",
+   "drug": "凤仙透骨草",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均得到逐跳核验支持，机制符合抗炎-抗风湿-抗肿瘤的现代药理与传统功效，覆盖多成分-靶点-通路但缺少负面证据提及，整体结构清晰。"
+  },
+  {
+   "drug_id": "H126",
+   "drug": "凤仙透骨草",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "存在较多无法核验的跳（药-成分或成分-靶点），证据链条不完整，但整体机制阐述在生物学上合理且结构清晰。"
+  },
+  {
+   "drug_id": "H126",
+   "drug": "凤仙透骨草",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有成分-靶点-疾病链条在图谱中逐跳核验通过，但缺少整体概述且未讨论传统功效关联，完整性稍显不足。"
+  },
+  {
+   "drug_id": "H472",
+   "drug": "芫花",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答基于TCMSP图谱核验的全部证据，各通路均三跳可核验，未发现编造，但个别通路（如PTGS1、DPP4、JUNB）的疾病关联证据较弱，影响部分合理性。"
+  },
+  {
+   "drug_id": "H472",
+   "drug": "芫花",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "整体链条基于可核验证据且生物学机制合理，但第8条终点疾病核验失败且部分表述较笼统，完整性略欠。"
+  },
+  {
+   "drug_id": "H472",
+   "drug": "芫花",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多数通路在图谱核验中因药-成分或成分-靶点缺失而无法证实，但机制描述在生物医学框架下普遍合理，且覆盖多成分多靶点，结构清晰。"
+  },
+  {
+   "drug_id": "H472",
+   "drug": "芫花",
+   "system": "kg",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "所有核验均通过，但每条解释仅引用来源编号，未说明具体证据内容，证据充分性欠缺。"
+  },
+  {
+   "drug_id": "H068",
+   "drug": "臭梧桐",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "答案基于图谱可核验证据构建了多成分-多靶点-多通路链条，解释了各跳证据并承认部分环节证据薄弱，但部分疾病关联与传统功效不符，且个别成分-靶点仅计算预测，忠实度与合理性略有扣减。"
+  },
+  {
+   "drug_id": "H068",
+   "drug": "臭梧桐",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "该回答基于TCMSP图谱逐跳核验全部通过，机制解释符合药物已知功效，覆盖多成分多靶点多通路且结构清晰。"
+  },
+  {
+   "drug_id": "H068",
+   "drug": "臭梧桐",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验显示药-成分和靶点-疾病关联多处不成立，存在较多无法核验的断言；但机制解释本身符合已知药理，且覆盖多成分、多靶点，结构清晰。"
+  },
+  {
+   "drug_id": "H068",
+   "drug": "臭梧桐",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 3.0,
+   "reason": "所有通路均通过图谱核验，但整体概述缺失且解释缺乏对多成分协同作用的综合阐述。"
+  },
+  {
+   "drug_id": "H085",
+   "drug": "大黄",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "证据整体可核验且解释充分，少数链条（如大黄素-PIK3CG、大黄素-TOPBP1）证据薄弱但已标注不确定性，显示批判性。"
+  },
+  {
+   "drug_id": "H085",
+   "drug": "大黄",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱核验且证据等级高，机制符合大黄传统功效，覆盖多成分多靶点多通路并逐跳解释，表达清晰。"
+  },
+  {
+   "drug_id": "H085",
+   "drug": "大黄",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条通路（如1、2、4、7、8）的关键跳（成分-靶点或靶点-疾病）在图谱中无法核验，证据支撑不足，但部分机制（如5、6）已获图谱支持且整体结构清晰。"
+  },
+  {
+   "drug_id": "H085",
+   "drug": "大黄",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "所有通路均获得图谱逐跳核验全部✓的支持，成分-靶点-疾病链条符合已知药理学，但缺乏整体概述和疾病背景，仅覆盖癌症、心血管、神经退行性、心力衰竭四类疾病。"
+  },
+  {
+   "drug_id": "H274",
+   "drug": "蔓荆子",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "所有链条在图谱中均完整，但部分证据等级低（共现少）或关联不明确，整体机制合理但需更多实验验证。"
+  },
+  {
+   "drug_id": "H274",
+   "drug": "蔓荆子",
+   "system": "react",
+   "faithfulness": 1.0,
+   "plausibility": 2.0,
+   "completeness": 1.0,
+   "clarity": 2.0,
+   "reason": "回答未提供具体通路，且无逐跳核验，完整性极差，证据忠实度无法评估但表面断言与图谱核验不符的可能性高。"
+  },
+  {
+   "drug_id": "H274",
+   "drug": "蔓荆子",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多数成分-靶点-疾病链条无法在图谱中核验，存在较多编造或无证据断言，整体机制虽有生物学合理性且结构清晰，但证据忠实度极低。"
+  },
+  {
+   "drug_id": "H274",
+   "drug": "蔓荆子",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有链条均得到图谱核验支持且机制合理，但缺乏整体概述和部分深层解释，完整性稍欠。"
+  },
+  {
+   "drug_id": "H021",
+   "drug": "白芍",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "证据链在成分-靶点或靶点-疾病部分存在编造或证据薄弱（如ADRB2、CHRM1共现文献为0），但机制阐述符合白芍传统功效且结构清晰。"
+  },
+  {
+   "drug_id": "H021",
+   "drug": "白芍",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答基于图谱逐跳核验全部通过，机制阐释符合白芍传统功效与现代药理，覆盖多成分、多靶点、多通路并逐条解释，结构清晰、术语准确。"
+  },
+  {
+   "drug_id": "H021",
+   "drug": "白芍",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "机制叙述合理且结构清晰，但多条成分-靶点/靶点-疾病关系在图谱中无法核验，存在证据不足或潜在编造风险。"
+  },
+  {
+   "drug_id": "H021",
+   "drug": "白芍",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路经过TCMSP三重验证且药物-疾病关联符合临床证据，但仅给出8条零散通路，缺乏多通路整合和整体概述，结构清晰但机制阐述笼统。"
+  },
+  {
+   "drug_id": "H101",
+   "drug": "地枫皮",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答基于TCMSP知识图谱逐跳核验均通过，但成分-靶点文献共现较少（部分为0）削弱了证据强度，整体机制符合地枫皮传统功效与现代药理学，覆盖多成分多靶点多通路且结构清晰。"
+  },
+  {
+   "drug_id": "H101",
+   "drug": "地枫皮",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答证据充分且核验均通过，机制链合理，结构清晰，覆盖多成分、靶点和通路并给出整体概述。"
+  },
+  {
+   "drug_id": "H101",
+   "drug": "地枫皮",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答结构清晰但证据支持较弱：仅第1条通路完全核验，多数通路存在成分-靶点或靶点-疾病跳缺失，影响忠实度；机制解释虽合理但部分基于假设。"
+  },
+  {
+   "drug_id": "H101",
+   "drug": "地枫皮",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有跳转均有图谱证据支持且无编造，但机制解释缺乏生物学深度且仅聚焦于少数靶点与疾病，缺少整体概述和传统功效关联。"
+  },
+  {
+   "drug_id": "H228",
+   "drug": "苦楝皮",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "通路逐跳核验全部通过但部分成分-靶点环节文献共现极低或为零，存在证据薄弱甚至无直接证据的断言，整体机制与传统功效关联有限但结构清晰完整。"
+  },
+  {
+   "drug_id": "H228",
+   "drug": "苦楝皮",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "尽管所有通路均有图谱核验支持且证据等级标注清晰，但部分成分如梣酮和异核盘菌酮被归为苦楝皮特征性成分的说法与其他数据库记载存在差异，整体机制可信且符合传统功效拓展。"
+  },
+  {
+   "drug_id": "H228",
+   "drug": "苦楝皮",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 2.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "所有通路在TCMSP知识图谱中均无任何一跳可核验，成分-靶点关系多为文献推断而非图谱证实，传统功效与现代药理混杂但缺乏基于图谱的证据支持，完整性差但结构清晰。"
+  },
+  {
+   "drug_id": "H228",
+   "drug": "苦楝皮",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均有图谱核验支持，证据忠实度高；机制合理但缺乏与传统功效的深入联系；覆盖了多条通路但无整体概述；结构清晰但术语和解释略显模板化。"
+  },
+  {
+   "drug_id": "H216",
+   "drug": "桔梗",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基于TCMSP知识图谱的逐跳核验，但部分通路（如成分-靶点共现文献缺乏、疾病关联证据薄弱）存在未完全证实的断言，整体机制合理性尚可，但证据强度参差不齐。"
+  },
+  {
+   "drug_id": "H216",
+   "drug": "桔梗",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答基于图谱核验证据，所有通路逐跳有效，机制合理，覆盖多成分多靶点多疾病，结构清晰且表述准确。"
+  },
+  {
+   "drug_id": "H216",
+   "drug": "桔梗",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "多条通路（1-5,7-8）缺乏图谱证据支持，存在未验证的活性成分-靶点关联，但机制描述本身与已知药理一致，结构清晰但内容不完整。"
+  },
+  {
+   "drug_id": "H216",
+   "drug": "桔梗",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "每条通路均核验通过，证据忠实；但通路较简单且部分靶点关联疾病较宽泛（如PTGS2与癌症），生物学合理性一般，且缺乏整体概述和网络整合。"
+  },
+  {
+   "drug_id": "H335",
+   "drug": "拳参",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "虽然整体结构清晰，但多条通路存在成分-靶点或靶点-疾病关联文献证据薄弱甚至为零的情况，如槲皮素-PRKCB-乳腺肿瘤、没食子酸-PGR-乳腺癌和没食子酸-TOPBP1-疟疾，尽管理论上可能，但缺乏足够可核验证据，导致忠实度较低。"
+  },
+  {
+   "drug_id": "H335",
+   "drug": "拳参",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路核验均为✓，证据可靠且机制合理，整体结构清晰完整，仅个别靶点富集表述的细微差异未影响忠实度。"
+  },
+  {
+   "drug_id": "H335",
+   "drug": "拳参",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条通路的药-成分或成分-靶点关系在图谱中不存在，存在较多无法核验的断言，因此忠实度低；机制叙述大体符合已知药理，但部分成分（如山奈酚、表儿茶素、绿原酸等）并非拳参已知主要成分，合理性存疑；虽覆盖8条通路和多种成分靶点，但缺乏对缺失证据的说明且部分重复；结构清晰但核验结果需谨慎解读。"
+  },
+  {
+   "drug_id": "H335",
+   "drug": "拳参",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路逐跳核验均为✓，证据可信，机制合理，但缺少整体概述且未覆盖更多成分/靶点/疾病。"
+  },
+  {
+   "drug_id": "H137",
+   "drug": "高良姜",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "All eight constituent-target-disease chains are fully supported by the KG with ✓✓✓, though some target-disease links rely on low co-occurrence counts (e.g., CHRM1-AD, PTGS1-CVD) that may warrant caution."
+  },
+  {
+   "drug_id": "H137",
+   "drug": "高良姜",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答引用了图谱证据并与药物传统功效相符，但部分断言如疾病关联的强度或成分靶点数需更多证据支持。"
+  },
+  {
+   "drug_id": "H137",
+   "drug": "高良姜",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答结构清晰、机制整体合理，但多条链条的证据中断或缺失，部分通路存在编造风险。"
+  },
+  {
+   "drug_id": "H137",
+   "drug": "高良姜",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "所有图谱核验均完整通过，每条通路均有标准化解释，但缺乏整体概述和成分-靶点-疾病具体作用机制的深入阐述。"
+  },
+  {
+   "drug_id": "H134",
+   "drug": "甘松",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均基于可核验的图谱数据，机制链条完整且符合甘松传统功效，但部分成分-靶点间证据级别较低，且缺少对多成分协同作用的整合分析。"
+  },
+  {
+   "drug_id": "H134",
+   "drug": "甘松",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均基于TCMSP知识图谱逐跳核验有效，机制链条符合甘松抗炎、神经心血管调节等现代药理学与传统理气功效，但仅列出8条通路未充分展示多成分多靶点全貌，整体结构清晰逻辑连贯。"
+  },
+  {
+   "drug_id": "H134",
+   "drug": "甘松",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "大多数成分-靶点-疾病关系在TCMSP知识图谱中无法核验，只有甘松新酮→PTGS2→类风湿关节炎通路完整，证据忠实度低。"
+  },
+  {
+   "drug_id": "H134",
+   "drug": "甘松",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱核验，机制链条合理且覆盖多成分多靶点，但整体概述缺失，未讨论各通路间关系及药物整体作用特点。"
+  },
+  {
+   "drug_id": "H159",
+   "drug": "海藻",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有逐跳核验均通过，但部分成分-靶点关联仅基于TCMSP预测而缺乏文献共现支持，存在证据薄弱或缺失的断言。"
+  },
+  {
+   "drug_id": "H159",
+   "drug": "海藻",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答结构清晰且机制合理，但全部通路核验结果均为✓✓✓，与知识图谱实际情况部分不符，存在夸大或编造证据支持的可能。"
+  },
+  {
+   "drug_id": "H159",
+   "drug": "海藻",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "证据链条中除了靶点-疾病关系外，药物-成分与成分-靶点均无法在图谱中核验，存在大量无法证实的关系，但生物学解释总体合理，结构清晰完整。"
+  },
+  {
+   "drug_id": "H159",
+   "drug": "海藻",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均有逐跳图谱核验支持，但通路间缺乏生物学整合，未体现海藻传统功效和系统网络药理特征。"
+  },
+  {
+   "drug_id": "H389",
+   "drug": "檀香",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "虽然逐跳图谱核验全为✓，但多数成分-靶点关联仅靠计算预测且文献共现极低甚至为零，证据强度不足，故忠实度和合理性中等；但结构清晰、覆盖多通路且每跳有解释略补完整性和清晰度。"
+  },
+  {
+   "drug_id": "H389",
+   "drug": "檀香",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答逐跳可核验，生物学链条合理，覆盖多成分多靶点多通路，结构清晰，但部分关联如檀香-木犀草素、檀香-芹菜素等未经图谱核验（图谱中无直接成分记录），依赖文献推断，证据忠实度略有不足。"
+  },
+  {
+   "drug_id": "H389",
+   "drug": "檀香",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "虽然整体机制框架合理，但逐跳核验显示多数药-成分和成分-靶点关系缺乏图谱证据，存在大量无法核验的断言，故忠实度低，但结构清晰、覆盖多通路，完整性尚可。"
+  },
+  {
+   "drug_id": "H389",
+   "drug": "檀香",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱逐跳核验，无编造；成分-靶点-疾病对应符合药理学常识；8条通路涉及4种成分、5个靶点、5类疾病，但缺乏多成分协同和多通路整体概述；结构清晰但整体概述缺失。"
+  },
+  {
+   "drug_id": "H414",
+   "drug": "乌梅",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答基于逐跳核验均通过的路径，但每条通路跳数不一且对部分弱证据路径的可靠性标注模糊，故忠实度稍降；机制合理、覆盖全面、结构清晰。"
+  },
+  {
+   "drug_id": "H414",
+   "drug": "乌梅",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答基于知识图谱逐跳核验且机制合理，但部分表述如'padj'未附来源、通路5靶点-疾病跳缺少证据，略有不足。"
+  },
+  {
+   "drug_id": "H414",
+   "drug": "乌梅",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "整体结构清晰但多数通路的成分-靶点、靶点-疾病关系无法在图谱中核验，存在较多缺乏证据支撑的断言，需进一步验证。"
+  },
+  {
+   "drug_id": "H414",
+   "drug": "乌梅",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 2.0,
+   "clarity": 3.0,
+   "reason": "所有8条路径的逐跳核验均为✓，证据忠实且无编造；机制上成分-靶点-疾病在癌症、心血管、神经退行和阿尔茨海默病方面基本合理，但缺乏乌梅传统功效（如敛肺涩肠）的关联解释；路径虽多但仅覆盖PTGS2/PTGS1、ICAM1、CHRM2三个靶点且无整体概述，完整性不足；表达为模板化但清晰度尚可。"
+  },
+  {
+   "drug_id": "H153",
+   "drug": "鬼箭羽",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答整体基于知识图谱核验且多数链条成立，但咖啡酸-MAOB等个别靶点证据薄弱，故faithfulness扣1；机制上PTGS2/PTGS1/ TNF等与活血化瘀功效相符，但神经退行和帕金森关联较弱，故plausibility扣1；完整性和清晰度优秀。"
+  },
+  {
+   "drug_id": "H153",
+   "drug": "鬼箭羽",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多数通路有图谱证据支持，通路8靶点-疾病关联无法核验，整体解释基于现有证据但存在过度解读风险；机制符合活血化瘀与现代药理学共识；覆盖多成分、靶点和疾病且有多条解释并有整体概述；结构清晰、术语准确。"
+  },
+  {
+   "drug_id": "H153",
+   "drug": "鬼箭羽",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条通路存在无法核验的跳跃（如槲皮素-AKT1-2型糖尿病、芦丁-VEGFA、熊果酸-CASP3），整体证据链不完整，但机制阐述符合常规药理知识，结构清晰但缺少疾病靶点关联的验证。"
+  },
+  {
+   "drug_id": "H153",
+   "drug": "鬼箭羽",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 3.0,
+   "reason": "所有8条链条均在三跳图谱核验中通过，无编造；机制基本合理但未与传统功效或背景知识联系；覆盖多成分、多靶点、多疾病但缺乏整体概述与通路交汇分析；结构统一清晰但缺少概念层级与机制整合。"
+  },
+  {
+   "drug_id": "H386",
+   "drug": "酸枣仁",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基本基于可核验证据，但部分解释过度依赖统计指标而非直接生物学机制，且个别通路与安神功效关联较弱。"
+  },
+  {
+   "drug_id": "H386",
+   "drug": "酸枣仁",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有路径均通过逐跳核验，机制合理且结构清晰，但未明确区分不同成分对同一靶点的差异贡献。"
+  },
+  {
+   "drug_id": "H386",
+   "drug": "酸枣仁",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答结构清晰但证据链核验多处失败，仅药-成分和靶点-疾病部分存在，成分-靶点均不可核验，机制描述虽有据但缺乏图谱支持。"
+  },
+  {
+   "drug_id": "H386",
+   "drug": "酸枣仁",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过TCMSP图谱逐跳核验（✓✓✓），证据忠实度高；涉及多成分多靶点但通路较单一且缺乏整体概述和传统功效关联，故完整性和合理性稍扣分。"
+  },
+  {
+   "drug_id": "H087",
+   "drug": "大青叶",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 2.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答提供了多条通路并标注证据等级，但大量成分-靶点关系缺乏文献共现支撑，且部分疾病关联与传统功效不符，存在过度推断。"
+  },
+  {
+   "drug_id": "H087",
+   "drug": "大青叶",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答基于TCMSP图谱逐跳核验的扎实证据，机制解释与现代药理学及传统功效高度契合，覆盖多成分、多靶点、多通路并给出整体概述，结构清晰且术语准确。"
+  },
+  {
+   "drug_id": "H087",
+   "drug": "大青叶",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答结构清晰、覆盖多成分多靶点，但关键链条如槲皮素、CDK1、NOS2、CDK2等在图谱中核验失败或证据缺失，存在编造或无法核验的关联，影响证据忠实度。"
+  },
+  {
+   "drug_id": "H087",
+   "drug": "大青叶",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 3.0,
+   "reason": "所有通路图谱核验全部通过，但疾病表型过于宽泛且未整合整体机制，部分成分-靶点关系缺乏实验支持且表达存在重复。"
+  },
+  {
+   "drug_id": "H097",
+   "drug": "刀豆",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 2.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答忠实于逐跳核验结果（全为✓），但成分-靶点关联多缺乏文献支持且与刀豆传统功效不符，机制合理性较弱；整体结构清晰，覆盖多成分多通路，但未对每一条通路进行深入解释。"
+  },
+  {
+   "drug_id": "H097",
+   "drug": "刀豆",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "整体证据链完整且机制合理，仅BCL2和ADRB2的靶点-疾病边未能核验，但解释未过度编造。"
+  },
+  {
+   "drug_id": "H097",
+   "drug": "刀豆",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "证据忠实度很低（多数成分-靶点关系在图谱中无法核验），但机制解释在生物学上部分合理且结构清晰、覆盖较广。"
+  },
+  {
+   "drug_id": "H097",
+   "drug": "刀豆",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱核验，证据来源可追溯，但仅覆盖癌症、心血管、帕金森等少数疾病，未体现刀豆传统功效的完整性，且缺乏整体概述。"
+  },
+  {
+   "drug_id": "H156",
+   "drug": "海风藤",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "回答基于可核验的图谱证据并标注了证据强度，但多数成分-靶点关联文献共现为0，存在预测性断言难以证实，故忠实度一般；机制链条多涉及抗炎、神经调节，部分关联与传统祛风湿功效不太相符，但整体在生物学上合理；内容覆盖多成分、多靶点、多通路并有解释和概述，较完整；结构清晰、术语准确、便于理解。"
+  },
+  {
+   "drug_id": "H156",
+   "drug": "海风藤",
+   "system": "react",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "证据核验显示所有通路均全跳存在，但整体概述部分（如'24个可成路活性成分'、统计值等）未提供具体核验标记，存在一定无法验证的细节；机制解释合理且符合中药多成分多靶点特征，但篇幅过重文献与富集统计，图谱证据强度体现不足。"
+  },
+  {
+   "drug_id": "H156",
+   "drug": "海风藤",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答的多数成分-靶点-疾病链条在TCMSP知识图谱中无法核验（仅药-成分和部分靶点-疾病存在），存在编造风险，但机制描述与已知药理大致相符。"
+  },
+  {
+   "drug_id": "H156",
+   "drug": "海风藤",
+   "system": "kg",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱核验，证据忠实但缺乏对靶点生物学功能及OMIM/TTD等疾病库的交叉验证，且遗漏整体概述与多靶点协同分析。"
+  },
+  {
+   "drug_id": "H098",
+   "drug": "倒扣草",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有关键的成分-靶点-疾病关联均有图谱核验支持，但部分成分-靶点预测缺乏文献共现（如ADRB2、ADRA2A）或成分本身存疑（如滨蒿内酯），整体证据充分且机制阐述合理。"
+  },
+  {
+   "drug_id": "H098",
+   "drug": "倒扣草",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过逐跳核验且机制解释合理完整，但未说明部分靶点如DPP4等缺失原因，略欠完整性。"
+  },
+  {
+   "drug_id": "H098",
+   "drug": "倒扣草",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路在图谱中无法完整核验（如成分-靶点、靶点-疾病关系缺失），存在基于文献而非图谱的推断，机制尚合理但证据支撑不足。"
+  },
+  {
+   "drug_id": "H098",
+   "drug": "倒扣草",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "所有通路的逐跳核验均为✓，未见编造，但机制解释停留在数据库关联层面，缺乏生物学细节和整体概述。"
+  },
+  {
+   "drug_id": "H475",
+   "drug": "云芝",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过逐跳核验，整体忠实可靠；部分成分-靶点对缺乏文献支持但已明确标注为计算预测，机制上契合云芝免疫调节与传统补虚功效，但覆盖多种成分、靶点和疾病且结构清晰。"
+  },
+  {
+   "drug_id": "H475",
+   "drug": "云芝",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "大部分通路得到TCMSP核验，但第3、6、7条靶点-疾病关联（BCL2、CTNNB1、MYC→癌症）标记为✗，导致证据忠实度略有扣分；整体机制阐述合理、覆盖多成分多靶点多通路、结构清晰。"
+  },
+  {
+   "drug_id": "H475",
+   "drug": "云芝",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路的核验结果均为✗，说明证据完全不基于图谱，存在大量无法核验的实体和关系，但机制在免疫调节和抗肿瘤方面整体合理，结构清晰且覆盖多成分多靶点。"
+  },
+  {
+   "drug_id": "H475",
+   "drug": "云芝",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱核验，证据忠实度高；但多条通路仅基于TCMSP预测，缺乏实验验证，机制合理性中等；覆盖多成分多靶点多疾病，但缺少整体概述，完整性稍欠；结构清晰、术语准确，表达清晰。"
+  },
+  {
+   "drug_id": "H143",
+   "drug": "枸杞子",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "证据忠实度中等，多条链路的成分-靶点共现极少但未充分警示，机制大致合理但完整性不足，表达清晰但各跳解释详略失衡。"
+  },
+  {
+   "drug_id": "H143",
+   "drug": "枸杞子",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过四跳核验，机制符合枸杞子已知药理与传统功效，但缺乏对完整靶点网络和通路间交互的全面阐释。"
+  },
+  {
+   "drug_id": "H143",
+   "drug": "枸杞子",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "逐跳核验显示大部分成分-靶点或靶点-疾病关系缺乏图谱证据，存在较多无法核验的断言，证据忠实度极低。"
+  },
+  {
+   "drug_id": "H143",
+   "drug": "枸杞子",
+   "system": "kg",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有路径均经TCMSP逐跳核验通过，证据基本忠实；但缺乏整体概述，部分成分靶点关联可能为数据库预测而非实验验证。"
+  },
+  {
+   "drug_id": "H244",
+   "drug": "莲子心",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有逐跳关系均在图谱中核验为✓，证据忠实度高；但多数成分-靶点关联基于计算预测且共现文献极少，部分通路与收涩功效脱节，合理性中等；覆盖了8条不同成分-靶点-疾病通路并给出整体概述，但缺乏对通路间关系的整合；结构清晰逐条列出且标注证据强度，便于理解。"
+  },
+  {
+   "drug_id": "H244",
+   "drug": "莲子心",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有列出的通路均通过了图谱逐跳核验（✓✓✓），证据确实且机制合理，但整体上仅列举了8条通路，在全面覆盖所有成分和靶点方面稍有不足。"
+  },
+  {
+   "drug_id": "H244",
+   "drug": "莲子心",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条通路存在核验失败，成分-靶点或靶点-疾病联系缺乏图谱支持，证据忠实度极低；但机制描述本身符合该药物已知药理，整体结构清晰且覆盖多通路。"
+  },
+  {
+   "drug_id": "H244",
+   "drug": "莲子心",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有链条均有图谱证据支持，内容准确但未提供整体概述且仅覆盖有限成分-靶点-疾病组合。"
+  },
+  {
+   "drug_id": "H442",
+   "drug": "徐长卿",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基于TCMSP预测数据且明确标注证据等级，但部分链条（如肉豆蔻醚-CHRM1、薄荷酮-CHRM2）无文献支持，存在编造风险；整体结构清晰，但机制解释略显空洞。"
+  },
+  {
+   "drug_id": "H442",
+   "drug": "徐长卿",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均逐跳核验有效，机制解释与药理和传统功效一致，覆盖多成分多靶点多疾病并给出清晰结构化分析。"
+  },
+  {
+   "drug_id": "H442",
+   "drug": "徐长卿",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答基于丹皮酚等成分提供了详细机制描述，但许多关键靶点-疾病关联无法在图谱中核验，且徐长卿苷通路完全无证据，故证据忠实度极低。"
+  },
+  {
+   "drug_id": "H442",
+   "drug": "徐长卿",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有链条均基于TCMSP预测且逐跳核验通过，但缺乏整体概述和药物传统功效关联，完整性不足。"
+  },
+  {
+   "drug_id": "H038",
+   "drug": "北豆根",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过三跳核验，但部分成分-靶点对缺乏文献共现，仅基于计算预测，证据等级较低。"
+  },
+  {
+   "drug_id": "H038",
+   "drug": "北豆根",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答基于图谱可核验证据，机制合理且表达清晰，但仅展示8条代表性通路且部分解说带有推断性，完整性可提升。"
+  },
+  {
+   "drug_id": "H038",
+   "drug": "北豆根",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多条通路的靶点-疾病或成分-靶点连接在图谱中无法核验，存在较多无证据支持的断言，但机制描述合理且结构清晰。"
+  },
+  {
+   "drug_id": "H038",
+   "drug": "北豆根",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 4.0,
+   "reason": "所有通路各部分均在图谱中核验通过，忠实度高；但仅涉及PTGS2/PTGS1/AR/ADRB2等少数靶点，缺乏多通路网络和整体概述，且成分与疾病关联的机制解释薄弱，完整性不足。"
+  },
+  {
+   "drug_id": "H073",
+   "drug": "川木通",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "证据链逐跳核验全部存在，但部分机制关联（如PTGS1心血管、NR3C2脑损伤）证据较弱且与川木通传统利水功效结合不紧密。"
+  },
+  {
+   "drug_id": "H073",
+   "drug": "川木通",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有逐跳图谱核验均通过，解释基于可验证证据且机制合理，但整体概述中“多靶点”未全部展开说明，且部分通路证据等级较低，故未给满分。"
+  },
+  {
+   "drug_id": "H073",
+   "drug": "川木通",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 2.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验显示大部分成分-靶点、靶点-疾病关联在图谱中不存在或无法核验，但表达格式规范、结构清晰且概述合理。"
+  },
+  {
+   "drug_id": "H073",
+   "drug": "川木通",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有链条均在图谱中得到验证，无编造；成分-靶点-疾病关联基本合理但部分疾病如药物依赖性与传统功效关联较弱；覆盖了多成分多靶点但缺少整体概述和对每跳的详细机理解释；结构清晰但条目重复（如β-谷甾醇→PTGS2重复）。"
+  },
+  {
+   "drug_id": "H227",
+   "drug": "苦丁茶",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "全部通路的三跳均在TCMSP知识图谱中核验为✓，证据忠实无编造；机制覆盖多成分多靶点多疾病，但部分通路证据等级低（如无文献共现）影响生物合理性置信度；结构清晰且解释详细。"
+  },
+  {
+   "drug_id": "H227",
+   "drug": "苦丁茶",
+   "system": "react",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多数通路获得图谱逐跳核验支持，但第7条通路中表儿茶素到NOS3的关联无法核验，且存在少量证据等级与具体评分的细节未充分验证。"
+  },
+  {
+   "drug_id": "H227",
+   "drug": "苦丁茶",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条药-成分或成分-靶点关系在图谱中无法核验，存在编造嫌疑，但整体机制描述符合苦丁茶已知药理与传统功效。"
+  },
+  {
+   "drug_id": "H227",
+   "drug": "苦丁茶",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "证据均基于图谱核验通过，但缺乏对多通路协同作用的综合解释和整体概述。"
+  },
+  {
+   "drug_id": "H168",
+   "drug": "红花",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过逐跳核验，机制解释合理且符合红花功效，覆盖多成分多靶点多通路，结构清晰。"
+  },
+  {
+   "drug_id": "H168",
+   "drug": "红花",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路逐跳均获图谱核验为证据忠实，且机制符合红花活血化瘀功效，但只覆盖8条通路、未充分体现95个成分的多通路总览，完整性稍欠。"
+  },
+  {
+   "drug_id": "H168",
+   "drug": "红花",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多条核心通路在图谱中无法核验（✗），但部分通路可验证且机制描述符合药理常识，整体结构清晰但证据支持不足。"
+  },
+  {
+   "drug_id": "H168",
+   "drug": "红花",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均经图谱逐跳核验通过，但未提供整体概述且通路重复较多，机制解释较模板化。"
+  },
+  {
+   "drug_id": "H262",
+   "drug": "绿豆",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均得到图谱核验，但部分靶点-疾病关联（如ACHE-阿尔茨海默病）与传统功效不符，降低了机制合理性。"
+  },
+  {
+   "drug_id": "H262",
+   "drug": "绿豆",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "逐跳核验显示8条通路全部成立，证据链完整；但部分解释如牡荆素抑制COX-2/NF-κB通路缺乏直接文献或实验证据，属合理推测，故忠实度未给满分。"
+  },
+  {
+   "drug_id": "H262",
+   "drug": "绿豆",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "整体机制阐述结构清晰、机制合理，但多数通路成分在TCMSP中无对应绿豆关联，核验存在大量✗，证据忠实度极低。"
+  },
+  {
+   "drug_id": "H262",
+   "drug": "绿豆",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱核验，但重复靶点（如PTGS2/PTGS1）和疾病（癌症/心血管疾病）较多，未提供整体概述，且部分成分与绿豆传统功效关联不紧密。"
+  },
+  {
+   "drug_id": "H461",
+   "drug": "银杏叶",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答中的成分-靶点-疾病链条均有TCMSP数据或文献共现支持，但所有证据仅来自摘要共现和原始数据，未经过严格实验验证，部分解释（如ESR1与神经退行性疾病的关联仅10篇文献）机制推理性强于实证性，有轻微过度解读。"
+  },
+  {
+   "drug_id": "H461",
+   "drug": "银杏叶",
+   "system": "react",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 3.0,
+   "reason": "整体机制概述基于部分可验证证据，但存在无法核验的断言（如通路8因TNF-癌症图谱证据缺失）且全部为已验证通路的推导，未充分质疑或标注证据强度，导致忠实度与完整性有限。"
+  },
+  {
+   "drug_id": "H461",
+   "drug": "银杏叶",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "整体结构清晰但核验显示大量成分-靶点和靶点-疾病跳脱图谱，存在编造或无法核验的断言，机制虽大致合理但缺乏多通路综合解释。"
+  },
+  {
+   "drug_id": "H461",
+   "drug": "银杏叶",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有逐跳均有据可查，成分-靶点-疾病关系合理，但未提供整体概述且通路数量有限。"
+  },
+  {
+   "drug_id": "H247",
+   "drug": "蓼大青叶",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均经图谱逐跳核验为存在，证据忠实度高，但部分成分-靶点直接证据薄弱，且部分疾病关联（如心肌梗死）与传统功效契合度不足。"
+  },
+  {
+   "drug_id": "H247",
+   "drug": "蓼大青叶",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过TCMSP逐跳核验，证据链完整且机制符合药物清热功效，但部分疾病关联证据等级较低（如E1级），降低了机制合理性。"
+  },
+  {
+   "drug_id": "H247",
+   "drug": "蓼大青叶",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "该回答机制链条基本合理但图谱核验显示多跳缺失，证据忠实度不足；结构清晰、多成分多靶点阐述较好但缺乏对不可核验部分说明。"
+  },
+  {
+   "drug_id": "H247",
+   "drug": "蓼大青叶",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 1.0,
+   "reason": "所有路径在图谱中可核验但缺乏整体机制阐释，且内容重复、结构草率。"
+  },
+  {
+   "drug_id": "H065",
+   "drug": "赤芍",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有通路均得到TCMSP知识图谱逐跳验证，无编造；成分-靶点-疾病链条生物学合理，但部分链路证据强度有限；覆盖多成分多靶点多疾病并逐条解释；结构清晰，术语准确。"
+  },
+  {
+   "drug_id": "H065",
+   "drug": "赤芍",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "除鞣花酸→MMP9靶点-疾病关联图谱未核验外，所有逐跳证据均通过；机制与赤芍清热凉血、活血化瘀功效高度吻合，覆盖多成分多靶点多疾病且结构清晰，但未充分解释每条通路的证据等级或未核验项。"
+  },
+  {
+   "drug_id": "H065",
+   "drug": "赤芍",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 2.0,
+   "completeness": 3.0,
+   "clarity": 3.0,
+   "reason": "多数成分-靶点-疾病关联在图谱中无法核验（仅一条完全通过），证据忠实度极低；虽然机制描述符合已知药理，但缺乏可验证支持，完整性和表达尚可。"
+  },
+  {
+   "drug_id": "H065",
+   "drug": "赤芍",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "所有通路均经图谱逐跳核验通过，无编造；成分-靶点-疾病链条基本合理，但某些关联缺乏深度机制；覆盖多成分多靶点多疾病但缺乏整体概述和通路间关联；结构清晰、术语准确、逐条解释易于理解。"
+  },
+  {
+   "drug_id": "H064",
+   "drug": "陈皮",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有路径均通过知识图谱逐跳核验，但部分成分-靶点关系缺乏文献共现支持。"
+  },
+  {
+   "drug_id": "H064",
+   "drug": "陈皮",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多数通路核验通过，但DPP4-2型糖尿病一跳核验失败（靶点-疾病关系不存在），影响证据完整性；整体机制合理，表达清晰，但可补充更多通路和解释。"
+  },
+  {
+   "drug_id": "H064",
+   "drug": "陈皮",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "核验结果显示大部分成分-靶点及靶点-疾病关系在图谱中不存在，证据链条严重断裂，但机制描述在生物学上部分合理，结构清晰但缺乏可靠证据支撑。"
+  },
+  {
+   "drug_id": "H064",
+   "drug": "陈皮",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过图谱逐跳核验且机制合理，但缺少整体概述且未覆盖更多潜在成分与靶点。"
+  },
+  {
+   "drug_id": "H146",
+   "drug": "瓜蒂",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有通路均通过TCMSP图谱逐跳核验，证据忠实度高；机制涉及凋亡、增殖、代谢和炎症，与瓜蒂传统涌吐及现代抗肿瘤药理一致；但仅聚焦于抗肿瘤而缺少其他功效和实验验证，故完整性和合理性略扣分。"
+  },
+  {
+   "drug_id": "H146",
+   "drug": "瓜蒂",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "该回答基于可核验的图谱证据，机制链条完整合理，覆盖多成分、多靶点、多通路，且结构清晰、术语准确。"
+  },
+  {
+   "drug_id": "H146",
+   "drug": "瓜蒂",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "回答结构清晰但几乎全部靶点-疾病连接在图谱中无法核验，存在大量未证实或间接推断的机制声称，证据忠实度很低。"
+  },
+  {
+   "drug_id": "H146",
+   "drug": "瓜蒂",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 3.0,
+   "reason": "所有通路均通过TCMSP核验，证据忠实度较高，但缺乏整体概述且部分疾病与瓜蒂传统功效关联性弱，机制合理性一般。"
+  },
+  {
+   "drug_id": "H246",
+   "drug": "两头尖",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "回答引用了文献共现和PPI网络数据，且标注了部分路径证据不足，但存在如‘谷甾醇→NR3C2’等与主治关联弱的路径，且部分证据强度描述可能夸大。"
+  },
+  {
+   "drug_id": "H246",
+   "drug": "两头尖",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "逐跳核验全部通过且证据链完整，机制解释符合药物传统功效与现代药理学，但仅覆盖8条通路且缺少对代谢/氧化应激通路的细节说明。"
+  },
+  {
+   "drug_id": "H246",
+   "drug": "两头尖",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "几乎所有的药-成分与成分-靶点跳在图谱中均无法核验，证据链条基本断裂，存在大量推测性内容；但整体结构清晰、机制描述大致符合该药传统功效，部分下游靶点与疾病关联合理。"
+  },
+  {
+   "drug_id": "H246",
+   "drug": "两头尖",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有路径均通过TCMSP知识图谱逐跳验证，证据忠实；但整体概述缺失且未整合多通路网络，完整性稍欠。"
+  },
+  {
+   "drug_id": "H088",
+   "drug": "大蒜",
+   "system": "mas",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "答案基于TCMSP知识图谱逐跳核验全部通过，证据充分且机制合理，覆盖多成分多靶点并清晰解释。"
+  },
+  {
+   "drug_id": "H088",
+   "drug": "大蒜",
+   "system": "react",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "所有8条通路均通过图谱逐跳核验，机制解释符合现代药理学与大蒜传统功效，多成分、多靶点、多通路覆盖完整，结构清晰且术语准确。"
+  },
+  {
+   "drug_id": "H088",
+   "drug": "大蒜",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路成分-靶点跳无法核验，证据忠实度低；机制轮廓合理但具体靶点证据不足；覆盖多靶点多疾病且解释详尽但缺整体网络归纳；结构清晰术语准确。"
+  },
+  {
+   "drug_id": "H088",
+   "drug": "大蒜",
+   "system": "kg",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "所有通路均通过图谱核验，证据忠实度高，但缺少整体概述，完整性略有欠缺。"
+  },
+  {
+   "drug_id": "H094",
+   "drug": "淡豆豉",
+   "system": "mas",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有列出的通路均通过图谱逐跳核验，但部分通路证据强度较低且与传统功效关联有限，整体机制合理但完整性略有不足。"
+  },
+  {
+   "drug_id": "H094",
+   "drug": "淡豆豉",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 5.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "整体证据引用合理，但第8条通路中‘大豆黄素→EGFR’在图谱中核验为✗（尽管染料木素可能靶向EGFR），存在部分证据不实，其余逐跳核验均为✓，机制阐述清晰完整且符合科学。"
+  },
+  {
+   "drug_id": "H094",
+   "drug": "淡豆豉",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "通路7和8缺少药-成分证据，多条通路的成分-靶点或靶点-疾病关联在图谱中缺失，但机制叙述符合已知药理且整体结构清晰覆盖多成分多靶点。"
+  },
+  {
+   "drug_id": "H094",
+   "drug": "淡豆豉",
+   "system": "kg",
+   "faithfulness": 5.0,
+   "plausibility": 5.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "所有四跳通路均通过TCMSP图谱核验，证据充分且符合淡豆豉已知活性成分与药理机制，但缺乏整体概述和成分间协同作用的讨论。"
+  },
+  {
+   "drug_id": "H195",
+   "drug": "积雪草",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路的药-成分关系无法核验（✗），且部分关联机制牵强，但整体结构清晰、覆盖多成分多靶点。"
+  },
+  {
+   "drug_id": "H195",
+   "drug": "积雪草",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "回答基于结构相似性迁移靶点，但所有成分-靶点连接在图谱中均无法直接核验，存在大量推断性断言，证据忠实度较低。"
+  },
+  {
+   "drug_id": "H195",
+   "drug": "积雪草",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "多数通路的核心跳（成分-靶点、靶点-疾病）在TCMSP图谱中无法核验，整体证据弱，但机制解释合理且表述清晰。"
+  },
+  {
+   "drug_id": "H195",
+   "drug": "积雪草",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 5.0,
+   "reason": "回答完全未基于任何证据，未给出物质基础、靶点或疾病关联，仅声明知识图谱未收录，毫无机制论述。"
+  },
+  {
+   "drug_id": "H009",
+   "drug": "白扁豆",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "每条通路的药-成分核验均缺失，导致核心证据链断裂，但成分-靶点和靶点-疾病关联部分可核验，且机制解释包含文献共现和PPI数据，整体可信度受限。"
+  },
+  {
+   "drug_id": "H009",
+   "drug": "白扁豆",
+   "system": "react",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "通路解释虽然生物学上合理且覆盖多成分-靶点-疾病，但所有逐跳核验均显示药-成分跳为假（✗），即关键证据链起点无法在图谱中验证，因此证据忠实度极低。"
+  },
+  {
+   "drug_id": "H009",
+   "drug": "白扁豆",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有途径的药物-成分和成分-靶点环节均无法在图谱中核验，证据支持极弱，但生化机制描述基本合理、结构清晰。"
+  },
+  {
+   "drug_id": "H009",
+   "drug": "白扁豆",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 1.0,
+   "reason": "回答未提供任何基于证据的通路，全部得分最低。"
+  },
+  {
+   "drug_id": "H378",
+   "drug": "鼠曲草",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路的药-成分关联在图谱中缺失，且部分靶点-疾病证据薄弱，但机制链条整体合理、覆盖多成分多靶点多通路，结构清晰。"
+  },
+  {
+   "drug_id": "H378",
+   "drug": "鼠曲草",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 2.0,
+   "clarity": 2.0,
+   "reason": "回答主要基于未经核验的鼠曲草-成分关联（✗），成分-靶点与靶点-疾病边虽标注✓但缺少具体的证据类型和数据来源，多条通路仅笼统重复核心靶点而缺乏生物学细节，整体结构清晰但内容可信度不足。"
+  },
+  {
+   "drug_id": "H378",
+   "drug": "鼠曲草",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验显示多数通路中靶点-疾病或药-成分关系无法在图谱证实，存在较多编造，但机制描述本身在生物学上尚属合理。"
+  },
+  {
+   "drug_id": "H378",
+   "drug": "鼠曲草",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 5.0,
+   "reason": "回答明确说明知识图谱未收录鼠曲草因此无法作答，虽忠实于图谱但完全未提供机制分析，故前三项最低分，表达清晰但无实质内容。"
+  },
+  {
+   "drug_id": "H118",
+   "drug": "鹅不食草",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "虽然提供了多条通路和解释，但存在多处药-成分跳核验失败和部分编造/无共现的断言，忠实度不足；机制上部分相符但混有不相关疾病方向。"
+  },
+  {
+   "drug_id": "H118",
+   "drug": "鹅不食草",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "部分通路存在药-成分跳无法核验的问题，且文献共现引用可能夸大，但整体机制描述与已知抗炎抗过敏药理相符，结构清晰但成分-靶点-疾病链条解释不足。"
+  },
+  {
+   "drug_id": "H118",
+   "drug": "鹅不食草",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "逐跳核验显示多数药-成分、成分-靶点、靶点-疾病链接在TCMSP知识图谱中不存在，存在大量无法核验或编造的断言，证据忠实度极低。"
+  },
+  {
+   "drug_id": "H118",
+   "drug": "鹅不食草",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 2.0,
+   "reason": "未基于知识图谱回答，仅声明未收录，无任何机制内容，忠实度、合理性、完整性均极低，表达虽清晰但未解答问题。"
+  },
+  {
+   "drug_id": "H484",
+   "drug": "枳椇子",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "大部分通路核验通过，但第6条药-成分关系缺失且多条靶点-疾病关联证据薄弱，机制合理性部分存疑，整体结构清晰完整。"
+  },
+  {
+   "drug_id": "H484",
+   "drug": "枳椇子",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "大量通路存在药-成分跳核验失败（如木犀草素、熊果酸），但机制解释合理且结构清晰。"
+  },
+  {
+   "drug_id": "H484",
+   "drug": "枳椇子",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多数机制虽在文献中合理，但逐跳核验显示药-成分和成分-靶点跳大量缺失（仅部分存在），存在编造嫌疑，故忠实度低；机制阐述和结构清晰度尚可。"
+  },
+  {
+   "drug_id": "H484",
+   "drug": "枳椇子",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 1.0,
+   "reason": "回答未提供任何通路且声明知识图谱未收录，完全无法验证或评价其机制内容。"
+  },
+  {
+   "drug_id": "H152",
+   "drug": "广枣",
+   "system": "mas",
+   "faithfulness": 3.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "整体机制合理且结构清晰，但药-成分跳存在3处图谱核验失败（咖啡酸、木犀草素、表儿茶素），证据忠实度受损。"
+  },
+  {
+   "drug_id": "H152",
+   "drug": "广枣",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多处广枣到成分的边未在图谱中核验为真且回答已承认此为推断，但成分-靶点-疾病链条均通过验证且机制与广枣已知功效相符。"
+  },
+  {
+   "drug_id": "H152",
+   "drug": "广枣",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 5.0,
+   "reason": "多条通路的关键跳（成分-靶点或靶点-疾病）在图谱中无法核验，个别成分如原花青素、芦丁与广枣的关联也缺失，忠实度较低，但整体机制叙述符合广枣心血管保护作用，结构清晰完整。"
+  },
+  {
+   "drug_id": "H152",
+   "drug": "广枣",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 2.0,
+   "reason": "回答未提供任何成分-靶点-疾病信息，未基于证据，毫无机制合理性、完整性，仅结构清晰但内容空泛。"
+  },
+  {
+   "drug_id": "H293",
+   "drug": "木贼",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路的药-成分跳核验失败，且部分解释与核验结果不符，但机制框架合理且内容较完整清晰。"
+  },
+  {
+   "drug_id": "H293",
+   "drug": "木贼",
+   "system": "react",
+   "faithfulness": 4.0,
+   "plausibility": 4.0,
+   "completeness": 5.0,
+   "clarity": 5.0,
+   "reason": "该回答基于TCMSP知识图谱中已验证的成分-靶点-疾病关系，并明确标注了木贼-成分跳为合理推断，整体证据可信、机制合理、覆盖全面且表达清晰。"
+  },
+  {
+   "drug_id": "H293",
+   "drug": "木贼",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "证据链多处无法核验（靶点-疾病及部分成分-靶点断裂），但机制描述符合已知药理，结构清晰但完整性一般。"
+  },
+  {
+   "drug_id": "H293",
+   "drug": "木贼",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 5.0,
+   "reason": "回答未提供任何机制信息或通路，完全缺乏可核验内容，但清晰表达了无法作答。"
+  },
+  {
+   "drug_id": "H380",
+   "drug": "水红花子",
+   "system": "mas",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答总体结构清晰且机制阐述较合理，但多条药-成分关系在图谱中无法核验且部分证据等级极弱，导致证据忠实度不足。"
+  },
+  {
+   "drug_id": "H380",
+   "drug": "水红花子",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "整体框架完整、结构清晰，但药-成分关系未在图谱中直接验证且部分成分（如异荭草素）作为水红花子主要成分缺乏出处，导致证据忠实度受损。"
+  },
+  {
+   "drug_id": "H380",
+   "drug": "水红花子",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "逐跳核验结果显示多条通路存在药-成分或成分-靶点或靶点-疾病断裂（如异鼠李素-VEGFA、芦丁-MMP9、豆甾醇-PPARG全部缺失），大量解释缺乏图谱证据，因此证据忠实度极低；但整体基于已知成分与靶点的机制描述基本符合药理学常识，结构清晰且覆盖多成分多靶点，故其余维度得分中等偏好。"
+  },
+  {
+   "drug_id": "H380",
+   "drug": "水红花子",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 5.0,
+   "reason": "回答明确表示知识图谱未收录该药物而拒绝作答，虽清晰但缺乏实质内容，故各维度均低分。"
+  },
+  {
+   "drug_id": "H003",
+   "drug": "安息香",
+   "system": "mas",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "所有“安息香→成分”首跳均无法在图谱中核验，成分选择与安息香关联缺乏证据，但机制描述生物学上部分合理且结构清晰。"
+  },
+  {
+   "drug_id": "H003",
+   "drug": "安息香",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "整体结构清晰、内容充实，但环氧异安息香素的成分-靶点跳均无法在图谱中核验，且回答以‘推断’成分替代图谱收录药材，存在编造风险。"
+  },
+  {
+   "drug_id": "H003",
+   "drug": "安息香",
+   "system": "llm_only",
+   "faithfulness": 1.0,
+   "plausibility": 3.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "多条通路的逐跳核验大多为✗，尤其药-成分和成分-靶点联系缺乏图谱支持，存在编造风险，但机制描述在生物学上部分合理，结构清晰且覆盖多成分多靶点。"
+  },
+  {
+   "drug_id": "H003",
+   "drug": "安息香",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 1.0,
+   "reason": "回答未基于任何可核验证据提供通路，机制合理性、完整性及表达清晰度均无从评估。"
+  },
+  {
+   "drug_id": "H197",
+   "drug": "蒺藜",
+   "system": "mas",
+   "faithfulness": 1.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 5.0,
+   "reason": "所有药-成分跃迁均无法核验（✗），药物-靶点整体网络可能基于预测而非实验证据，但成分-靶点-疾病路径生物学上基本合理且结构清晰。"
+  },
+  {
+   "drug_id": "H197",
+   "drug": "蒺藜",
+   "system": "react",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 3.0,
+   "clarity": 4.0,
+   "reason": "回答明确承认蒺藜节点缺失及成分归属为推断，整体证据链不完整（药材-成分跳均无法核验），但机制解释合理且表达清晰。"
+  },
+  {
+   "drug_id": "H197",
+   "drug": "蒺藜",
+   "system": "llm_only",
+   "faithfulness": 2.0,
+   "plausibility": 4.0,
+   "completeness": 4.0,
+   "clarity": 4.0,
+   "reason": "答案覆盖多成分、多靶点、多疾病且结构清晰，但多条通路的药-成分或成分-靶点关系图谱核验失败（如1、2、8等），存在证据不实或推测过度。"
+  },
+  {
+   "drug_id": "H197",
+   "drug": "蒺藜",
+   "system": "kg",
+   "faithfulness": 1.0,
+   "plausibility": 1.0,
+   "completeness": 1.0,
+   "clarity": 1.0,
+   "reason": "回答未给出任何实质信息，无法满足问题要求。"
+  }
+ ]
+}

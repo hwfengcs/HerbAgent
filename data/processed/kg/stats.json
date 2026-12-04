@@ -1,0 +1,16 @@
+{
+  "herbs": 504,
+  "formulas": 2,
+  "ingredients": 14315,
+  "targets": 4968,
+  "diseases": 1416,
+  "efficacy": 181,
+  "herb_ingredient": 36705,
+  "ingredient_target": 55882,
+  "target_disease": 2364,
+  "formula_herb": 11,
+  "herb_efficacy": 940,
+  "target_target": 141,
+  "missing_ingredients_filled": 114,
+  "missing_ingredients_total": 140
+}

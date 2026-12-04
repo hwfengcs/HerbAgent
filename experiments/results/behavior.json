@@ -1,0 +1,83 @@
+{
+ "mas": {
+  "tool_calls_per_drug": 69.7,
+  "by_category_per_drug": {
+   "kg": 3.0,
+   "bio": 2.7,
+   "literature": 64.0
+  },
+  "top_tools_per_drug": {
+   "literature_cooccurrence": 63.96,
+   "search_entity": 1.18,
+   "find_mechanism_paths": 1.0,
+   "enrichment_analysis": 1.0,
+   "ppi_network": 1.0,
+   "get_herb_profile": 0.81,
+   "similar_ingredients": 0.74,
+   "get_formula_composition": 0.01
+  },
+  "n": 220,
+  "avg_review_rounds": 1.92,
+  "verdicts_per_drug": {
+   "keep": 3.3,
+   "revise": 9.84,
+   "reject": 4.28
+  },
+  "evolution_changes_per_drug": {
+   "mutate": 3.46,
+   "retain": 2.9,
+   "reject": 4.28,
+   "promote": 1.02
+  },
+  "final_path_origin": {
+   "kg_search": 1293,
+   "evolution": 465
+  },
+  "llm_calls": 6.6,
+  "reasoning_token_share": 0.678,
+  "confidence": {
+   "medium": 200,
+   "low": 19,
+   "high": 1
+  }
+ },
+ "react": {
+  "tool_calls_per_drug": 21.9,
+  "by_category_per_drug": {
+   "kg": 19.5,
+   "bio": 1.5,
+   "literature": 0.9
+  },
+  "top_tools_per_drug": {
+   "get_target_diseases": 6.14,
+   "get_ingredient_targets": 3.67,
+   "verify_path": 3.35,
+   "search_entity": 2.5,
+   "find_mechanism_paths": 1.8,
+   "get_herb_profile": 0.98,
+   "get_herb_ingredients": 0.95,
+   "enrichment_analysis": 0.87
+  },
+  "n": 220,
+  "avg_steps": 7.01,
+  "steps_hist": {
+   "2": 1,
+   "5": 15,
+   "6": 74,
+   "7": 61,
+   "8": 43,
+   "9": 14,
+   "10": 8,
+   "11": 4
+  },
+  "used_literature": 0.445,
+  "used_bio": 0.895,
+  "used_find_paths": 0.977,
+  "empty_answers": 7,
+  "llm_calls": 7.01
+ },
+ "llm_only": {
+  "n": 220,
+  "empty_answers": 0
+ }
+}

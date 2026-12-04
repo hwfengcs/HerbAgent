@@ -1,0 +1,5737 @@
+{
+ "1": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "腹主动脉瘤"
+ },
+ "2": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "自然流产"
+ },
+ "3": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "软骨发育不全"
+ },
+ "5": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "痤疮"
+ },
+ "6": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "肢端肥大症与垂体性巨人症"
+ },
+ "8": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "急性冠脉综合征"
+ },
+ "9": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "急性移植物抗宿主病"
+ },
+ "10": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性淋巴细胞白血病"
+ },
+ "11": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性淋巴细胞白血病"
+ },
+ "12": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性淋巴细胞白血病"
+ },
+ "13": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "急性偏头痛"
+ },
+ "14": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性髓系白血病"
+ },
+ "15": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性髓系白血病"
+ },
+ "16": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "急性鼻咽炎[普通感冒]"
+ },
+ "18": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "急性中耳炎"
+ },
+ "19": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性早幼粒细胞白血病"
+ },
+ "22": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "急性输尿管绞痛"
+ },
+ "24": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "腺瘤性息肉病"
+ },
+ "26": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "肾上腺皮质激素分泌型垂体瘤"
+ },
+ "28": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "成人呼吸窘迫综合征"
+ },
+ "31": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "晚期或转移性非小细胞肺癌"
+ },
+ "32": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "晚期实体瘤"
+ },
+ "34": {
+  "system": "感染性疾病",
+  "type": "rare",
+  "cn": "非洲锥虫病"
+ },
+ "35": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "年龄相关性黄斑变性"
+ },
+ "36": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "血小板聚集和活化"
+ },
+ "37": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "艾滋病相关痴呆"
+ },
+ "39": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "气道高反应性"
+ },
+ "40": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "酒精依赖"
+ },
+ "41": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "酗酒"
+ },
+ "43": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "过敏性气道炎症"
+ },
+ "44": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "过敏性疾病"
+ },
+ "45": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "变应性炎症"
+ },
+ "46": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "过敏反应"
+ },
+ "47": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "过敏性鼻炎，未明确"
+ },
+ "49": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "脱发，未明确"
+ },
+ "50": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "α1抗胰蛋白酶缺乏症"
+ },
+ "51": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "阿尔茨海默病"
+ },
+ "52": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "阿米巴病"
+ },
+ "53": {
+  "system": "其他",
+  "type": "rare",
+  "cn": "淀粉样变性"
+ },
+ "54": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "肌萎缩侧索硬化症"
+ },
+ "55": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "镇痛"
+ },
+ "56": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "间变性大细胞淋巴瘤"
+ },
+ "57": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "雄激素依赖性疾病"
+ },
+ "58": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "贫血"
+ },
+ "60": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "麻醉"
+ },
+ "62": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心绞痛"
+ },
+ "63": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心绞痛"
+ },
+ "64": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "血管性水肿"
+ },
+ "65": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "血管生成"
+ },
+ "66": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "转移和动脉粥样硬化过程中的血管生成"
+ },
+ "68": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "炭疽感染"
+ },
+ "70": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "抗原诱导的冠状动脉血流减少和心脏过敏反应"
+ },
+ "72": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "焦虑症"
+ },
+ "73": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "焦虑症"
+ },
+ "74": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "动脉栓塞和血栓形成"
+ },
+ "75": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "关节炎"
+ },
+ "76": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "类风湿关节炎"
+ },
+ "77": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "哮喘"
+ },
+ "78": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "哮喘性支气管黏膜炎"
+ },
+ "79": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "动脉粥样硬化"
+ },
+ "81": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "变应性哮喘"
+ },
+ "82": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "特应性皮炎"
+ },
+ "83": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心房颤动和扑动"
+ },
+ "84": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "注意缺陷多动障碍"
+ },
+ "86": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "自身免疫性和突发感音神经性听力损失"
+ },
+ "87": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "自身免疫性心肌病"
+ },
+ "88": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "自身免疫性疾病"
+ },
+ "89": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "B细胞急性淋巴细胞白血病"
+ },
+ "90": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "B细胞免疫缺陷"
+ },
+ "91": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素B12缺乏"
+ },
+ "92": {
+  "system": "感染性疾病",
+  "type": "rare",
+  "cn": "枯草芽孢杆菌感染"
+ },
+ "93": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "细菌感染"
+ },
+ "94": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "基底细胞癌"
+ },
+ "95": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "B细胞淋巴瘤"
+ },
+ "96": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "B细胞恶性肿瘤"
+ },
+ "97": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "白塞病"
+ },
+ "98": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "良性前列腺增生"
+ },
+ "99": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "良性前列腺增生"
+ },
+ "100": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "双相情感障碍"
+ },
+ "101": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "双相情感障碍"
+ },
+ "103": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "膀胱癌"
+ },
+ "107": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "代谢性骨病"
+ },
+ "108": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨骼疾病"
+ },
+ "110": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "骨转移"
+ },
+ "111": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "脑癌"
+ },
+ "113": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "脑损伤"
+ },
+ "114": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑缺血"
+ },
+ "116": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "脑肿瘤"
+ },
+ "117": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "乳腺癌"
+ },
+ "118": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "激素敏感性乳腺癌"
+ },
+ "121": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "乳腺肿瘤"
+ },
+ "122": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "支气管哮喘"
+ },
+ "123": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "细支气管癌"
+ },
+ "124": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "冷空气诱导的支气管收缩"
+ },
+ "125": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "组胺诱导的支气管痉挛"
+ },
+ "127": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "恶病质"
+ },
+ "128": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "癌症"
+ },
+ "129": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "多药耐药癌症"
+ },
+ "130": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "癌症"
+ },
+ "133": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "癌症"
+ },
+ "134": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "原位癌，未特指"
+ },
+ "135": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非小细胞肺癌"
+ },
+ "137": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心律失常"
+ },
+ "139": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心脏节律障碍"
+ },
+ "142": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心肌病"
+ },
+ "143": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心血管疾病"
+ },
+ "144": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心血管疾病，未特指"
+ },
+ "145": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心血管疾病"
+ },
+ "146": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心血管疾病（CVD）"
+ },
+ "147": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "腕管综合征"
+ },
+ "148": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "细胞癌"
+ },
+ "150": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "中枢神经系统疾病"
+ },
+ "152": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑循环障碍"
+ },
+ "154": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑梗死"
+ },
+ "155": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑缺血"
+ },
+ "157": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑血管痉挛"
+ },
+ "158": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "宫颈癌"
+ },
+ "159": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "恰加斯病"
+ },
+ "160": {
+  "system": "消化系统疾病",
+  "type": "non_disease",
+  "cn": "化疗引起的恶心与呕吐"
+ },
+ "162": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "儿童癫痫发作性疾病"
+ },
+ "163": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胆汁淤积"
+ },
+ "164": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "软骨肉瘤"
+ },
+ "166": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "慢性心绞痛"
+ },
+ "170": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "慢性移植物抗宿主病"
+ },
+ "172": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "慢性丙型肝炎"
+ },
+ "173": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "慢性回肠炎"
+ },
+ "174": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "慢性炎症性疾病"
+ },
+ "176": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "慢性淋巴细胞白血病"
+ },
+ "177": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "慢性淋巴细胞白血病"
+ },
+ "178": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "慢性粒细胞白血病"
+ },
+ "179": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "慢性髓性白血病"
+ },
+ "182": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "慢性阻塞性肺疾病"
+ },
+ "183": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "慢性阻塞性肺疾病，未特指"
+ },
+ "184": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "慢性疼痛"
+ },
+ "185": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "慢性病理性疼痛"
+ },
+ "187": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "慢性肾功能衰竭"
+ },
+ "188": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "慢性鼻炎"
+ },
+ "189": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "慢性稳定性心绞痛"
+ },
+ "190": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "慢性荨麻疹"
+ },
+ "192": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "凝血障碍"
+ },
+ "193": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "可卡因依赖"
+ },
+ "196": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "认知缺陷"
+ },
+ "198": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "结肠炎"
+ },
+ "199": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "结肠癌"
+ },
+ "200": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "结直肠癌"
+ },
+ "201": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "结直肠肿瘤"
+ },
+ "202": {
+  "system": "其他",
+  "type": "rare",
+  "cn": "构象性疾病（聚合物形成相关肝病）"
+ },
+ "203": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "充血性心力衰竭"
+ },
+ "204": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "惊厥"
+ },
+ "205": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "冠状动脉疾病"
+ },
+ "206": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "冠状动脉粥样硬化"
+ },
+ "207": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "冠状动脉心脏病"
+ },
+ "208": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "冠状动脉综合征"
+ },
+ "210": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "咳嗽"
+ },
+ "211": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "新月体肾炎"
+ },
+ "212": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "克罗恩病"
+ },
+ "213": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "克罗恩病，未指明"
+ },
+ "218": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "皮肤T细胞淋巴瘤"
+ },
+ "219": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "囊性纤维化"
+ },
+ "220": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "膀胱炎"
+ },
+ "221": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "细胞因子介导的疾病"
+ },
+ "222": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "巨细胞病毒视网膜炎"
+ },
+ "224": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "谵妄"
+ },
+ "225": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "妄想性障碍"
+ },
+ "226": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "痴呆"
+ },
+ "228": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "抑郁症"
+ },
+ "230": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "重度抑郁症"
+ },
+ "231": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "皮肤病"
+ },
+ "232": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "逼尿肌反射亢进"
+ },
+ "234": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "糖尿病"
+ },
+ "236": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "2型糖尿病"
+ },
+ "239": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "糖尿病并发症"
+ },
+ "242": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "糖尿病肾病"
+ },
+ "243": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "糖尿病神经病变"
+ },
+ "244": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "糖尿病视网膜病变"
+ },
+ "246": {
+  "system": "消化系统疾病",
+  "type": "non_disease",
+  "cn": "腹泻"
+ },
+ "250": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "扩张型心肌病"
+ },
+ "251": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "致残性峰值剂量运动障碍"
+ },
+ "252": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "与NMDAR功能减退相关的疾病"
+ },
+ "254": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "胱氨酸排泄障碍"
+ },
+ "255": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "睡眠启动和维持障碍[失眠症]"
+ },
+ "256": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "弥散性血管内凝血"
+ },
+ "258": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "药物依赖性"
+ },
+ "259": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "药物毒性"
+ },
+ "260": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "药物引起的运动障碍"
+ },
+ "262": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "运动障碍"
+ },
+ "263": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "血脂异常"
+ },
+ "264": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "痛经，未指明"
+ },
+ "265": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "呼吸困难"
+ },
+ "267": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "类花生酸介导的疾病"
+ },
+ "269": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "肺气肿"
+ },
+ "270": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "内分泌非依赖性癌症"
+ },
+ "271": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "子宫内膜癌"
+ },
+ "272": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "子宫内膜肿瘤"
+ },
+ "273": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "子宫内膜异位症"
+ },
+ "274": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "内毒素血症"
+ },
+ "275": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "内毒素诱导心肌中性粒细胞积聚和收缩功能障碍"
+ },
+ "278": {
+  "system": "皮肤疾病",
+  "type": "non_disease",
+  "cn": "表皮增生"
+ },
+ "279": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "癫痫"
+ },
+ "280": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "癫痫发作"
+ },
+ "282": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "ERβ阳性前列腺肿瘤"
+ },
+ "283": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "勃起功能障碍"
+ },
+ "286": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "原发性高血压"
+ },
+ "287": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "原发性高血压"
+ },
+ "291": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "胶原蛋白沉积过多"
+ },
+ "292": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "术后出血过多"
+ },
+ "293": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "眼炎"
+ },
+ "294": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "法布里病"
+ },
+ "295": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "乏力"
+ },
+ "297": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "发热"
+ },
+ "298": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "纤维性肺泡炎"
+ },
+ "299": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "纤维化"
+ },
+ "300": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "局灶性缺血"
+ },
+ "302": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨折"
+ },
+ "303": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "额叶癫痫"
+ },
+ "304": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "真菌性疾病"
+ },
+ "306": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "病态肥胖患者的体重增加"
+ },
+ "308": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胃癌"
+ },
+ "310": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胃排空障碍"
+ },
+ "313": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胃食管反流病"
+ },
+ "314": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胃食管反流病"
+ },
+ "316": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "消化道癌"
+ },
+ "319": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胃肠道肿瘤"
+ },
+ "321": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胃肠道间质瘤"
+ },
+ "322": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胃肠道溃疡"
+ },
+ "323": {
+  "system": "感染性疾病",
+  "type": "rare",
+  "cn": "GCV抗性HCMV"
+ },
+ "325": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "泌尿生殖系统肿瘤"
+ },
+ "327": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "妊娠期高血压"
+ },
+ "328": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "贾第鞭毛虫感染"
+ },
+ "329": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "图雷特综合征"
+ },
+ "330": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "青光眼"
+ },
+ "332": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "多形性胶质母细胞瘤"
+ },
+ "334": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胶质瘤"
+ },
+ "335": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾小球肾炎"
+ },
+ "336": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "痛风"
+ },
+ "344": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "毛细胞白血病"
+ },
+ "345": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "HCV感染"
+ },
+ "346": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "头颈部肿瘤"
+ },
+ "347": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "头颈部肿瘤"
+ },
+ "349": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "头颈部肿瘤"
+ },
+ "350": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "听力损失"
+ },
+ "352": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心脏病，未明确"
+ },
+ "353": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心力衰竭"
+ },
+ "354": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "心脏移植"
+ },
+ "356": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "蠕虫感染"
+ },
+ "357": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "血液系统恶性肿瘤"
+ },
+ "358": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "出血"
+ },
+ "359": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "肝素诱导的II型血小板减少症"
+ },
+ "360": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "肝纤维化"
+ },
+ "362": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "丙型病毒性肝炎"
+ },
+ "364": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肝细胞癌"
+ },
+ "365": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肝细胞癌"
+ },
+ "367": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "HER2阳性转移性乳腺癌"
+ },
+ "370": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "遗传性息肉综合征"
+ },
+ "372": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "疱疹病毒感染"
+ },
+ "375": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "HIV感染"
+ },
+ "376": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "霍奇金病，未特指"
+ },
+ "377": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "同型半胱氨酸相关血管疾病"
+ },
+ "378": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "同型胱氨酸尿症"
+ },
+ "380": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "激素难治性前列腺癌"
+ },
+ "382": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "人巨细胞病毒感染"
+ },
+ "383": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "人类免疫缺陷病毒病"
+ },
+ "384": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "亨廷顿病"
+ },
+ "386": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "高氨血症"
+ },
+ "388": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "高胆固醇血症"
+ },
+ "389": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "高胆固醇血症"
+ },
+ "392": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "高免疫球蛋白血症D"
+ },
+ "393": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "高炎症性诱发器官损伤"
+ },
+ "395": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "高脂血症"
+ },
+ "397": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "高血压"
+ },
+ "398": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "高血压、心绞痛"
+ },
+ "402": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "肥厚性血管疾病"
+ },
+ "403": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "低血糖"
+ },
+ "404": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "低促性腺激素性性腺功能减退症"
+ },
+ "407": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "低血压"
+ },
+ "408": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "下丘脑-垂体促肾上腺皮质激素功能"
+ },
+ "409": {
+  "system": "疼痛与症状",
+  "type": "common",
+  "cn": "低体温症"
+ },
+ "410": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "缺氧缺血性脑病"
+ },
+ "412": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "免疫疾病"
+ },
+ "413": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "免疫缺陷"
+ },
+ "414": {
+  "system": "免疫与炎症性疾病",
+  "type": "non_disease",
+  "cn": "免疫抑制"
+ },
+ "415": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "感染"
+ },
+ "416": {
+  "system": "免疫与炎症性疾病",
+  "type": "non_disease",
+  "cn": "炎症"
+ },
+ "417": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "炎症性肠病"
+ },
+ "418": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "炎症性疾病"
+ },
+ "419": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "与缺氧相关的炎症性疾病"
+ },
+ "420": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "炎症性疾病，未特指"
+ },
+ "421": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "炎性肺病"
+ },
+ "423": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "炎性痛"
+ },
+ "425": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "炎症性皮肤病"
+ },
+ "426": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "甲型流感病毒感染"
+ },
+ "428": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "脊柱和脊髓损伤"
+ },
+ "429": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "失眠"
+ },
+ "430": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "胰岛素抵抗"
+ },
+ "431": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "胰岛素抵抗（肥胖相关）"
+ },
+ "432": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "胰岛素依赖型糖尿病"
+ },
+ "434": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "内膜增生"
+ },
+ "435": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "肝内胆汁淤积"
+ },
+ "438": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "肠易激综合征"
+ },
+ "440": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "刺激"
+ },
+ "441": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "缺血"
+ },
+ "442": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "缺血再灌注损伤"
+ },
+ "443": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "缺血性心脏病"
+ },
+ "444": {
+  "system": "消化系统疾病",
+  "type": "non_disease",
+  "cn": "肝脏缺血性损伤"
+ },
+ "445": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "缺血性卒中"
+ },
+ "446": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "卡波西肉瘤"
+ },
+ "447": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肾癌"
+ },
+ "448": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾脏疾病"
+ },
+ "449": {
+  "system": "泌尿生殖系统疾病",
+  "type": "non_disease",
+  "cn": "肾移植"
+ },
+ "451": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "科萨科夫酒精中毒性精神病"
+ },
+ "452": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "持续性心动过速"
+ },
+ "453": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "晚期实体瘤"
+ },
+ "454": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "利什曼原虫感染"
+ },
+ "455": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "麻风病，未指明"
+ },
+ "456": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Lesch-Nyhan综合征"
+ },
+ "458": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "髓系白血病"
+ },
+ "459": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "急性髓系白血病"
+ },
+ "460": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "白血病，未明确"
+ },
+ "461": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "脂质代谢紊乱"
+ },
+ "462": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "脂肪营养不良"
+ },
+ "464": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "肝硬化"
+ },
+ "469": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "LPS诱导的左心室功能障碍"
+ },
+ "470": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肺腺癌"
+ },
+ "471": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肺癌"
+ },
+ "472": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "肺损伤"
+ },
+ "474": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "淋巴管瘤病"
+ },
+ "476": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "淋巴瘤"
+ },
+ "482": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非霍奇金淋巴瘤"
+ },
+ "485": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "黄斑变性"
+ },
+ "486": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "黄斑水肿"
+ },
+ "487": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "镁缺乏性皮炎"
+ },
+ "488": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "重度抑郁症"
+ },
+ "489": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "疟疾"
+ },
+ "491": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "恶性肿瘤"
+ },
+ "493": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "恶性胶质瘤"
+ },
+ "495": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "恶性黑色素瘤"
+ },
+ "496": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "恶性间皮瘤"
+ },
+ "499": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "躁狂症"
+ },
+ "504": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "髓母细胞瘤"
+ },
+ "505": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "黑色素瘤"
+ },
+ "508": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "脑膜瘤"
+ },
+ "509": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "间皮瘤"
+ },
+ "510": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "代谢性疾病"
+ },
+ "511": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "代谢紊乱，未明确"
+ },
+ "512": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "代谢综合征"
+ },
+ "513": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "转移性激素难治性前列腺癌"
+ },
+ "514": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "肺转移性骨肉瘤"
+ },
+ "516": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "微生物感染"
+ },
+ "517": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "偏头痛"
+ },
+ "518": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "偏头痛和丛集性头痛"
+ },
+ "519": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "线粒体病"
+ },
+ "521": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "中度至重度斑块状银屑病"
+ },
+ "522": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "情绪[情感]障碍"
+ },
+ "523": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "晕动症"
+ },
+ "524": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "运动障碍"
+ },
+ "525": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "运动神经元病"
+ },
+ "527": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "多发性骨髓瘤"
+ },
+ "528": {
+  "system": "其他",
+  "type": "common",
+  "cn": "多器官功能衰竭"
+ },
+ "529": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "多发性硬化症"
+ },
+ "530": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "骨髓增生异常综合征"
+ },
+ "531": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "骨髓瘤病"
+ },
+ "532": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓神经病"
+ },
+ "533": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心肌梗死"
+ },
+ "534": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心肌梗死"
+ },
+ "537": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "鼻咽癌"
+ },
+ "538": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "恶心和呕吐"
+ },
+ "542": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肿瘤"
+ },
+ "546": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾病"
+ },
+ "547": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "网斑病"
+ },
+ "548": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "神经管缺陷"
+ },
+ "550": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "神经退行性疾病"
+ },
+ "552": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "神经源性膀胱"
+ },
+ "555": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "抗精神病药恶性综合征"
+ },
+ "556": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "神经和精神疾病"
+ },
+ "558": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "神经系统疾病"
+ },
+ "560": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "神经元损伤"
+ },
+ "561": {
+  "system": "疼痛与症状",
+  "type": "common",
+  "cn": "神经病理性疼痛"
+ },
+ "562": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "神经精神障碍"
+ },
+ "563": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "神经中毒综合征"
+ },
+ "564": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "中性粒细胞减少症"
+ },
+ "565": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非霍奇金淋巴瘤"
+ },
+ "566": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非霍奇金淋巴瘤，类型不详"
+ },
+ "567": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "非胰岛素依赖型糖尿病"
+ },
+ "569": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非小细胞肺癌"
+ },
+ "570": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非小细胞肺癌"
+ },
+ "571": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "不可用"
+ },
+ "572": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "肥胖症"
+ },
+ "573": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "强迫症"
+ },
+ "574": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "阻塞性气道疾病"
+ },
+ "575": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "闭塞性周围血管疾病"
+ },
+ "576": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "高眼压症"
+ },
+ "577": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "食管癌"
+ },
+ "578": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "阿片类药物依赖"
+ },
+ "579": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "阿片类药物引起的肠功能障碍"
+ },
+ "580": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "阿片类药物相关疾病"
+ },
+ "585": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "口咽鳞状细胞癌"
+ },
+ "586": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨关节炎"
+ },
+ "587": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "骨关节炎疼痛"
+ },
+ "590": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨坏死"
+ },
+ "591": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨质减少症"
+ },
+ "592": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨质疏松症"
+ },
+ "593": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨质疏松症和其他骨相关疾病"
+ },
+ "594": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "绝经后骨质疏松症"
+ },
+ "595": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨质疏松症，未明确"
+ },
+ "596": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "骨肉瘤"
+ },
+ "597": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "卵巢癌"
+ },
+ "598": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "卵巢肿瘤"
+ },
+ "600": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "TF过表达"
+ },
+ "601": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "氧化和自由基损伤"
+ },
+ "603": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "氧诱导视网膜病变"
+ },
+ "604": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "铜绿假单胞菌感染"
+ },
+ "605": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "卡氏肺孢子虫肺炎"
+ },
+ "607": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "疼痛"
+ },
+ "608": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "疼痛（麻醉、神经性）"
+ },
+ "609": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "急性或慢性疼痛"
+ },
+ "610": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "疼痛，不具体"
+ },
+ "611": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "疼痛，未明确"
+ },
+ "612": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胰腺癌"
+ },
+ "614": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胰腺疾病"
+ },
+ "615": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胰腺肿瘤"
+ },
+ "616": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胰腺癌、前列腺癌和许多其他癌症"
+ },
+ "617": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胰腺炎"
+ },
+ "618": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "寄生虫疾病"
+ },
+ "619": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "帕金森病"
+ },
+ "620": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "帕金森病症状"
+ },
+ "621": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "帕金森病"
+ },
+ "622": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "病理性血管生成"
+ },
+ "623": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "对氯苯丙胺诱导的高血糖"
+ },
+ "624": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "儿科"
+ },
+ "625": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "消化性溃疡"
+ },
+ "626": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "周期性发热综合征"
+ },
+ "628": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "外周和皮肤T细胞淋巴瘤"
+ },
+ "629": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "周围神经系统疾病"
+ },
+ "632": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "外周血管疾病"
+ },
+ "633": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "黑斑息肉综合征"
+ },
+ "634": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "佩罗尼氏病"
+ },
+ "635": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "嗜铬细胞瘤"
+ },
+ "641": {
+  "system": "血液疾病",
+  "type": "non_disease",
+  "cn": "血小板粘附"
+ },
+ "642": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "肺孢子虫感染"
+ },
+ "643": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "多发性关节炎，未明确"
+ },
+ "646": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "绝经后骨质疏松症"
+ },
+ "647": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "绝经后症状"
+ },
+ "648": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "绝经后骨质疏松症妇女"
+ },
+ "649": {
+  "system": "消化系统疾病",
+  "type": "non_disease",
+  "cn": "术后恶心呕吐"
+ },
+ "650": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "术后残余固化"
+ },
+ "651": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "前体细胞淋巴细胞白血病淋巴瘤"
+ },
+ "655": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "朊病毒疾病"
+ },
+ "657": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "增殖性疾病"
+ },
+ "658": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "增殖性玻璃体视网膜病变"
+ },
+ "659": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "前列腺癌"
+ },
+ "661": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "激素难治性前列腺癌"
+ },
+ "662": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "转移性前列腺癌"
+ },
+ "663": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "前列腺癌"
+ },
+ "667": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "慢性肝病瘙痒"
+ },
+ "668": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "银屑病"
+ },
+ "669": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "银屑病及银屑病性疾患"
+ },
+ "670": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "精神疾病"
+ },
+ "671": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "精神病"
+ },
+ "672": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "慢性阻塞性肺疾病"
+ },
+ "674": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "肺纤维化"
+ },
+ "675": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "肺动脉高压"
+ },
+ "676": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "发热"
+ },
+ "677": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "放射性肠病"
+ },
+ "679": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "雷诺综合征"
+ },
+ "680": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "直肠肿瘤"
+ },
+ "682": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "难治性皮肤T细胞淋巴瘤"
+ },
+ "683": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "难治性血液系统恶性肿瘤"
+ },
+ "684": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "难治性部分性癫痫"
+ },
+ "687": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "复发缓解型多发性硬化"
+ },
+ "689": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肾细胞癌"
+ },
+ "691": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾脏疾病"
+ },
+ "692": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾衰竭"
+ },
+ "693": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾纤维化"
+ },
+ "694": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "肾缺血-再灌注损伤"
+ },
+ "695": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "肾移植排斥反应"
+ },
+ "697": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "生殖障碍"
+ },
+ "698": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "呼吸系统疾病"
+ },
+ "699": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "呼吸窘迫综合征"
+ },
+ "701": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "风湿性疾病"
+ },
+ "702": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "类风湿关节炎"
+ },
+ "703": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "类风湿关节炎"
+ },
+ "704": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "类风湿关节炎"
+ },
+ "705": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "核黄素缺乏"
+ },
+ "707": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "唾液腺癌"
+ },
+ "708": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肉瘤"
+ },
+ "710": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "血吸虫病"
+ },
+ "711": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "精神分裂症"
+ },
+ "713": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "季节性过敏性鼻炎"
+ },
+ "715": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "癫痫发作"
+ },
+ "720": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "脓毒症"
+ },
+ "722": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "严重急性呼吸综合征"
+ },
+ "724": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "严重冠心病"
+ },
+ "725": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "性唤起障碍"
+ },
+ "726": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "Shy-Drager综合征"
+ },
+ "730": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Sjögren-Larsson综合征"
+ },
+ "731": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "干燥综合征"
+ },
+ "732": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨骼疾病"
+ },
+ "733": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨骼肌相关痉挛"
+ },
+ "734": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨骼肌萎缩"
+ },
+ "735": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "骨骼肌无力"
+ },
+ "736": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "皮肤癌"
+ },
+ "737": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "皮肤病"
+ },
+ "738": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "皮肤感染/疾病"
+ },
+ "739": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "睡眠病"
+ },
+ "740": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "小细胞肺癌"
+ },
+ "741": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "平滑肌增生"
+ },
+ "742": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "社交恐惧症"
+ },
+ "743": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "实体瘤"
+ },
+ "744": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "实体瘤"
+ },
+ "747": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓延髓肌肉萎缩症"
+ },
+ "748": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓性肌萎缩"
+ },
+ "749": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "鳞状细胞癌"
+ },
+ "752": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "肺炎链球菌感染"
+ },
+ "754": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "脑卒中"
+ },
+ "757": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "持续性室性心动过速"
+ },
+ "759": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "全身动脉血管舒张"
+ },
+ "760": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "系统性红斑狼疮"
+ },
+ "762": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "系统性青少年特发性关节炎"
+ },
+ "763": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "T细胞白血病"
+ },
+ "764": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "T（4；14）骨髓瘤"
+ },
+ "765": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "迟发性运动障碍"
+ },
+ "766": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "T细胞增殖"
+ },
+ "767": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "睾丸癌"
+ },
+ "768": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "血小板减少症"
+ },
+ "770": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血栓栓塞性疾病"
+ },
+ "771": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血栓栓塞"
+ },
+ "772": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血栓形成"
+ },
+ "773": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血栓性疾病"
+ },
+ "774": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "甲状腺滤泡性癌"
+ },
+ "776": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "甲状腺功能亢进症"
+ },
+ "779": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "烟草使用障碍"
+ },
+ "784": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "移植失败或排斥反应"
+ },
+ "786": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "创伤性脑损伤"
+ },
+ "787": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "头部外伤"
+ },
+ "789": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "震颤，未指明"
+ },
+ "790": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "滴虫病"
+ },
+ "791": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "胰蛋白酶溶解性感染"
+ },
+ "792": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "锥虫感染"
+ },
+ "793": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "锥虫病"
+ },
+ "795": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "肿瘤血管生成"
+ },
+ "797": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肿瘤"
+ },
+ "800": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "溃疡性结肠炎"
+ },
+ "801": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "溃疡"
+ },
+ "802": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "急迫性尿失禁"
+ },
+ "803": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "膀胱肿瘤"
+ },
+ "804": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "尿失禁"
+ },
+ "806": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "尿路感染"
+ },
+ "808": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "泌尿系统癌症"
+ },
+ "809": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "腿部静脉曲张和蜘蛛状静脉"
+ },
+ "810": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血管疾病"
+ },
+ "812": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "血管性头痛"
+ },
+ "813": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "血管损伤反应"
+ },
+ "814": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "血管病变消退"
+ },
+ "816": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血管痉挛"
+ },
+ "817": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "血管痉挛性心绞痛"
+ },
+ "821": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "中枢性和周围性眩晕"
+ },
+ "822": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "病毒感染"
+ },
+ "823": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "病毒感染，未特指"
+ },
+ "824": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "病毒感染"
+ },
+ "826": {
+  "system": "疼痛与症状",
+  "type": "non_disease",
+  "cn": "内脏痛"
+ },
+ "827": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素A缺乏"
+ },
+ "828": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素B12缺乏"
+ },
+ "829": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素B6缺乏"
+ },
+ "830": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素D缺乏"
+ },
+ "831": {
+  "system": "消化系统疾病",
+  "type": "non_disease",
+  "cn": "呕吐"
+ },
+ "833": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "华氏巨球蛋白血症"
+ },
+ "835": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "韦斯特综合征"
+ },
+ "837": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "佐林格-埃利森综合征"
+ },
+ "1001": {
+  "system": "血液疾病",
+  "type": "non_disease",
+  "cn": "血型，Yt系统"
+ },
+ "1002": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "雄激素不敏感综合征"
+ },
+ "1003": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "尿道下裂1型，X连锁"
+ },
+ "1004": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "肯尼迪脊髓延髓肌萎缩症"
+ },
+ "1005": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "XY性发育障碍（雄激素合成或作用障碍）"
+ },
+ "1006": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "XY性发育障碍（其他）"
+ },
+ "1007": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "莱姆病"
+ },
+ "1008": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "热带钙化性胰腺炎"
+ },
+ "1009": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "遗传性胰腺炎"
+ },
+ "1010": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "口咽念珠菌病"
+ },
+ "1011": {
+  "system": "其他",
+  "type": "rare",
+  "cn": "5A综合征"
+ },
+ "1012": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "XX性发育障碍（雄激素过多相关）"
+ },
+ "1013": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "其他吞噬细胞缺陷"
+ },
+ "1014": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "谷胱甘肽代谢紊乱所致贫血"
+ },
+ "1015": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "早发性常染色体显性高血压伴妊娠期加重"
+ },
+ "1016": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "假性低醛固酮增多症I型，常染色体显性"
+ },
+ "1017": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "高钾性远端肾小管酸中毒（RTA 4型）"
+ },
+ "1018": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "神经组织或神经元损伤"
+ },
+ "1019": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "凝血酶原血症"
+ },
+ "1020": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "低凝血酶原血症"
+ },
+ "1021": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "特应性易感性"
+ },
+ "1022": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "双基因白化病"
+ },
+ "1023": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "IA型眼皮肤白化病"
+ },
+ "1024": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "IB型眼皮肤白化病"
+ },
+ "1025": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "皮肤恶性黑色素瘤"
+ },
+ "1026": {
+  "system": "遗传与先天性疾病",
+  "type": "non_disease",
+  "cn": "皮肤/毛发/眼睛色素沉着3，蓝/绿色眼睛"
+ },
+ "1027": {
+  "system": "遗传与先天性疾病",
+  "type": "non_disease",
+  "cn": "皮肤/毛发/眼睛色素沉着3，浅色/深色/雀斑皮肤"
+ },
+ "1028": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "瓦登伯格综合征"
+ },
+ "1029": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "眼皮肤白化病"
+ },
+ "1030": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "糖尿病微血管并发症1"
+ },
+ "1031": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "2-3趾并趾"
+ },
+ "1032": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "3-酮硫解酶缺乏症"
+ },
+ "1033": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "46，XY部分性腺发育不全"
+ },
+ "1034": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "46，XY性反转6型"
+ },
+ "1035": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "AMME综合征"
+ },
+ "1036": {
+  "system": "血液疾病",
+  "type": "non_disease",
+  "cn": "血液和造血组织异常"
+ },
+ "1037": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "心血管系统异常"
+ },
+ "1038": {
+  "system": "骨骼肌肉疾病",
+  "type": "non_disease",
+  "cn": "骨骼系统异常"
+ },
+ "1039": {
+  "system": "皮肤疾病",
+  "type": "non_disease",
+  "cn": "皮肤异常"
+ },
+ "1040": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "软骨发育不全2型"
+ },
+ "1041": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "肢端发育不良"
+ },
+ "1042": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "急性间歇性卟啉病"
+ },
+ "1043": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "腺嘌呤磷酸核糖转移酶缺乏症"
+ },
+ "1044": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "亚历山大病"
+ },
+ "1045": {
+  "system": "呼吸系统疾病",
+  "type": "rare",
+  "cn": "α1-抗胰蛋白酶缺乏症"
+ },
+ "1046": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "α地中海贫血"
+ },
+ "1047": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "阿尔茨海默病"
+ },
+ "1048": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "氨基酰化酶-1缺乏症"
+ },
+ "1049": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "精氨酸琥珀酸尿症"
+ },
+ "1050": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "芳香化酶缺乏症"
+ },
+ "1051": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "芳香化酶过量综合征"
+ },
+ "1052": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "家族性致心律失常性右心室发育不良1型"
+ },
+ "1053": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "家族性心房颤动6型"
+ },
+ "1054": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "心房静止2型"
+ },
+ "1055": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "听神经病和视神经萎缩"
+ },
+ "1056": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "常染色体显性腓骨肌萎缩症2C型"
+ },
+ "1057": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "常染色体显性腓骨肌萎缩症2F型"
+ },
+ "1058": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "常染色体显性高铁血红蛋白血症"
+ },
+ "1059": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "常染色体隐性遗传痉挛性截瘫46型"
+ },
+ "1060": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "B细胞急性淋巴细胞白血病"
+ },
+ "1061": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Baraitser-Winter综合征1型"
+ },
+ "1062": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Bartsocas-Papas综合征1型"
+ },
+ "1063": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "基底节钙化"
+ },
+ "1064": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "特发性基底节钙化10型，常染色体隐性遗传"
+ },
+ "1065": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "特发性基底节钙化4型"
+ },
+ "1066": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "贝克尔痣综合征"
+ },
+ "1067": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Beckwith-Wiedemann综合征"
+ },
+ "1068": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "白塞病"
+ },
+ "1069": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "β地中海贫血"
+ },
+ "1070": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "原发性胆汁酸吸收不良1型"
+ },
+ "1071": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "血小板型出血性疾病16型"
+ },
+ "1072": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "丁酰胆碱酯酶缺乏症"
+ },
+ "1073": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "2019冠状病毒病"
+ },
+ "1074": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "卡穆拉蒂-恩格尔曼病1型"
+ },
+ "1075": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "扩张型心肌病1GG型"
+ },
+ "1076": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "扩张型心肌病1HH型"
+ },
+ "1077": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "婴儿型肉碱棕榈酰基转移酶2缺乏症"
+ },
+ "1078": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "致死性新生儿型肉碱棕榈酰基转移酶2缺乏症"
+ },
+ "1079": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "应激诱导性肌病型肉碱棕榈酰基转移酶2缺乏症"
+ },
+ "1080": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "白内障36型"
+ },
+ "1081": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "脑肌酸缺乏综合征3型"
+ },
+ "1082": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "腓骨肌萎缩症"
+ },
+ "1083": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2C"
+ },
+ "1084": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2F"
+ },
+ "1085": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2D"
+ },
+ "1086": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2JJ"
+ },
+ "1087": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2W"
+ },
+ "1088": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症脱髓鞘型1C"
+ },
+ "1089": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "腓骨肌萎缩症轴突型2DD"
+ },
+ "1090": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "点状软骨发育不良1型，X连锁隐性遗传"
+ },
+ "1091": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "慢性复发性多灶性骨髓炎2型，伴骨膜炎和脓疱病"
+ },
+ "1092": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "Citrin缺乏症，青少年或成人发病型"
+ },
+ "1093": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "Citrin缺乏症，新生儿或婴儿发病型"
+ },
+ "1094": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "瓜氨酸血症1型"
+ },
+ "1095": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Cole-Carpenter综合征"
+ },
+ "1096": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "联合氧化磷酸化缺陷25型"
+ },
+ "1097": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "联合氧化磷酸化缺陷52型"
+ },
+ "1098": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "先天性无转铁蛋白血症"
+ },
+ "1099": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "先天性糖基化障碍1B型"
+ },
+ "1100": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "先天性糖基化障碍1J型"
+ },
+ "1101": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "先天性肌无力综合征"
+ },
+ "1102": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "先天性肌病28型伴脊柱僵硬"
+ },
+ "1103": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "先天性平滑肌错构瘤，伴或不伴偏侧肥大"
+ },
+ "1104": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "先天性蔗糖酶-异麦芽糖酶缺乏症"
+ },
+ "1105": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "Schnyder型角膜营养不良"
+ },
+ "1106": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Cornelia de Lange综合征"
+ },
+ "1107": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "可的松还原酶缺乏症1型"
+ },
+ "1108": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "可的松还原酶缺乏症2型"
+ },
+ "1109": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "考登综合征6型"
+ },
+ "1110": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "Crigler-Najjar综合征1型"
+ },
+ "1111": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "Crigler-Najjar综合征2型"
+ },
+ "1112": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "Crisponi/冷诱导出汗综合征1型"
+ },
+ "1113": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "克罗恩病"
+ },
+ "1114": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "皮肤松弛症，常染色体显性1型"
+ },
+ "1115": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "皮肤松弛症，常染色体隐性2B型"
+ },
+ "1116": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "皮肤松弛症，常染色体隐性3B型"
+ },
+ "1117": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "胱硫醚尿症"
+ },
+ "1118": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "高密度脂蛋白胆固醇浓度降低"
+ },
+ "1119": {
+  "system": "血液疾病",
+  "type": "non_disease",
+  "cn": "中性粒细胞总数减少"
+ },
+ "1120": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Delpire-McNeill综合征"
+ },
+ "1121": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病102型"
+ },
+ "1122": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病43型"
+ },
+ "1123": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病45型"
+ },
+ "1124": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病46型"
+ },
+ "1125": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病51型"
+ },
+ "1126": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "间脑-中脑连接处发育不良综合征1型"
+ },
+ "1127": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "二氢硫辛酰胺脱氢酶缺乏症"
+ },
+ "1128": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "脂质代谢紊乱"
+ },
+ "1129": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "Dubin-Johnson综合征"
+ },
+ "1130": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "杜氏肌营养不良症"
+ },
+ "1131": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "掌腱膜挛缩症"
+ },
+ "1132": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "墨蝶呤还原酶缺乏所致多巴反应性肌张力障碍"
+ },
+ "1133": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "多巴反应性肌张力障碍"
+ },
+ "1134": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "肌张力障碍-耳聋综合征1型"
+ },
+ "1135": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "强直性肌营养不良1型"
+ },
+ "1136": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "早发性进行性神经变性-失明-共济失调-痉挛"
+ },
+ "1137": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "外胚层发育不良，玛格丽塔岛型"
+ },
+ "1138": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "晶状体异位1型，孤立性，常染色体显性遗传"
+ },
+ "1139": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "湿疹样皮炎"
+ },
+ "1140": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "埃勒斯-当洛斯综合征"
+ },
+ "1141": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "埃勒斯-当洛斯综合征，关节松弛型"
+ },
+ "1142": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "埃勒斯-当洛斯综合征，心脏瓣膜型"
+ },
+ "1143": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "埃勒斯-当洛斯综合征，牙周型，1型"
+ },
+ "1144": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "埃勒斯-当洛斯综合征，血管型"
+ },
+ "1145": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "循环7-脱氢胆固醇浓度升高"
+ },
+ "1146": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "急性感染性脑病4型"
+ },
+ "1147": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "卟啉症相关性脑病"
+ },
+ "1148": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "交界型大疱性表皮松解症6型，伴幽门闭锁"
+ },
+ "1149": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "癫痫性脑病"
+ },
+ "1150": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "红细胞生成性原卟啉症，X连锁显性"
+ },
+ "1151": {
+  "system": "眼耳鼻喉疾病",
+  "type": "non_disease",
+  "cn": "眼外肌麻痹"
+ },
+ "1152": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "面肩肱型肌营养不良4型，双基因型"
+ },
+ "1153": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "凝血因子XIII A亚基缺乏症"
+ },
+ "1154": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "家族性渗出性玻璃体视网膜病变"
+ },
+ "1155": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "家族性噬血细胞性淋巴组织细胞增生症"
+ },
+ "1156": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "家族性眼前节间充质发育不全"
+ },
+ "1157": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "家族性迟发性皮肤卟啉症"
+ },
+ "1158": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "家族性脊髓神经纤维瘤病"
+ },
+ "1159": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "范可尼肾小管综合征1型"
+ },
+ "1160": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "鱼眼病"
+ },
+ "1161": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "弗里德赖希共济失调"
+ },
+ "1162": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "眼底白点症"
+ },
+ "1163": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "GATA1相关X连锁血细胞减少症"
+ },
+ "1164": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "GM1神经节苷脂沉积症"
+ },
+ "1165": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "GM1神经节苷脂沉积症1型"
+ },
+ "1166": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "GM1神经节苷脂沉积症2型"
+ },
+ "1167": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "GM1神经节苷脂沉积症3型"
+ },
+ "1168": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "GM2神经节苷脂沉积症AB型"
+ },
+ "1169": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "半乳糖血症1型"
+ },
+ "1170": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "半乳糖血症2型"
+ },
+ "1171": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "胆囊疾病1型"
+ },
+ "1172": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "凝胶状骨发育不良2型"
+ },
+ "1173": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "遗传性46,XY性发育障碍"
+ },
+ "1174": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "吉尔伯特综合征"
+ },
+ "1175": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "格兰兹曼血小板无力症1型"
+ },
+ "1176": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "谷胱甘肽合成酶缺乏症"
+ },
+ "1177": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "甘氨酸脑病2型"
+ },
+ "1178": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "糖原贮积病1A型"
+ },
+ "1179": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "糖原贮积病5型"
+ },
+ "1180": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "糖原贮积病6型"
+ },
+ "1181": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "糖原贮积病7型"
+ },
+ "1182": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "格雷夫斯病"
+ },
+ "1183": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "HER2阳性乳腺癌"
+ },
+ "1184": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "家族性良性慢性天疱疮"
+ },
+ "1185": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "血红蛋白H病"
+ },
+ "1186": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "肝红细胞生成性卟啉症"
+ },
+ "1187": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "遗传性胎儿血红蛋白持续症-β地中海贫血"
+ },
+ "1188": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "疱疹性脑炎"
+ },
+ "1189": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "组氨酸血症"
+ },
+ "1190": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "过度惊吓综合征1型"
+ },
+ "1191": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "原发性高草酸尿症1型"
+ },
+ "1192": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "高苯丙氨酸血症，BH4缺乏型，B"
+ },
+ "1193": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "高脯氨酸血症2型"
+ },
+ "1194": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "原发性低α脂蛋白血症1型"
+ },
+ "1195": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "低镁血症2型"
+ },
+ "1196": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "IFAP综合征1型，伴或不伴BRESHECK综合征"
+ },
+ "1197": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "IFAP综合征2型"
+ },
+ "1198": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "伊默斯伦德-格拉斯贝克综合征2型"
+ },
+ "1199": {
+  "system": "心脑血管疾病",
+  "type": "non_disease",
+  "cn": "血压升高"
+ },
+ "1200": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "胰岛素样生长因子I缺乏症"
+ },
+ "1201": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "智力发育障碍，X连锁63型"
+ },
+ "1202": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "智力发育障碍，X连锁，综合征型，Pilorge型"
+ },
+ "1203": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "智力发育障碍，常染色体隐性遗传75型，伴神经精神特征和变异型无脑回畸形"
+ },
+ "1204": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "智力障碍"
+ },
+ "1205": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "宫内生长迟缓、干骺端发育不良、先天性肾上腺发育不全和生殖器异常"
+ },
+ "1206": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "川崎病"
+ },
+ "1207": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "基尔奎斯特综合征"
+ },
+ "1208": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Kniest发育不良"
+ },
+ "1209": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Kosaki过度生长综合征"
+ },
+ "1210": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "LADD综合征"
+ },
+ "1211": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "LADD综合征1型"
+ },
+ "1212": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "LEOPARD综合征2型"
+ },
+ "1213": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "泪耳牙指综合征"
+ },
+ "1214": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "乳酸脱氢酶B缺乏症"
+ },
+ "1215": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "Leber遗传性视神经病变"
+ },
+ "1216": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "Leber叠加病"
+ },
+ "1217": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "Leber样遗传性视神经病变，常染色体隐性遗传2型"
+ },
+ "1218": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "卵磷脂胆固醇酰基转移酶缺乏症"
+ },
+ "1219": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "左束支传导阻滞"
+ },
+ "1220": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "Leigh综合征"
+ },
+ "1221": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Lessel-Kubisch综合征"
+ },
+ "1222": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "致死性先天性挛缩综合征2型"
+ },
+ "1223": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "急性髓系白血病"
+ },
+ "1224": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "青少年粒单核细胞白血病"
+ },
+ "1225": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脑白质营养不良，髓鞘形成不足型，10型"
+ },
+ "1226": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "卟啉症相关白质脑病"
+ },
+ "1227": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "李-佛美尼综合征"
+ },
+ "1228": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "梁-王综合征"
+ },
+ "1229": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "线状皮脂腺痣综合征"
+ },
+ "1230": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "无脑回畸形3型"
+ },
+ "1231": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Loeys-Dietz综合征"
+ },
+ "1232": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Loeys-Dietz综合征2型"
+ },
+ "1233": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "Loeys-Dietz综合征5型"
+ },
+ "1234": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "X连锁淋巴增殖综合征2型"
+ },
+ "1235": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "赖氨酸尿性蛋白不耐受症"
+ },
+ "1236": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "MELAS综合征"
+ },
+ "1237": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "MELAS综合征"
+ },
+ "1238": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "MHC II类分子缺陷1型"
+ },
+ "1239": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "青少年起病的成人型糖尿病"
+ },
+ "1240": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "Mahvash病"
+ },
+ "1241": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "马凡综合征"
+ },
+ "1242": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "马凡综合征2型"
+ },
+ "1243": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "青少年起病的成人型糖尿病7型"
+ },
+ "1244": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Menke-Hennekam综合征2型"
+ },
+ "1245": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "干骺端发育不良-上颌骨发育不全-短指畸形综合征"
+ },
+ "1246": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "蛋氨酸腺苷转移酶缺乏症"
+ },
+ "1247": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "糖尿病微血管并发症4型"
+ },
+ "1248": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "Mitchell综合征"
+ },
+ "1249": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体DNA耗竭综合征19型"
+ },
+ "1250": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物I缺乏症核基因型2型"
+ },
+ "1251": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物I缺乏症核基因型5型"
+ },
+ "1252": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物I缺乏症核基因型6型"
+ },
+ "1253": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物I缺乏症核基因型8型"
+ },
+ "1254": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物II缺乏症核基因型1型"
+ },
+ "1255": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体复合物IV缺乏症核基因型20型"
+ },
+ "1256": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "线粒体三功能蛋白缺乏症2型"
+ },
+ "1257": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "钼辅因子缺乏症C型"
+ },
+ "1258": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "单羧酸转运蛋白8缺乏症"
+ },
+ "1259": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "黏多糖贮积症4A型"
+ },
+ "1260": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "多发性线粒体功能障碍综合征9B型"
+ },
+ "1261": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "肌糖原贮积病0型"
+ },
+ "1262": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "先天性巨锥型肌营养不良"
+ },
+ "1263": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "先天性肌营养不良-肌营养不良聚糖病伴脑和眼异常A7型"
+ },
+ "1264": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "肢带型肌营养不良-肌营养不良聚糖病C7型"
+ },
+ "1265": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "先天性肌无力综合征13型"
+ },
+ "1266": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "先天性肌无力综合征8型"
+ },
+ "1267": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "伴嗜酸性粒细胞增多的慢性骨髓增殖性疾病"
+ },
+ "1268": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "新生儿难治性肌阵挛"
+ },
+ "1269": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "婴儿肌纤维瘤病1型"
+ },
+ "1270": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "远端肌病5型"
+ },
+ "1271": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "肌原纤维肌病6型"
+ },
+ "1272": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "N-乙酰谷氨酸合酶缺乏症"
+ },
+ "1273": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "肾单位肾痨9型"
+ },
+ "1274": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "肾病综合征15型"
+ },
+ "1275": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Neu-Laxova综合征2型"
+ },
+ "1276": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "伴共济失调和迟发性视神经萎缩的神经退行性变"
+ },
+ "1277": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脑铁沉积性神经退行性变8型"
+ },
+ "1278": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "伴心肌病、痉挛和脑异常的神经发育障碍"
+ },
+ "1279": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "伴神经肌肉和骨骼异常的神经发育障碍"
+ },
+ "1280": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "伴痉挛性截瘫和小头畸形的神经发育障碍"
+ },
+ "1281": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "神经纤维瘤病1型"
+ },
+ "1282": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "神经纤维瘤病-努南综合征"
+ },
+ "1283": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "远端遗传性运动神经元病，常染色体显性15型"
+ },
+ "1284": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "远端遗传性运动神经元病，常染色体显性5型"
+ },
+ "1285": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "远端遗传性运动神经元病，常染色体隐性8型"
+ },
+ "1286": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "先天性静止性夜盲1G型"
+ },
+ "1287": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "先天性静止性夜盲，常染色体显性3型"
+ },
+ "1288": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "非综合征性口面裂7型"
+ },
+ "1289": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "努南综合征"
+ },
+ "1290": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "努南综合征3型"
+ },
+ "1291": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "努南综合征5型"
+ },
+ "1292": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "努南综合征伴多发性雀斑"
+ },
+ "1293": {
+  "system": "血液疾病",
+  "type": "non_disease",
+  "cn": "注：在慢性粒单核细胞白血病中发现涉及PDGFRB的染色体畸变"
+ },
+ "1294": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "注：在少数巯基乳酸半胱氨酸二硫尿症病例中发现MPST活性异常"
+ },
+ "1295": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "注：α"
+ },
+ "1296": {
+  "system": "肿瘤",
+  "type": "non_disease",
+  "cn": "注：LITAF缺陷可能与乳腺外佩吉特病有关"
+ },
+ "1297": {
+  "system": "遗传与先天性疾病",
+  "type": "non_disease",
+  "cn": "注：ELN位于Williams-Beuren综合征区域"
+ },
+ "1298": {
+  "system": "内分泌与代谢疾病",
+  "type": "non_disease",
+  "cn": "注：INPPL1的遗传变异可能是代谢综合征易感性的原因"
+ },
+ "1299": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "梗阻性无精子症"
+ },
+ "1300": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "眼翼状胬肉-指瘢痕疙瘩发育不良综合征"
+ },
+ "1301": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "骨发育不良症"
+ },
+ "1302": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "视神经萎缩12型"
+ },
+ "1303": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "视神经萎缩15型"
+ },
+ "1304": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "鸟氨酸氨甲酰基转移酶缺乏症"
+ },
+ "1305": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全8型"
+ },
+ "1306": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "重叠结缔组织病"
+ },
+ "1307": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "帕金森综合征伴多发性神经病"
+ },
+ "1308": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "儿童起病的帕金森综合征-肌张力障碍3型"
+ },
+ "1309": {
+  "system": "消化系统疾病",
+  "type": "rare",
+  "cn": "部分胰腺发育不全"
+ },
+ "1310": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "剥脱性皮肤综合征2型"
+ },
+ "1311": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "彼得斯异常"
+ },
+ "1312": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "磷酸羟基赖氨酸尿症"
+ },
+ "1313": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "磷酸丝氨酸氨基转移酶缺乏症"
+ },
+ "1314": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "婴儿型庞贝病"
+ },
+ "1315": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "晚发型庞贝病"
+ },
+ "1316": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Penttinen型早衰综合征"
+ },
+ "1317": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "突触前先天性肌无力综合征"
+ },
+ "1318": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "原发性小头畸形"
+ },
+ "1319": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "进行性上睑下垂"
+ },
+ "1320": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "I型丙酸血症"
+ },
+ "1321": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "普罗透斯综合征"
+ },
+ "1322": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "丙酮酸羧化酶缺乏症"
+ },
+ "1323": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "丙酮酸脱氢酶E1-β缺乏症"
+ },
+ "1324": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "丙酮酸脱氢酶E3结合蛋白缺乏症"
+ },
+ "1325": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "RAS病"
+ },
+ "1326": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "罕见病伴胸主动脉瘤和主动脉夹层"
+ },
+ "1327": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "肾-肝-胰发育不良2型"
+ },
+ "1328": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "呼吸功能不全"
+ },
+ "1329": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "视网膜营养不良-青少年白内障-身材矮小综合征"
+ },
+ "1330": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "鲁宾斯坦-塔伊比综合征"
+ },
+ "1331": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "CREBBP突变所致鲁宾斯坦-塔伊比综合征"
+ },
+ "1332": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "EP300单倍剂量不足所致鲁宾斯坦-塔伊比综合征"
+ },
+ "1333": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "萨拉病"
+ },
+ "1334": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "短链/支链酰基辅酶A脱氢酶缺乏症"
+ },
+ "1335": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "银罗素综合征"
+ },
+ "1336": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "点突变引起的银罗素综合征"
+ },
+ "1337": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "皮肤溃疡"
+ },
+ "1338": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "小于胎龄儿"
+ },
+ "1339": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Smith-Lemli-Opitz综合征"
+ },
+ "1340": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "痉挛性共济失调3型，常染色体隐性遗传"
+ },
+ "1341": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "痉挛性共济失调5型，常染色体隐性遗传"
+ },
+ "1342": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "痉挛性截瘫"
+ },
+ "1343": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "痉挛性截瘫10型，常染色体显性遗传"
+ },
+ "1344": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓小脑性共济失调23型"
+ },
+ "1345": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓小脑性共济失调28型"
+ },
+ "1346": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脊髓小脑性共济失调，常染色体隐性遗传，伴轴索神经病1型"
+ },
+ "1347": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "脊椎干骺端发育不良伴视锥视杆细胞营养不良"
+ },
+ "1348": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "斯塔加特病5型"
+ },
+ "1349": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "斯蒂克勒综合征1型"
+ },
+ "1350": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "皮肤僵硬综合征"
+ },
+ "1351": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Stuve-Wiedemann综合征2型"
+ },
+ "1352": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "琥珀酰辅酶A：3-氧代酸辅酶A转移酶缺乏症"
+ },
+ "1353": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "硫化物：醌氧化还原酶缺乏症"
+ },
+ "1354": {
+  "system": "心脑血管疾病",
+  "type": "rare",
+  "cn": "主动脉瓣上狭窄"
+ },
+ "1355": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "系统性原发性肉碱缺乏症"
+ },
+ "1356": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "丹吉尔病"
+ },
+ "1357": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Thauvin-Robinet-Faivre综合征"
+ },
+ "1358": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "Toriello-Lacassie-Droste综合征"
+ },
+ "1359": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "短暂性家族性新生儿高胆红素血症"
+ },
+ "1360": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "磷酸丙糖异构酶缺乏症"
+ },
+ "1361": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "2型酪氨酸血症"
+ },
+ "1362": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "Usher综合征3B型"
+ },
+ "1363": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "静脉曲张"
+ },
+ "1364": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "变异性卟啉病"
+ },
+ "1365": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "儿童起病变异性卟啉病"
+ },
+ "1366": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "沃森综合征"
+ },
+ "1367": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Weill-Marchesani综合征2型"
+ },
+ "1368": {
+  "system": "呼吸系统疾病",
+  "type": "non_disease",
+  "cn": "喘息"
+ },
+ "1369": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "威尔逊-特纳综合征"
+ },
+ "1370": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "X连锁高IgM综合征"
+ },
+ "1371": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "青年型帕金森综合征"
+ },
+ "1372": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "软骨发育不全II型"
+ },
+ "1373": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "无丙种球蛋白血症"
+ },
+ "1374": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "无丙种球蛋白血症10型，常染色体显性遗传"
+ },
+ "1375": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "饮酒"
+ },
+ "1376": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "醛固酮生成性肾上腺皮质腺瘤"
+ },
+ "1377": {
+  "system": "呼吸系统疾病",
+  "type": "rare",
+  "cn": "α1-抗胰蛋白酶缺乏症"
+ },
+ "1378": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "雄激素性脱发"
+ },
+ "1379": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "无触珠蛋白血症"
+ },
+ "1380": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "眼前段发育不全"
+ },
+ "1381": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "泪腺和唾液腺发育不全"
+ },
+ "1382": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "特应性湿疹"
+ },
+ "1383": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "无转铁蛋白血症"
+ },
+ "1384": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心房扑动"
+ },
+ "1385": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "耳髁综合征"
+ },
+ "1386": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "自身免疫性淋巴增生综合征"
+ },
+ "1387": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "2A型自身免疫性淋巴增生综合征"
+ },
+ "1388": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "常染色体显性埃勒斯-当洛斯综合征，血管型"
+ },
+ "1389": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "常染色体显性短躯干症"
+ },
+ "1390": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "常染色体显性继发性红细胞增多症"
+ },
+ "1391": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "常染色体隐性遗传性鱼鳞病"
+ },
+ "1392": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "细菌性传染病"
+ },
+ "1393": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "细菌性肺炎"
+ },
+ "1394": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肾上腺良性肿瘤"
+ },
+ "1395": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "β地中海贫血"
+ },
+ "1396": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "β地中海贫血HBB/LCRB"
+ },
+ "1397": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "双侧纹状体苍白球齿状核钙化症"
+ },
+ "1398": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "骨发育疾病"
+ },
+ "1399": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "乳腺腺癌"
+ },
+ "1400": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "乳腺癌"
+ },
+ "1401": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "支气管扩张"
+ },
+ "1402": {
+  "system": "呼吸系统疾病",
+  "type": "rare",
+  "cn": "伴有或不伴有汗液氯化物升高的支气管扩张症1型"
+ },
+ "1403": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "心面皮肤综合征"
+ },
+ "1404": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "心面皮肤综合征2型"
+ },
+ "1405": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "白内障"
+ },
+ "1406": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "蜂窝织炎"
+ },
+ "1407": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "中枢性睡眠呼吸暂停综合征"
+ },
+ "1408": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "胆固醇酯转移蛋白缺乏症"
+ },
+ "1409": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "脉络膜新生血管"
+ },
+ "1410": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "慢性肉芽肿病"
+ },
+ "1411": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "慢性前列腺炎"
+ },
+ "1412": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "锁骨颅骨发育不良1型"
+ },
+ "1413": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "茧综合征"
+ },
+ "1414": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "咖啡消费"
+ },
+ "1415": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "结肠癌"
+ },
+ "1416": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "结直肠腺癌"
+ },
+ "1417": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "成骨不全合并埃勒斯-当洛斯综合征2型"
+ },
+ "1418": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "先天性肾上腺皮质增生"
+ },
+ "1419": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "3-β-羟基类固醇脱氢酶缺乏引起的先天性肾上腺增生"
+ },
+ "1420": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "先天性双侧输精管缺如"
+ },
+ "1421": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "CFTR突变致先天性双侧输精管发育不全"
+ },
+ "1422": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "先天性甲状腺功能减退症"
+ },
+ "1423": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "先天性肌无力综合征"
+ },
+ "1424": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "先天性肌病18型"
+ },
+ "1425": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "先天性纤溶酶原激活物抑制剂1型缺乏症"
+ },
+ "1426": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "先天性网状鱼鳞病样红皮病"
+ },
+ "1427": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "冠状动脉疾病"
+ },
+ "1428": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "颅缝早闭"
+ },
+ "1429": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "周期性造血"
+ },
+ "1430": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "登革热"
+ },
+ "1431": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "发育性和癫痫性脑病41型"
+ },
+ "1432": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "糖尿病眼病"
+ },
+ "1433": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "维生素D代谢紊乱"
+ },
+ "1434": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "远端遗传性运动神经病2型"
+ },
+ "1435": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "憩室病"
+ },
+ "1436": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "显性β地中海贫血"
+ },
+ "1437": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "早发性进行性神经退行性失明共济失调痉挛综合征"
+ },
+ "1438": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "红斑鳞屑性皮肤病"
+ },
+ "1439": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "家族性红细胞增多症3型"
+ },
+ "1440": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "家族性红细胞增多症6型"
+ },
+ "1441": {
+  "system": "神经与精神疾病",
+  "type": "common",
+  "cn": "原发性震颤"
+ },
+ "1442": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "家族性股骨头缺血性坏死"
+ },
+ "1443": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "家族性指关节病-短指畸形"
+ },
+ "1444": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "家族性低β脂蛋白血症1型"
+ },
+ "1445": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "家族性青少年高尿酸血症肾病2型"
+ },
+ "1446": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "家族性胸主动脉瘤和主动脉夹层"
+ },
+ "1447": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "家族性甲状腺激素生成障碍"
+ },
+ "1448": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "纤维肌痛"
+ },
+ "1449": {
+  "system": "骨骼肌肉疾病",
+  "type": "common",
+  "cn": "扁平足"
+ },
+ "1450": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "中央凹发育不全3型"
+ },
+ "1451": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "游离唾液酸贮积症"
+ },
+ "1452": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "婴儿型游离唾液酸贮积症"
+ },
+ "1453": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "胃腺癌"
+ },
+ "1454": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "谷胱甘肽合成酶缺乏伴5-氧脯氨酸尿"
+ },
+ "1455": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "谷胱甘肽合成酶缺乏症，无5-氧脯氨酸尿"
+ },
+ "1456": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "甘氨酸N-甲基转移酶缺乏症"
+ },
+ "1457": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "移植物抗宿主病"
+ },
+ "1458": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "发色"
+ },
+ "1459": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "心脏传导疾病"
+ },
+ "1460": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "血红素加氧酶1缺乏症"
+ },
+ "1461": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "1型血色素沉着症"
+ },
+ "1462": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "血红蛋白M病"
+ },
+ "1463": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "肝母细胞瘤"
+ },
+ "1464": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "遗传性乳腺癌"
+ },
+ "1465": {
+  "system": "遗传与先天性疾病",
+  "type": "non_disease",
+  "cn": "遗传病"
+ },
+ "1466": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "遗传性粘膜上皮发育不良"
+ },
+ "1467": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "遗传性中性粒细胞增多症"
+ },
+ "1468": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "遗传性视网膜母细胞瘤"
+ },
+ "1469": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "遗传性痉挛性截瘫"
+ },
+ "1470": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "遗传性痉挛性截瘫46型"
+ },
+ "1471": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "高IgM综合征"
+ },
+ "1472": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "高IgM综合征1型"
+ },
+ "1473": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "高IgM综合征3型"
+ },
+ "1474": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "高胰岛素原血症"
+ },
+ "1475": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "高血压疾病"
+ },
+ "1476": {
+  "system": "心脑血管疾病",
+  "type": "common",
+  "cn": "肥厚型心肌病"
+ },
+ "1477": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "低β脂蛋白血症"
+ },
+ "1478": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "低钾性周期性麻痹1型"
+ },
+ "1479": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "甲状腺功能减退"
+ },
+ "1480": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "鱼鳞病"
+ },
+ "1481": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "免疫系统紊乱"
+ },
+ "1482": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "传染病"
+ },
+ "1483": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "遗传性谷胱甘肽合成酶缺乏症"
+ },
+ "1484": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "遗传性脂质代谢紊乱"
+ },
+ "1485": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "智力发育障碍，常染色体隐性遗传80，伴变异型无脑畸形"
+ },
+ "1486": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "智能"
+ },
+ "1487": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "中重度萨拉病"
+ },
+ "1488": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "泪耳牙指综合征3型"
+ },
+ "1489": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "乳酸酸中毒"
+ },
+ "1490": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "板层状鱼鳞病"
+ },
+ "1491": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "致死性先天性挛缩综合征2型"
+ },
+ "1492": {
+  "system": "皮肤疾病",
+  "type": "rare",
+  "cn": "线状皮脂腺痣综合征"
+ },
+ "1493": {
+  "system": "感染性疾病",
+  "type": "common",
+  "cn": "李斯特菌病"
+ },
+ "1494": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "管腔A型乳腺癌"
+ },
+ "1495": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "溶酶体贮积症"
+ },
+ "1496": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "黄斑视网膜水肿"
+ },
+ "1497": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "肥大细胞白血病"
+ },
+ "1498": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "肥大细胞增生症"
+ },
+ "1499": {
+  "system": "神经与精神疾病",
+  "type": "non_disease",
+  "cn": "数学能力"
+ },
+ "1500": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "青年发病型糖尿病"
+ },
+ "1501": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "10型青年发病型糖尿病"
+ },
+ "1502": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "4型青年发病型糖尿病"
+ },
+ "1503": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "甲状腺髓样癌"
+ },
+ "1504": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "干骺端发育不良"
+ },
+ "1505": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "干骺端发育不良-上颌骨发育不全-短指综合征"
+ },
+ "1506": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "变向性发育不良"
+ },
+ "1507": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "甲基钴胺素缺乏型cblG"
+ },
+ "1508": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "可逆性细胞色素C氧化酶缺乏的线粒体肌病"
+ },
+ "1509": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "单基因糖尿病"
+ },
+ "1510": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "粘多糖病"
+ },
+ "1511": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "粘多糖贮积症4型"
+ },
+ "1512": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "4B型粘多糖贮积症"
+ },
+ "1513": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "粘多糖贮积症6型"
+ },
+ "1514": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "粘多糖贮积症7型"
+ },
+ "1515": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "肌营养不良，肢带型，常染色体隐性遗传28"
+ },
+ "1516": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "近视"
+ },
+ "1517": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "近视25，常染色体显性"
+ },
+ "1518": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "神经元病，远端遗传性运动，常染色体显性8"
+ },
+ "1519": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "2B型远端遗传性运动神经元病"
+ },
+ "1520": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "非遗传性视网膜母细胞瘤"
+ },
+ "1521": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "非小细胞肺癌"
+ },
+ "1522": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全"
+ },
+ "1523": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全1型"
+ },
+ "1524": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全2型"
+ },
+ "1525": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全3型"
+ },
+ "1526": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "成骨不全4型"
+ },
+ "1527": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "卵巢癌"
+ },
+ "1528": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "胰腺发育不全1"
+ },
+ "1529": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "膈旁侏儒症"
+ },
+ "1530": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脑室周围结节状灰质异位"
+ },
+ "1531": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "脑室周围结节性异位8"
+ },
+ "1532": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "过氧化物酶体酰基辅酶A氧化酶缺乏症"
+ },
+ "1533": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "毛母质瘤"
+ },
+ "1534": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "浆细胞骨髓瘤"
+ },
+ "1535": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "托兰斯型板状脊椎发育不良"
+ },
+ "1536": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "多囊卵巢综合征"
+ },
+ "1537": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "伴有或不伴有血管型Ehlers-Danlos综合征的多脑回"
+ },
+ "1538": {
+  "system": "遗传与先天性疾病",
+  "type": "rare",
+  "cn": "轴后顶面部骨发育不良"
+ },
+ "1539": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "原发性胆汁性胆管炎"
+ },
+ "1540": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "前列腺腺癌"
+ },
+ "1541": {
+  "system": "泌尿生殖系统疾病",
+  "type": "common",
+  "cn": "前列腺炎"
+ },
+ "1542": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "孤立的问号耳朵"
+ },
+ "1543": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "肾小管发育不全"
+ },
+ "1544": {
+  "system": "泌尿生殖系统疾病",
+  "type": "rare",
+  "cn": "遗传性肾小管发育不全"
+ },
+ "1545": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "呼吸系统疾病"
+ },
+ "1546": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "他汀类药物反应"
+ },
+ "1547": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "对曲马多的反应"
+ },
+ "1548": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "视网膜静脉阻塞"
+ },
+ "1549": {
+  "system": "眼耳鼻喉疾病",
+  "type": "common",
+  "cn": "视网膜色素变性"
+ },
+ "1550": {
+  "system": "眼耳鼻喉疾病",
+  "type": "rare",
+  "cn": "视网膜色素变性85"
+ },
+ "1551": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "视网膜母细胞瘤"
+ },
+ "1552": {
+  "system": "皮肤疾病",
+  "type": "common",
+  "cn": "脂溢性皮炎"
+ },
+ "1553": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "严重智力残疾进行性痉挛性双瘫综合征"
+ },
+ "1554": {
+  "system": "血液疾病",
+  "type": "common",
+  "cn": "镰状细胞病"
+ },
+ "1555": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "小细胞肺癌"
+ },
+ "1556": {
+  "system": "其他",
+  "type": "non_disease",
+  "cn": "开始吸烟"
+ },
+ "1557": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "痉挛性截瘫79A，常染色体显性遗传，伴有共济失调"
+ },
+ "1558": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Maroteaux型脊椎背向肌发育不良"
+ },
+ "1559": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "斯特鲁德威克型脊椎背向肌发育不良"
+ },
+ "1560": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "先天性脊椎骨骺发育不良"
+ },
+ "1561": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Stanescu型脊椎骨骺发育不良"
+ },
+ "1562": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "Kozlowski型脊柱干骺端发育不良"
+ },
+ "1563": {
+  "system": "骨骼肌肉疾病",
+  "type": "rare",
+  "cn": "脊柱周围发育不良"
+ },
+ "1564": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "肺鳞癌"
+ },
+ "1565": {
+  "system": "免疫与炎症性疾病",
+  "type": "rare",
+  "cn": "系统性肥大细胞增多症"
+ },
+ "1566": {
+  "system": "免疫与炎症性疾病",
+  "type": "common",
+  "cn": "系统性硬化症"
+ },
+ "1567": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "甲状腺激素生成障碍6"
+ },
+ "1568": {
+  "system": "内分泌与代谢疾病",
+  "type": "common",
+  "cn": "甲状腺疾病"
+ },
+ "1569": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "甲状腺激素代谢异常，2"
+ },
+ "1570": {
+  "system": "血液疾病",
+  "type": "rare",
+  "cn": "短暂性骨髓增生综合征"
+ },
+ "1571": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "显性/隐性短暂性新生儿糖尿病"
+ },
+ "1572": {
+  "system": "肿瘤",
+  "type": "rare",
+  "cn": "三侧性视网膜母细胞瘤"
+ },
+ "1573": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "三阴性乳腺癌"
+ },
+ "1574": {
+  "system": "内分泌与代谢疾病",
+  "type": "rare",
+  "cn": "II型酪氨酸血症"
+ },
+ "1575": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "溃疡病"
+ },
+ "1576": {
+  "system": "消化系统疾病",
+  "type": "common",
+  "cn": "溃疡性直肠乙状结肠炎"
+ },
+ "1577": {
+  "system": "呼吸系统疾病",
+  "type": "common",
+  "cn": "上呼吸道疾病"
+ },
+ "1578": {
+  "system": "肿瘤",
+  "type": "common",
+  "cn": "膀胱癌"
+ },
+ "1579": {
+  "system": "神经与精神疾病",
+  "type": "rare",
+  "cn": "内脏神经病变，家族性，1，常染色体隐性遗传"
+ }
+}
